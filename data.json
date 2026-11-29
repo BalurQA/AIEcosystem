@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:57:17.781124+00:00",
+  "generated_at": "2026-11-29T20:27:10.798837+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,222 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-19T08:00:00+00:00",
+      "company": "xAI",
+      "title": "Grok Bot | SpaceXSI Docs - docs.x.ai",
+      "summary": "Grok Bot | SpaceXSI Docs &nbsp;&nbsp; docs.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQdEt5X1BNRWFaYzQxQkgyV1R4ZnRkckM4VFAwQ0E2dUUyR19jSGRJRWUzaXJRY2Q4aXdkVTNTb0FWUTRfUW5JOFVrYw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2023-09-27T15:03:28+00:00",
+      "company": "Mistral AI",
+      "title": "Welcome to Mistral Documentation - Mistral documentation",
+      "summary": "Welcome to Mistral Documentation &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE81YWoyRG11X0tyM0JzbXdQWUw2WDJWeENiQnZPMi1Zd2ttaFpFbGF5MXNjcmRmcTJjbzJBYg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-08-11T16:04:25+00:00",
+      "company": "Mistral AI",
+      "title": "Pricing - Mistral documentation",
+      "summary": "Pricing &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zbEJ4TzB2N2g2eUlFSzBkT0w0WVpRTXZHbGYycXpDQWRtV19WRF9QQnlFSzBqRVdraDl5aUE2NXZhRXJ2WWRaUjBJNDBFaWxlaGhJ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-28T09:04:16+00:00",
+      "company": "Mistral AI",
+      "title": "Install and setup - Mistral documentation",
+      "summary": "Install and setup &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxNGtZTlAwQ3pOVUlIR2hhVm5ldDh4bmRRc3RtcV93UFc0RUp4dFBZQmNIeW1reWxCNmNZOU5yWi0yN0RqemZFeUxldWozQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-29T13:45:58+00:00",
+      "company": "Mistral AI",
+      "title": "Subscription - Mistral documentation",
+      "summary": "Subscription &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13V0FFZ2pIcVZRVC13OW5IbXFzazNWRDR4eXM4Z0tUOEhGSHU5dEpjUWxZbUJsZ0ZGWTBxSXhIcDZJZGpPYjIyU0V5T3U5RFdpM2gtcW5nYW44c3J5Zl9xQ3hiYk9lRU5l?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-09-15T22:59:03+00:00",
+      "company": "NVIDIA",
+      "title": "DGX Spark - NVIDIA",
+      "summary": "DGX Spark &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9sdi1Cc2I1SWh1TWlwb2t4SzdXOVR0aGlhbGNZa3R3a3ZuQnVyelo0MkJCOGhvVE0wQXBtQmlDZHJsM0l4?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2019-04-16T20:22:06+00:00",
+      "company": "NVIDIA",
+      "title": "NVIDIA Technologies & Architectures - NVIDIA",
+      "summary": "NVIDIA Technologies & Architectures &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96SUFmMW1BbmdORzlMc1QtT1VKUDk0eXFJUTJObDcxRXkzMktET3JqREZhZHFYa0l1MkdnT3FXbnllV2t3LVp5OEF2c1pKMGlIWl9XXw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-04-08T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing Amazon Nova Sonic, a new speech-to-speech model that brings real-time voice conversations to Amazon Bedrock - Amazon Web Services (AWS)",
+      "summary": "Announcing Amazon Nova Sonic, a new speech-to-speech model that brings real-time voice conversations to Amazon Bedrock &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdkg5MDZKQUhPMEliTjJRR3Y1dGRWRmJiOEc4cGRxZnFqNGZuN3dhMzNRZDFfZUdMMlE1dEpDcjJZdERVTGdwRDdPLVJGeDNLaXVvNG1FSGtNWW12YldZSWtLQThxcUpiOWgwUWNUWUh3cHFoeGcwWElKZXl1VTRDRUlsTF9GWDcxa1RfMm45bTZqU19aSDdKSFl0ekRTVWVmcmxMNTF0MjVpWU1x?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-02T08:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing Amazon Nova 2 foundation models now available in Amazon Bedrock - Amazon Web Services (AWS)",
+      "summary": "Announcing Amazon Nova 2 foundation models now available in Amazon Bedrock &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS01IZ2hSVzVVQjRON0tNSnJmd0hoM3o5ZHFmS0dYN2pJbkFURnA4N2NSQldpdkdPOVdsdE9TVzFKRTB1Tm1YVW5oQUxwdGxEV0JPY0lNWVVuYlptdkt2WGNTblhRVW1vd1hQNHUtMmdqM051LXhaWHE2UVJ4cWVBaDNvRjV0dHVGWUQ2N0stUEIxWV8wbkE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-07-16T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing on-demand deployment for custom Amazon Nova models in Amazon Bedrock - Amazon Web Services",
+      "summary": "Announcing on-demand deployment for custom Amazon Nova models in Amazon Bedrock &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnY1elNNYW5Pb1hZVmVtMHlzSFRkY2w1elpBX0tTTy14N05wcHF1RlpSRENtN3RGOF9nZVlxaXJpRUxibkQwQ2tfQ3gydUFXRm5vRzk0TmU2X0lrbzE4bkRCaURXOE52eW9OVVRRYVd4VWpuU3ZBdUZ3eGVpR2ZreTktQzFZd0FNTmN2ajdsMnBjSnBzM2tYb1U0VHJQSm1M?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2023-11-09T03:26:48+00:00",
+      "company": "Cohere",
+      "title": "Newsroom - Cohere",
+      "summary": "Newsroom &nbsp;&nbsp; Cohere",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAzb1RfbGU5WWJYcGxzUVc3MlNYSkE1S0N3Z3Bjb2I5T0NPTkFsT1RrVnk5UXFCeXg1dkxBSk4tQmg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-12-10T08:00:00+00:00",
+      "company": "Databricks",
+      "title": "Batch inference on fine-tuned Llama models with Databricks Model Serving - Databricks",
+      "summary": "Batch inference on fine-tuned Llama models with Databricks Model Serving &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9FSGVGTmltRUVvXy0yeG5xYTVSbDJWZHhqV1pwalp5ZmVXUTRSM0xwLWFlanlSM0tSeDFhc0dCeGNfeURubzItd0xJb1RfVE0yTVBXajJKaFVGNUFZVUt2OExLM1FTWnE3Ym00eF9MWU1scVFxUGZWeW85LUt3TUdtcl9FRWRKeDczMmJZRlpENnlaMlczOUFBdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-06-12T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Build and Deploy Production-quality AI Agent Systems - Databricks",
+      "summary": "Build and Deploy Production-quality AI Agent Systems &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODRwcUM5bkJJWXhPMjRqSlBuazV5aThVTkVNNVhkRGxDeENaalBSRUpzZXpTV00tN0NTS3FUTVB5NDVOVmh3U0FFOWd5V2xNbFNJVFVTU01TM3hfeEhFVTFwS1NFR21oZUpOWmpUUmFWbE9uTG1fWFl4dUNDSnY0aE9rWkJhTnBrREZ4RTJoQks5TU9jTHgtS2JXdE16Zw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-09-09T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Announcing Advanced Security and Governance in Agent Bricks AI Gateway - Databricks",
+      "summary": "Announcing Advanced Security and Governance in Agent Bricks AI Gateway &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPODNEWnREcmdma2RDMzVJYnkzdnVtdVEtaW1URDZPMFZHWV9sc18wdzJEa3lPeFJTVS1yTEt1ZkJRaWsyVXpkano2dFZRVDR6MWpEQkJSbzJ4akd6SGZqY1g5bEZIZjd4MEdDTmw2TnludHh3QWRCeHdYWlY1WHE5QWFoZE1XUjVyaWtQNHF6dkVCaWNWbEJ1cktXMGdEb1g0RGRsdm14SQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-04-16T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Accelerated DBRX Inference on Databricks Model Serving - Databricks",
+      "summary": "Accelerated DBRX Inference on Databricks Model Serving &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEV6bmUxUEd4Q2VUZXpPbFlISzN3enM0ZnkxZVlHNmVoSnYwbDdSdjhZLXhjeGFWNm5XVGtMWHU1VmdNUTB0eGdHd3M4bzBnZy1NSDg5SlU1SkNpNElTeVNkb3M0NHB2NHJ5V3J5TkZiMnB4ZzlOd3RyeEl5MWtTWTNNakVzZ0dNWWc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-10-22T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Introducing Simple, Fast, and Scalable Batch LLM Inference on Databricks Model Serving - Databricks",
+      "summary": "Introducing Simple, Fast, and Scalable Batch LLM Inference on Databricks Model Serving &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDJLVmdUQ1djREtka3BfUDkxSVJXYXpTcmNydHhId3lCZUUxWDkybEVwZG12b3JkM0Y2RG1xWW9SdGp6VnBnTTlxY0RVdVQtcmkwRFR5ZE9rb0NnZG5BOU11UGhJSF8xTnpuNmNyZ1hFYkZWdHNwQTR3dHhtMGQ0ajRlQnJGTG5xeFBIRERTY1VMYWw3X2NWMXNSU1NGV0VJRmtzMzl1ZWZYY0dkSlZTcW1R?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-07-22T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Introducing Databricks Model Training for Fine-Tuning GenAI Models - Databricks",
+      "summary": "Introducing Databricks Model Training for Fine-Tuning GenAI Models &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWJCQ1hLQ3NsU2hlMmFCVnpEc3k0c2dGVjBwRlNpc282R1hxQ1JmMXZBNEh2ZExOUE9NZjJHZ2RhVTFRQ2dKT3l3T0FRZ0xsZG1iX3cxQ0NhTHc3QUItWHgyWGRINTVaZWZodXVTQU15TEpGLW4tcUE0TkY3MHBTcjMxYzN5TzlpMUo5YTQ3Ni1zR2U5cmcxcA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-06-11T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Databricks Announcements at Data + AI Summit 2025 - Databricks",
+      "summary": "Databricks Announcements at Data + AI Summit 2025 &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1lET05KT0ZCWVVjaXVMdndybnEwc21YX2Y2OWpGbXhlS2FHdGJjMm51Vkh2dElrLU8xUU0wbFZ0WXczZ0dLT0lvRkNJWTZYWWJZWDVqa0lmb2wzbnl5Z3llR0YwcFY5TU9mOFV6VVVWY2dORFpLSkNRMUtic3N4TQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-10-01T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Build Compound AI Systems Faster with Databricks - Databricks",
+      "summary": "Build Compound AI Systems Faster with Databricks &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeTdHVlpFRGpkSUlNNzhjakcwRFE3dVVDbTg1cUxLNzVZSm9TdTlRVGlJOHBKT3dFazlUSVdaVzZEckJ4dEJLZnZxU0NXWEtuOGptdzBwdWdtcDB2Yy0zTm5MZ1lOS2s5YlAyaHhRc1RsX1UyR2FvR2RTeE83UWJ2dU04c04yQ2tHdlBxQlVR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-11-26T08:00:00+00:00",
+      "company": "Databricks",
+      "title": "Build an Autonomous AI Assistant with Agent Bricks Custom Agents - Databricks",
+      "summary": "Build an Autonomous AI Assistant with Agent Bricks Custom Agents &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlpUMV9YemlRYUoyb2tyMkt3VkZiYUZwdm1GV3BINmRpOXh1YzJXWUEtWGJXbnZCMS1ZZFEtZ1BDNnJoUlUzRFpvTFVGVmdfNEhPV3c1eTh3d2Rydlp1QXhROUNYUXc4TWdVdnlKYmRPYTdSZkhaM0o0UnNOQ0k5NElkZEV1aFQtUkhxS0V1SjA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-04-30T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Calibrating the Mosaic Evaluation Gauntlet - Databricks",
+      "summary": "Calibrating the Mosaic Evaluation Gauntlet &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WdmhSOWdsWEtUMlFudGF4WjJXQWgyTDlRM00tZDdZU3IwZjlaMmVwLWxxYXc4SFIxcGVzZnJfamV3d1hOWjNYX2VIamFGaUVvRmc1VXl2cXV1ekpBaHpnTjdMNUNNVFNsQW1oTlZ2N2ZTaWIxenk0dFVR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2023-07-19T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Databricks + MosaicML - Databricks",
+      "summary": "Databricks + MosaicML &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fSjFRUG1BN1dvS1k1cV96N19Rd0dfT3VRQ1JVNjhIR2RjZndQLVBjUDBINzd5Nm55MUttQmZtZmNkYUVJY2xSY3ExcjFqRUZOMGVnU2hzOTFrNXFUcThVUg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-05-14T07:00:00+00:00",
+      "company": "Databricks",
+      "title": "Building DBRX-class Custom LLMs with Databricks Training - Databricks",
+      "summary": "Building DBRX-class Custom LLMs with Databricks Training &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YSWV5RWQ1cXJCa3d1dFNtV2IzcS1TZkVBeC1ZdUtuaVJqVDdqUElxMGNHRWtWWnhTTkxXUnhMQlRXbFZTMDh0S21zYkduMVlZYVhNMVA1ZXQ1LVNrUE9nTEE1LXBhem1oLVRsbmg3bzY?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-03-30T07:00:00+00:00",
+      "company": "Zhipu AI",
+      "title": "Z.ai (02513.HK) Announces 2025 Annual Results Conference Call Arrangement - zhipuai.cn",
+      "summary": "Z.ai (02513.HK) Announces 2025 Annual Results Conference Call Arrangement &nbsp;&nbsp; zhipuai.cn",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ob01Qekw5VDMwaDFOak40ZW5xRXlEUGd4Wkl3b3R0bG10Vkl2T0xPS2JsNlRhZ3dKV1FBcTMzZVc1aDVJWU9xYkJn?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-05-15T00:54:31+00:00",
+      "company": "Moonshot AI",
+      "title": "Moonshot AI Status - Moonshot AI Status",
+      "summary": "Moonshot AI Status &nbsp;&nbsp; Moonshot AI Status",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE85cnlPd2s5NEY1MGdUQmRyTnQwLXZfb2pUb2lfUl9TRUxIQkY4Z1RXUU9BWGNnT3dGNTBucWZzaVM?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2023-08-28T19:02:58+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Sarvam | India's Full-Stack Sovereign AI Platform - Sarvam AI",
+      "summary": "Sarvam | India's Full-Stack Sovereign AI Platform &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5XbjZ3YWdDeTIzbks4Z01pOXRaVHp1ajZOdkNXcmx5M194MWpObzUyU2FoNVdsR3IyUEE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-06T07:55:13+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Staff Engineer - Systems Engineering - Sarvam AI",
+      "summary": "Staff Engineer - Systems Engineering &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02eU40cnF1NXlKcGJNWjhvYmxhdTJrbnNMX0tDbGhVVkhlbElHdGp6dU1MZXRtc1VzUXZoclI4ekZ2elFuVnpxQTJ6X3RTSG5saFNzSGlnRTJpRFpXanBLbmpiUDZTc0VZSmdwR1ZKOW1vcGpGY2k1X1ExNA?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-10-20T17:03:24+00:00",
       "company": "Anthropic",
@@ -4345,222 +4561,6 @@
       "title": "Introducing DeepSeek-V3 - DeepSeek",
       "summary": "Introducing DeepSeek-V3 &nbsp;&nbsp; DeepSeek",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MTDlDSkJoZEx1dVFJcUg3NGNlSGVCVEQ2MVI3NE82OFdieGY3NDc3OVVnMUVwVTNhWkwwLXNrZ1lZYjBjZ0xUbEo4S0x5LVZ6MXhLWWd2dUo?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-09-21T07:00:00+00:00",
-      "company": "DeepSeek",
-      "title": "DeepSeek-V3.1 is now DeepSeek-V3.1-Terminus - DeepSeek",
-      "summary": "DeepSeek-V3.1 is now DeepSeek-V3.1-Terminus &nbsp;&nbsp; DeepSeek",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yVmRwd2RnUEJKY0FhQTlMZ0pRNHc3dFJ0aTJDSnlSVUxnWllRTk5hRXZaczZ6TnpJMDhZNUxMS2k2QWVtVlVlTnpxX3hQczVYczk0U0Nmd1lDbEU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-03-24T07:00:00+00:00",
-      "company": "DeepSeek",
-      "title": "DeepSeek-V3-0324 Release - DeepSeek",
-      "summary": "DeepSeek-V3-0324 Release &nbsp;&nbsp; DeepSeek",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00VXA2djEyYVdydnUwNHpSSFcxODRjV3NwVXVjczhiNmFnSjgxVEZKYXNaUDltb1FpNm1LbnZvbmM1TVd3dllMZmsxSVlDZzdCZ0FF?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-02-23T04:56:05+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Qwen - Qwen",
-      "summary": "Qwen &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFA2dWJGRVJ1MDV4RmtMWkNSdnVrbTd0SEttU1V0bDBFNnl4dTR3aE9zZTNoMi1YMjhU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-20T07:00:00+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation - Qwen",
-      "summary": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kOWZ2LWVwakZKT3V5VDFHMHh1OTJoRjFHUmxqLXNOUE56REhrNlFZVGZpVUphUDBoTmlKTXVRdmdib0RWOHF6a045YXJ0NjA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-15T08:00:00+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Qwen3.5: Towards Native Multimodal Agents - Qwen",
-      "summary": "Qwen3.5: Towards Native Multimodal Agents &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oMHAwcmp5RG83bnVJZ3VsNjU3ZzV3RjdDNnM4VGRPaG4wUkdIRlZLbURQUEE4QWx4bWI4M2JUblZsTTlYcGc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-02-23T06:19:39+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Ask Qwen, Know More - Qwen",
-      "summary": "Ask Qwen, Know More &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTFB3UzdLOXZJaF9yd1N4Znd4eURQX0hyREpDeUdLWWVYc2lKOVhkeDdfOGl3?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-06T06:41:52+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Code with Qwen Code - Qwen",
-      "summary": "Code with Qwen Code &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE56X20ycnVUdHFyMlQ5aUhUXzVsa3p0OXQ5dW9Tc1pHQWhsNzAtVEhxem5QTW1zQkdvSVZzdg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-07-11T18:39:04+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Download Qwen - Qwen",
-      "summary": "Download Qwen &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBLZURYYWpRNHhvNUxxRG5UZ05VUnd4TzlJTlVPWGpyWFZXWVJ5dzdzMDlSbjlmTlFwQl8yag?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2017-12-07T08:24:38+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft 365 Nonprofit Solutions | Microsoft Nonprofits - Microsoft",
-      "summary": "Microsoft 365 Nonprofit Solutions | Microsoft Nonprofits &nbsp;&nbsp; Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rV20ta2IxdlotRjNoMl9XVWp0bkFaYWttWDFDMm5XVlE1VkJsdDNiV2lJUTZvYUtaQWpaQkFlQTN1S1RrbndsdEJGeVpNcFI4UjFZLUtfbkl2cklhNV90bkpxQ2hKQlk?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-07-15T07:00:00+00:00",
-      "company": "Microsoft",
-      "title": "Download Microsoft .NET Framework 3.5 from Official Microsoft Download Center - Microsoft",
-      "summary": "Download Microsoft .NET Framework 3.5 from Official Microsoft Download Center &nbsp;&nbsp; Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCMXJnYnVOVmhXVmVPeEtCYmoxSlZIRm5VZVZDZU1qN1VOUmY5MmhLcWdKdm9GNjFJV1Y5Z0x1N0tKS3Q4Q3dueVZJUW9saDFuRjg5ZGRjQ3lKNWh0VWJuNTdnVE01ZEpHUUhz?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-01-05T23:35:04+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft Foundry - Microsoft Azure",
-      "summary": "Microsoft Foundry &nbsp;&nbsp; Microsoft Azure",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MTGNTRGVwWkxDczgxbjRqdFV0MDVfNGlpdFFqeU1xd0tsNEZQdGUtdFZBcU5CcGtvZ05mdkUwYVhFVHV2UTVfVUVscXNKTnd0U043dDF4Z3h4VzJSTUtXZzhMZw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-21T00:12:24+00:00",
-      "company": "NVIDIA",
-      "title": "nemotron-3.5-embed-1b Model by NVIDIA - NVIDIA Build",
-      "summary": "nemotron-3.5-embed-1b Model by NVIDIA &nbsp;&nbsp; NVIDIA Build",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ncF9MZDNYNFJwTWpCQVpLX1BsamJNdmRTSWc1SzNTNTNnQlRoUDRwblZYWjhqWDlKdWxmbUlpWnFXRGdhN1NqQUVsRVNrdTFqZHpxQUU0Rm1Kb0YxQ2xjTm40Yw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-03-12T07:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Amazon Nova is now available in AWS GovCloud (US-West) Region - Amazon Web Services (AWS)",
-      "summary": "Amazon Nova is now available in AWS GovCloud (US-West) Region &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcS0temtpMlVzbUJialpjcnZwMEpzT1NhYWNtM01iZGw1WENQZW5PTm1pOW1Gdkk2SGx6NjlSQXpLRC1uYnpDbFRyZjU4NTZLNVR3dmdYbERROGxYdUxXNzdQbTViX3Z2Y1l1Rllpbk9NeFExeWtPSlg3MHN1MXcxekdGYXIwQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-01-29T17:02:53+00:00",
-      "company": "Google DeepMind",
-      "title": "Genie 3 - Google DeepMind",
-      "summary": "Genie 3 &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ad1pldmNsMTdqRFVBMHpCanpSMlUtdDRHYjMtV3RORUF3THIxcW1CeU9LbjZGNFZQZHJha2YtMzBscmtEMHJlQ3cwa3A5Zw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-11T07:00:00+00:00",
-      "company": "xAI",
-      "title": "Introducing Grok Bot | SpaceXSI - xAI",
-      "summary": "Introducing Grok Bot | SpaceXSI &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZnlxMXRUUXNoeEMwOGZIcjVOLW9JODJFTTRSV21XV2FvU3Q5ZUJpS2FOcTNoay1ud056cG5tcEJGV05uVE5lWlFFeVpDUXc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-10T07:00:00+00:00",
-      "company": "xAI",
-      "title": "FAQ - Grok Website / Apps | SpaceXSI Docs - docs.x.ai",
-      "summary": "FAQ - Grok Website / Apps | SpaceXSI Docs &nbsp;&nbsp; docs.x.ai",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5iVzNqQVFpdnoxWF9OeXctZW1IZ3V2Nlh2SUJBcXRGN2FmTFI3eWxZNndrWm1sREUtSkdyTTNHWQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2020-01-30T12:49:36+00:00",
-      "company": "xAI",
-      "title": "SpaceXSI Status - xAI",
-      "summary": "SpaceXSI Status &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE10N0VUTEhKbXJQbDdEd0p4VUVscUhGa3ViMTdJV041M3NQNFdNWElZcS13dnR4Tkk?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-20T16:10:10+00:00",
-      "company": "Mistral AI",
-      "title": "Voxtral Mini Transcribe 3 - Mistral AI Documentation",
-      "summary": "Voxtral Mini Transcribe 3 &nbsp;&nbsp; Mistral AI Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1S3pOSjB2Wlp0eHlfSDgwc1l1QzQxUVNFUjMxcmE1QWY0MzU0T1ZqWFFGRGliM1RlVGg4V2pfWnFQek5jd3o4S0RTT01yY0lhT1NnT0pveF8wZEVpZ3B3NWttbVJqWVFiWlE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-08-02T07:00:00+00:00",
-      "company": "DeepSeek",
-      "title": "DeepSeek API Introduces Context Caching on Disk, Cutting Prices by an Order of Magnitude - DeepSeek",
-      "summary": "DeepSeek API Introduces Context Caching on Disk, Cutting Prices by an Order of Magnitude &nbsp;&nbsp; DeepSeek",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yd1lJUUpWZjZBZGxlRWZqN1JzZjd4MnZuVlJxYmJxY3FhU25yclZ6RzFJUTlsMUFndDJaUmttWWU0MWRfMXlQNTZFMWRJTHlIc2hRTmtjWU4ySk15Mmc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-01-04T15:24:39+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft Source - Microsoft Source",
-      "summary": "Microsoft Source &nbsp;&nbsp; Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9rUzVmYzlsbVo2ZnNGazlqTnpfN0lrMGZIMXd2WC02TnF3a3BmX0lvbU56RGVXZ0s4MXkwc2NtMUpFeEtJc1RxUi1B?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2018-03-12T03:23:35+00:00",
-      "company": "Microsoft",
-      "title": "Build in the cloud with Azure for Students for free - Microsoft Azure",
-      "summary": "Build in the cloud with Azure for Students for free &nbsp;&nbsp; Microsoft Azure",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBraEQ1aU44RmhRcHl0ZDQ4TXh0aVNzWVlmc1FZQ1dhTFctaC1yVG5lOWdXWHRmd0lmbk9BZDJ4ZjkxZ043c0pzTzNpS2NtTkhzYkhrTmV4THYxelE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2021-11-16T10:43:15+00:00",
-      "company": "Microsoft",
-      "title": "Your home for Microsoft Ignite - Microsoft Ignite",
-      "summary": "Your home for Microsoft Ignite &nbsp;&nbsp; Microsoft Ignite",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vbzA1bld4T1ROQXFrcmRYQWVyZV9oR2d2bjR3dlgwdFo2Z3d2UVczVl9jYUtyTW5QQkVFSEQ0Smozc0xlQ1Z3Tg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2022-02-07T08:00:00+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft – Terms of Use - Microsoft",
-      "summary": "Microsoft – Terms of Use &nbsp;&nbsp; Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4TWlkWmU0VjMyYUthNjh3b3gxNVM4a3BrTjJWQW9hZmVON29HSFREY3A0bTlTTUJmUEVMLUtsc2VZaVVPakQtTjhYRUVPS1Qtdy0yTWpLS3pQRVd3TWVJ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2013-06-30T05:47:16+00:00",
-      "company": "Microsoft",
-      "title": "MVP Communities - Microsoft",
-      "summary": "MVP Communities &nbsp;&nbsp; Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE92aEJYSHl0RVhvS3JtVDNYdHhWNF9hb3QzN2Z4dURhcmUxYXRudlA0VjB4WHh2b015LXY3X1NKQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-22T21:51:25+00:00",
-      "company": "NVIDIA",
-      "title": "Nemotron 3.5 Bolt E4B Model by NVIDIA - NVIDIA Build",
-      "summary": "Nemotron 3.5 Bolt E4B Model by NVIDIA &nbsp;&nbsp; NVIDIA Build",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zY1RwQmRmNkcyWUk1SzMtYlE4cmdrWEY2UDU2NVpRV0N2cDZ3SVJDclc2LWZlTzl6eUJ2MFlOdHhxa01LUlpzaHlFZ0FJcEZXZnc1UUtRYXR0cTN5emRPRVhFMA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-23T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Nemotron 3.5 Bolt E4B 4GB - NVIDIA",
-      "summary": "NVIDIA Nemotron 3.5 Bolt E4B 4GB &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tZEF5T1dyb1BRMUN5Yk0zWWloS3RVbng2MVgxYzhWamRFQ1c4SG9IZkEycWpFRGhNNlE4VjBSSFpyZW1qc0hFZ25XeFVmQUJhMzNmd2k1T2c5SEstUFFSdE1fV3BHLUlCRWxPOXdVVHh4RmdmbHN3?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-12-02T08:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Announcing Amazon Nova 2 Sonic for real-time conversational AI - Amazon Web Services (AWS)",
-      "summary": "Announcing Amazon Nova 2 Sonic for real-time conversational AI &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTd2dVFRN0hTVE05R3pCUVRPUWVJNVhXeko4ZGtJRlFMYzBLUUtnay0zYW5OZ0dPZV9OVVp6RDdXNnJYM1g2QVVYb3lpVm0xYzFOTkRkSGZ5dUJVTlJKSVBTZWxUMzUzR1M3N3NUcVM5TWlHc2lXX2p5akltaFpqUGRMQjQtS3ZyWGx1ajZVc1hSaDVmeDJaVnp5dVF6MjZE?oc=5",
       "kind": "News"
     }
   ]
