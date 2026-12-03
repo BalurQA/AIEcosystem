@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:46:42.606572+00:00",
+  "generated_at": "2026-12-03T15:01:33.162703+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,214 @@
     }
   ],
   "updates": [
+    {
+      "date": "2025-02-04T20:32:24+00:00",
+      "company": "OpenAI",
+      "title": "Safety and Alignment - OpenAI",
+      "summary": "Safety and Alignment &nbsp;&nbsp; OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42N1hpVW5hcHh4U3Q3YS1TczBJZGhKS1BFSW1RaDM2dUpRZzN5VS1HRmI4bzQ4NFByMVZUanhqNUZFLTFpVWZQY0Y1Y0V5NlB1WXZj?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-17T02:25:40+00:00",
+      "company": "OpenAI",
+      "title": "Science - OpenAI",
+      "summary": "Science &nbsp;&nbsp; OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOOFFBV3hIRlBZSXlTd3ZoSUlSVi1sbkZwY2hUWmxORHFINllsVFJqeVlyc0VzNUhPUlpaWDRyazZRSWNGSkM4?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-04-16T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Introducing Claude Opus 4.7 - Anthropic",
+      "summary": "Introducing Claude Opus 4.7 &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rS2xYRnJxOV9fQjgxWkl0OHlJRFhxMktsVmtTdGV6dnhPTXQzSXcwRE5hQXhOUGdVMXNwVVBZb01wYTVlY0tCT3VKZTBVQzZtVXRGY25XME5rUQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-02T17:03:48+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini 4 Audio - Model Card - Google DeepMind",
+      "summary": "Gemini 4 Audio - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDWWZzMEtjSDN4Y3AyaXo5QnE0WUFIS21GdkpKN2pueThZd19SWUNERmZ4b3o2ZzlXQjRFR0x3c3k2WWNIQTFxUjhjODZjSjl3eGpYdTlZTEJwRXRaWGRWSmM2eU9MTFlMVnc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-27T07:00:00+00:00",
+      "company": "Google DeepMind",
+      "title": "Genie 4: A new generation of world simulation - Google DeepMind",
+      "summary": "Genie 4: A new generation of world simulation &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSHE1Q2pvLWgzQk5SaDNUVjcwWnpNLUoteDhJZVRLU3RPZjFhX2dtSGdSRW9OVGdLbUZRQ2dyd3pMeWRqNEtUM080azFBX2l6RGZCd2diZkxYU19LSE9HNUNoTUFHa3NLMUN4SjhwMmRXdFFHVW1hVEpsZkxnWTA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-07-20T19:34:12+00:00",
+      "company": "Google DeepMind",
+      "title": "News - Google DeepMind",
+      "summary": "News &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBNTk03Wmt5MmFZYjYyVTRuTTBldzVoM2J5dnRnWTRESW91N0xQekJuTE1EbWRqZDZGcE5FanF5d2YzUzg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-10-12T00:30:37+00:00",
+      "company": "xAI",
+      "title": "SpaceXSI Console — Grok API & Developer Tools - console.x.ai",
+      "summary": "SpaceXSI Console — Grok API & Developer Tools &nbsp;&nbsp; console.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFBlWGNBQk04UDZUZXJyM2g0UWJBNzZjWVJoYlRhU213NjBnYzYtQ1pYcExweFdVQ2pX?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-29T17:27:57+00:00",
+      "company": "xAI",
+      "title": "AI teammates that finish the work | Grok Bot - xAI",
+      "summary": "AI teammates that finish the work | Grok Bot &nbsp;&nbsp; xAI",
+      "url": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE9KUlpuaWtVOGw0VTlVRGlxYVdJZUZRQ3BPakJPYVQ5UjNyaGQyVHk3RWdn?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-25T08:00:00+00:00",
+      "company": "xAI",
+      "title": "Service Status - status.x.ai",
+      "summary": "Service Status &nbsp;&nbsp; status.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE10N0VUTEhKbXJQbDdEd0p4VUVscUhGa3ViMTdJV041M3NQNFdNWElZcS13dnR4Tkk?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-12-20T21:38:51+00:00",
+      "company": "xAI",
+      "title": "Sign In & Account Management - accounts.x.ai",
+      "summary": "Sign In & Account Management &nbsp;&nbsp; accounts.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mT0dPRnN4NEQxaVl3S3RqLXVoQTBoT2tmeGVndG5VVTl5RFRKb3FjaUJYcWs1cFNLNXkzZjQwYjlzalVBeWN1U3ZJU1NmczVPVkR1cW5oVWtlWEU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-13T08:00:00+00:00",
+      "company": "xAI",
+      "title": "Grok API Quickstart: Get Your API Key | SpaceXSI Docs - Grok API documentation",
+      "summary": "Grok API Quickstart: Get Your API Key | SpaceXSI Docs &nbsp;&nbsp; Grok API documentation",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKY2hySk4xZGJBZkdDaDNhbDB4ZFI5Ykc5OTBrSGcxWFF2YTdwS2ZHNGpzU1l6OHBuTkp0SEtpWndGVVkteThXck1qd0duRVNy?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-23T08:00:00+00:00",
+      "company": "xAI",
+      "title": "Frequently asked questions | SpaceXSI Docs - docs.x.ai",
+      "summary": "Frequently asked questions | SpaceXSI Docs &nbsp;&nbsp; docs.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwOW5RaTdZdkFscEZ0dlRXa3BaYWF0Qjc0V1otRGJtN3dMcHhockVJS0FlN3JBU1ZlTGF1VXlIRnBvZkFE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-03T14:34:30+00:00",
+      "company": "Mistral AI",
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model &nbsp;&nbsp; mistral.ai",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-02T16:06:06+00:00",
+      "company": "Mistral AI",
+      "title": "GLM-5.4 - Mistral documentation",
+      "summary": "GLM-5.4 &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MOUxMTnMxUXRhTXJvck5SanA3XzRGaklIekc4TndNVi1Rcnk1ZG5RUVFfVWRULU9NSG9iQ3FrX0FFQ0FnWm1HVW5DRXVFYk01enJlVg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-02T17:16:28+00:00",
+      "company": "Mistral AI",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero. - mistral.ai",
+      "summary": "GLM-5.4 is now available on Mistral Cloud, on day zero. &nbsp;&nbsp; mistral.ai",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHk1TFBQNWwxV0laV2xjbjBLVlNuWEZ5dEIwMTFYS2Q2QVdpcHhCWmlEd1V1NnRrSU5UbERzb05jU0RYUHZn?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-02T14:39:42+00:00",
+      "company": "Mistral AI",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding - mistral.ai",
+      "summary": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding &nbsp;&nbsp; mistral.ai",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SWNaRzJWN1ZJeFdwU2NmREpPUTdqNWY4UW9rVVRvNFJGcFRWdGQtOHRYaG8zREwwRlVNWUZpNmxnSDVtQy1oR0ExZFp3M01WVmRHSmRCZDV4XzFPczltMGd3?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-02T14:39:41+00:00",
+      "company": "Mistral AI",
+      "title": "Content authenticity and detection tools for generative AI transparency - mistral.ai",
+      "summary": "Content authenticity and detection tools for generative AI transparency &nbsp;&nbsp; mistral.ai",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFlxa0ZTUHAtODRUQzVScnU5TzlrYVc1Yk9GZFNNbUR0Zi04WTlZRHppUUd1UDZRNjFaYkFfdjM4RTdNODZuVW8wMGJqZUVkOG5uUk5vZUE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2017-12-07T08:24:38+00:00",
+      "company": "Microsoft",
+      "title": "Microsoft 365 Nonprofit Solutions | Microsoft Nonprofits - Microsoft",
+      "summary": "Microsoft 365 Nonprofit Solutions | Microsoft Nonprofits &nbsp;&nbsp; Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rV20ta2IxdlotRjNoMl9XVWp0bkFaYWttWDFDMm5XVlE1VkJsdDNiV2lJUTZvYUtaQWpaQkFlQTN1S1RrbndsdEJGeVpNcFI4UjFZLUtfbkl2cklhNV90bkpxQ2hKQlk?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-04-23T07:00:00+00:00",
+      "company": "Microsoft",
+      "title": "Tiny but mighty: The Phi-3 small language models with big potential - Microsoft Source",
+      "summary": "Tiny but mighty: The Phi-3 small language models with big potential &nbsp;&nbsp; Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0pZVlZRVUNfUVQyU095NnlFZ011WjJiVk5sb2h4YU5fTXZ1X3RrZWprdFVHSFlyVGRkaDB4TUhoTW9SZElnWWVHRkN4X2tLR243enhDejNfamxxSGhpcC1sQk9pZ2hVOTd3cG02SmtJM053RXpaRE1DMmRCOER0VEZuc1p2Z1N2SGctWlcxdHZZeEZ4UDBLcXVoS1JIQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-01T04:38:18+00:00",
+      "company": "Amazon / AWS",
+      "title": "Reintroducing AWS Amplify for web apps that go live in under a minute - Amazon Web Services (AWS)",
+      "summary": "Reintroducing AWS Amplify for web apps that go live in under a minute &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmxsMUJIU016WDFjRXA3VVhJUzZSTGdkVnhWMUJLbDZHbmFSaXp5V1h6N29ybWstTUljbEpPbU9mQ0RNdXd4U2piTTdyejhHcGZNQmVKQ2hCSEtGTW1pamhTTUhZcy1YODZoNGxrc1ZUSzJGQnUxdFRNdWJwTHZtdFpaUi10TG0yYTBicW5OTEZjR3I4?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-02T08:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Introducing Amazon Nova 2 Omni in Preview - Amazon Web Services (AWS)",
+      "summary": "Introducing Amazon Nova 2 Omni in Preview &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYXpGQjVqeWp5eEE3UFQwWXppQTM2UGRnODdBZWlwbkdXX2p6Ml9WMVI4RlRnZVJYejVJNVY1UmFOZmdrajBhVlloUXMwSlBURS1FQTVUaFB6YmJFSWdzdE9fMngwYmx4R3R5RkJ4aTNhTVIyZ0tJMTdxcC13c1JlWHpkTEI?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-02T21:55:02+00:00",
+      "company": "Databricks",
+      "title": "How we ship terabyte LLM models 50x faster - Databricks",
+      "summary": "How we ship terabyte LLM models 50x faster &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOUTktbFBwNTVrdkxNeW1sWHV1T2ppamZUWjNJS2NUMnhHUUxRaUtRQWVmYlNGRkNwVXdGdXhyRmhqZnJscEJObjhfY2dFQXNvY05nLVg0aWU3T0V1UzYxbi1ONDR6ZVVIcHpNS21vbWEyYjBrNTVQVkV6Q2ozbFE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-10-09T10:46:40+00:00",
+      "company": "IBM",
+      "title": "Democratizing Large Language Model development with InstructLab support in watsonx.ai - IBM",
+      "summary": "Democratizing Large Language Model development with InstructLab support in watsonx.ai &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYU8zNGNWSFEtVmVMbzJuLVpZOHVlLWxWeGRUZmc4SDdiNk1KdGwxUDNteVRaSjZHcmRHV0xHSjJXWm5kcVFaOTJFUW1hQy0tSXpicnNXQWlKbzRqLUdoNE4tbk1uMlc3dDNuZnZrZy0xXy1XaWMtem11Q1FLQzY1ZVV3Mk9ESFpDTkNaWmlaMlo2dzlzczFzRmhGUGxabzVYN0ZuUFRrZm1kcXVFQWtMd3o4WVdET2xCZDd3bWtKb24?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-01T10:17:28+00:00",
+      "company": "Zhipu AI",
+      "title": "Rewards | Z.ai Security Response Center - zhipuai.cn",
+      "summary": "Rewards | Z.ai Security Response Center &nbsp;&nbsp; zhipuai.cn",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1TbGFwazM5QzNaY1NVbGo4MUxQQTRxcENVUHZ4Y2dMM1RVZFc5M0ZJX3B1dWRJVFZzcW1fd2oxdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-23T19:28:13+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Deployment Strategist I - Sarvam AI",
+      "summary": "Deployment Strategist I &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84WHJCTmkwdS02eEcwaWlvWVlGZk40VTdSSlpvc3VzdndNSVVfeWVDMk1PZE1RQXB3dWpSekhBY2JPeWlxWHFCSHhWTm92WW5PUTRWeFlQSllQSk1pbEM5RFFFUTNHU1E2bGFENU04ZkoxNEY5djNZS0hEaw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-02-10T08:00:00+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Introducing Sarvam Arya agent stack - Sarvam AI",
+      "summary": "Introducing Sarvam Arya agent stack &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fcEh5Z1dUaG9lV2JUQnBhaVJjTEg2RHhLMUpLMVB2NzFGZGJWZ2tyNnFzYm00c0Uxc1U3dmZXZXJDd2p3eGREWXVnX2ZscXBfb09aMDVCN3pDaWNBekpnaQ?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-10-08T07:00:00+00:00",
       "company": "Anthropic",
@@ -4353,214 +4561,6 @@
       "title": "Introducing Grok Voice 3.0 - xAI",
       "summary": "Introducing Grok Voice 3.0 &nbsp;&nbsp; xAI",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mOUcxZkpjVVVyYjlLOWk1V0sxb1QyY3dVLWtpcDBFbEpqQzlDQzFPekdzSUVKbnhoaHZNd3ZzYzlweElu?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-27T08:08:54+00:00",
-      "company": "xAI",
-      "title": "History - xAI",
-      "summary": "History &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LU3lsV1hkWGVCX1Z0eE4ydG9UWEhfYVVfMGRKYjJsbWR1c2ppeUMxUzBLSDkxeXp0MFVRNDVLNmQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-29T14:12:14+00:00",
-      "company": "Mistral AI",
-      "title": "Mistral Large 4 (Le Chonk) is now open weight - mistral.ai",
-      "summary": "Mistral Large 4 (Le Chonk) is now open weight &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmcTVuLWp4c3dYY2lGelVhaG9GdnRZdDlpcEIxLUhjcTJRZ0dCbFRxMVdTaFNfT1NTYXdDMWFVRXRBMzA3MnBUS2paNmZETlV6bGtlWmlGdw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-28T14:29:07+00:00",
-      "company": "Mistral AI",
-      "title": "DeepSeek V4.1 Flash 1017 - Mistral AI Docs",
-      "summary": "DeepSeek V4.1 Flash 1017 &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0TXh3VGNBRkxNUnNhNGVMY1BYc0ZRV1JlN2tfaVVHSzZpeFkxOFd0QjZPQkxzejU2aEpiOUNyUG5oRXBBdXFyS01NQ0o4M2Q1djhxalZlY043b05ZeDNCbC00QQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-20T16:13:53+00:00",
-      "company": "Mistral AI",
-      "title": "Voxtral Small Transcribe 3 - Mistral AI Docs",
-      "summary": "Voxtral Small Transcribe 3 &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Z19qYTN4RVA4T0puMm11Z2luemFzVllsNEZnTFNxdVZmUUdmUEw2SnJ6UmY5alhBQ00yeDlSZEJLX1hpNWtSaTl5aVcyb0pPSmN1TERqckFadnpiYS1NRnBkYXZQRzJteDg4?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2018-03-01T21:29:21+00:00",
-      "company": "Microsoft",
-      "title": "Azure for Students – Free Account Credit - Microsoft Azure",
-      "summary": "Azure for Students – Free Account Credit &nbsp;&nbsp; Microsoft Azure",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MTHVzcFViczJQYTNFd3pMS1hrSlpTMTgxYkZmN21mdF9iTTgySzVpdnVWVXpHZWVvYTczdFMyYXhDano0bnRJZmt6aTdZQWVwdWhLNTJvVWVDT1k?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2022-07-27T12:12:42+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft Ignite | November 17–20, 2026 in San Francisco, CA - Microsoft Ignite",
-      "summary": "Microsoft Ignite | November 17–20, 2026 in San Francisco, CA &nbsp;&nbsp; Microsoft Ignite",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBheDB5MUNGX2lOZTBEWVNrZFpOTHRJM2dWYl80SF9GWW5nUzFYTndqMEo5SDhZd0xZdjVYcWFWUmxRNFNMRTNKUER0MnJ3S1J0?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-28T15:09:29+00:00",
-      "company": "NVIDIA",
-      "title": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games - NVIDIA Blog",
-      "summary": "Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games &nbsp;&nbsp; NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcGFweEYxT3RjZUtNTkQ4QjVUSGVKRGhBSWRZMGlQNXBKd05JcDdtY0NiWEd5dmxSaDBQYlpJMVFLOE8tM29yOTZaZWhCQjRpREpJeHJUUDMxZG41QW5IYWlMSGxyU0hGdlFGbnA2OGVxa09VT3RrTEJuaFlrN0tRZzNXZl80Uko1dGZuYnFR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-09T07:00:00+00:00",
-      "company": "Baidu",
-      "title": "ERNIE 5.1 Officially Released! Topping Multiple Leaderboards — A Model That Writes Better and Understands You More | ERNIE Blog - 百度",
-      "summary": "ERNIE 5.1 Officially Released! Topping Multiple Leaderboards — A Model That Writes Better and Understands You More | ERNIE Blog &nbsp;&nbsp; 百度",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KQVI1emFRMjVPV1VjdXIyb05KYW9WWTRBNE1yQVZ0SkM0TW9PejJUUlJKS0pqcU9ISEFCOEN6aTZ2X3Vmb0lTX2gxcDlKbW5HUzlUak9JbEpiZXdkUDdHTDRrMUVBcXVpMXc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-12-03T15:35:27+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam API Pricing | TTS, STT, LLM & More - Sarvam AI",
-      "summary": "Sarvam API Pricing | TTS, STT, LLM & More &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TQVloZ0RNcjgteWpCbnRHVmZadWVYTDl0YkhOaHVnS09mbG1Od1JZT1BMR3JnOHJjOE94NFZTel9mRzF4d2QxWg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-08T16:14:03+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Everything we announced at Sarvam Epoch - Sarvam AI",
-      "summary": "Everything we announced at Sarvam Epoch &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BODRLUmR4OXdQMTdtdVRwTU9xNHN5NVpZN1dvOU95SkF4ckFHa3Y2d0x2U0JicS1hcFVFVEtiMkRfRmR4UXhzRUhoOA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-08-13T13:10:24+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam AI Developer Documentation - Sarvam API Docs",
-      "summary": "Sarvam AI Developer Documentation &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFMHhmT2dWSzM0Z3lqU05fSFpQRi04czctd0E2cjhhVGpzRmFhSi12Q2ppcGtsNEk2T0pF?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-01-17T08:18:28+00:00",
-      "company": "Anthropic",
-      "title": "Newsroom - Anthropic",
-      "summary": "Newsroom &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zWHlvQ1pyY2pVUlhLcUJpQzlObGtrc0hqcTA1YTNIZTlGRW44dzFqSUJCcHpVU0dMa0VfX1VzbWRrS0FO?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-14T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "How Claude's text watermarking works - Anthropic",
-      "summary": "How Claude's text watermarking works &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xMjZ5Ynd3TkptcUFtRGZxalN0VUxKTWRxSktRTkhsa1llV0w0OUphLXRYWDkyaGJvendtY0drMTRCTWV1QjJxeVc5MzFxb2NXQVpXRWhRZDY3eC1Zak5QZWV3?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-04-02T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing Claude for Education - Anthropic",
-      "summary": "Introducing Claude for Education &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDRDZ4Uk1nV09FN2NjQ3Y3MHE3TEtROXlzdk1mS3NCR2tIQjdxYlJucHZORTFPNnNSWDlZcmJwd2syeHlUSmxlNXBfWjJYN3Q5TmpTRWNmUjlQVWlZbXNaaG1sSlpKNUFUV21qMnFkOWI?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-08-28T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Updates to Consumer Terms and Privacy Policy - Anthropic",
-      "summary": "Updates to Consumer Terms and Privacy Policy &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yOFZlUkhKcnM5SUktbmNBUzNpYmIzczlxNl9yTEpBdGtkczcxbDdtM3hpOFhELURpX1NfeWdBNGtMOTZxRmFzRjZIQWNWSGdPS2hZWVR1TWpNYW1NNmpmcWJDU0ZyRV85d1BCVg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-17T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing the Life Sciences Verification Program - Anthropic",
-      "summary": "Introducing the Life Sciences Verification Program &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tdEtSOC1PRVFaSWU5TmlaMEtiZjRMdDdJLWg1bVIyUzlUTUV0UHZVa1Z3Y2JYeVVVLVEyeGZIQnVHR01tdC04X2x5Vk5LNDRKa3VyWnB2Vks0U3JpZDNNemZxczNDOFBNeGxrQnViOFNJQVU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-23T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing Claude Tag - Anthropic",
-      "summary": "Introducing Claude Tag &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iZjJCVWRWdnpWLWtMTGVEcy1RbmFuWGY3UHhfVmFlQkRZalpoOFZMMzhLeEZhYVBTcjhKR0FZaEF5QlpNVzB2bXVIczF0X0RWbmN4NDM4VmUtZGxyU2dHbGRSWQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-10-26T07:44:37+00:00",
-      "company": "Google DeepMind",
-      "title": "Google DeepMind - Google DeepMind",
-      "summary": "Google DeepMind &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAyY3Fnc1BjZHVnWkxyZGRFcjhnMGl2MFRpVTJJcHlXVEttNXg5T1JHRXU2VTYtSWdjUktZYQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-02T07:00:00+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemini 3.8 Flash - Model Card - Google DeepMind",
-      "summary": "Gemini 3.8 Flash - Model Card &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DN19NQzJ2TndhbEEwTm1IOXZkSG8yalRoNDJmMFBKWEZnYlVJQnAzcTZTcE9uT2F5Ym5LdGFHVTNYUEpHNVVYaFhUN1NPX2JjZWdVWVRFUGlWTV8wTjkwcUllaEtiOTJCVjBCNA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-20T17:49:47+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemma - Google DeepMind",
-      "summary": "Gemma &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tUm1mVU1Gb2haSWdGN2plTFh6aGJTUnJXMkQ5MWg3SFZSakJCcEh4Y3ZBUmM4SlhZcHFoSmt2SFA2bzl0MjE5dk5nRjQzUQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-20T17:48:57+00:00",
-      "company": "Google DeepMind",
-      "title": "Models - Google DeepMind",
-      "summary": "Models &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iOFBoNmtGbDRsanVkWE1JMmN1TktzbnlLNGxUR0UxWk4tU2ZSWkxWbTFTWXBHS21QRWpsZDg4T3EwZXR5S1E?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-11-20T15:00:46+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemini Image – Nano Banana - Google DeepMind",
-      "summary": "Gemini Image – Nano Banana &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qOXlzTVZZVG5mTFprSXZ6bUJwOEV6R2FuTFk2NVFTOG1vRzdQMmlqNlNsRGpWXy1FVHZ1WnVzZWpIS1N6ME0zLXQzTV91SUpZS2VYeC1mNA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-20T17:49:55+00:00",
-      "company": "Google DeepMind",
-      "title": "Veo 3.1 - Google DeepMind",
-      "summary": "Veo 3.1 &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BOWpsb25lakNNeko5aHFvbklQclJ5MlpobzUxb25HeDNKS09wcmsycXhYRDR0ZVlWc1JSZnVma2JiV2hPajFqMHA3Yw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-01-29T17:02:53+00:00",
-      "company": "Google DeepMind",
-      "title": "Genie 4 - Google DeepMind",
-      "summary": "Genie 4 &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ad1pldmNsMTdqRFVBMHpCanpSMlUtdDRHYjMtV3RORUF3THIxcW1CeU9LbjZGNFZQZHJha2YtMzBscmtEMHJlQ3cwa3A5Zw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-11-19T08:00:00+00:00",
-      "company": "Meta",
-      "title": "Introducing SAM 3D: Powerful 3D Reconstruction for Physical World Images - AI at Meta",
-      "summary": "Introducing SAM 3D: Powerful 3D Reconstruction for Physical World Images &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZNjlIbHBkVnNzZER5X1J3MWkxYl8zNmM4STdsRXgta2tLLXVtd0ZyUEFKWDNpRFZuRDBHTHd1UUNKaWROZnYw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-27T16:25:01+00:00",
-      "company": "Mistral AI",
-      "title": "Responses API - Mistral AI Docs",
-      "summary": "Responses API &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6OFk2eDllSUx5bURab2tsNlB5ckJBY1YyUGdxemZtckNZN0E3cFRlbUdDeG5IdkFDQndpTzUyelIxRnAzd1hmTTc0elZKSFV0OER6dXpqMUg1ZDZKeHBVNVJ1eHo?oc=5",
       "kind": "News"
     }
   ]
