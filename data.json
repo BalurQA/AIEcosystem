@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:56:53.504567+00:00",
+  "generated_at": "2026-12-11T05:49:17.781208+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,142 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-11T00:35:13+00:00",
+      "company": "Anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2023-05-11T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Introducing 100K context windows - Anthropic",
+      "summary": "Introducing 100K context windows &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83UXp1RlAtWWRCa0pmeE1pc0tBUkpVWHVRNWpvZU1GYm4zT19wcFlFa1M2dnBVVlUtT0lwbDJRSC1LOUtCWDRXcFFLaFdITzJuSGtPSnBteHR5M1NxUmNfTw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-14T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Introducing Claude for Teachers - Anthropic",
+      "summary": "Introducing Claude for Teachers &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qdmFxWUxkdG9wTlNsZXE4ZVhfWUU0QjMtMmRvenk1cTVCb1B6dmgzMnR3ZWJRNGcxUWRiRDRGbVdzTkdWUUNIUF91Ml9ZZzVmTjRtc3dzNHdIWklWREUw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-05-05T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Introducing Anthropic's AI for Science Program - Anthropic",
+      "summary": "Introducing Anthropic's AI for Science Program &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ZDdFMFBwQWdCY3JUQWNZUlZOODFlbmxMNzcwWjZCRzdCcDF5eE02UjlvLThJOVowUU5iZG5oSW1FOTl0VFVzMlU5dkpLenAyOTJmNUZxMVRvYThyX3FBc0Fzbw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-10T17:35:16+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card - Google DeepMind",
+      "summary": "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52QmZnMVJkYWw3ajBuX2NoTm9YX1RlV0FKU3lVbF9BckRyaGhrVEtZczBfN1dXYVA4WFhBc1M3Y25OVWJKYmxOY3V4cGthSGNHS3VSMVhfbXdCVDlHZ2p6VHdSa3FqQUo2SWJDMWM3QUg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-12T17:41:59+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Audio - Google DeepMind",
+      "summary": "Gemini Audio &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zd29uREN3SVlYTmljQk45Z2pGcU0yeHpXTXVoYzR4c3JDREJjZmd1ekV2Z2NrMTlzcl9ZUy1aSnZXY2xyTUxRdzNjaTlRTlNiYWhGRWFXZw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-12-20T21:10:54+00:00",
+      "company": "xAI",
+      "title": "Create Your Grok Account | Grok - accounts.x.ai",
+      "summary": "Create Your Grok Account | Grok &nbsp;&nbsp; accounts.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JTWo5SVBtNHlHWV9VRUM5b0tXR2hHZkhVellSTTNLVlBNc01XenJDZHBmdTEwWHZJWmFzVHZPQlBtNEQ2NlI0X19WQUJNekhzRkpPZmVZeUc5NDg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-10T23:00:55+00:00",
+      "company": "Mistral AI",
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model &nbsp;&nbsp; Mistral AI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-24T16:59:03+00:00",
+      "company": "Mistral AI",
+      "title": "Classifier Factory - Mistral documentation",
+      "summary": "Classifier Factory &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OeUxQUFBQcW9WOXJHd183Nk5FTXNKNTFVNDhrNHVkRjZ5UERwdFZiSUZka0J5WGNQU2VOaDQ0S0ZaM2ZuNFNHaE1sVlhyZzROVk1tcGhfQUE0NnRiblRBOENHdVkyTDF0aTJ6d2VQc1QyVDVIR2Jrc1BlTjl1S0U?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-10T13:31:04+00:00",
+      "company": "Alibaba / Qwen",
+      "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频 - Qwen",
+      "summary": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频 &nbsp;&nbsp; Qwen",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtdmlIdVRYQUFoVUhQM0FySy1OMzFlYWFVeWg5ZHNSNWtVbGYzNkZLTDhnaWx3WXk0MjJwaVpTUk5Mc0FPYURKM0xRYkR1RWt6eldjZE40S0NoWFU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-08T16:00:00+00:00",
+      "company": "Alibaba / Qwen",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation - Qwen",
+      "summary": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation &nbsp;&nbsp; Qwen",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CbWN0enBUNElDbHgtSUVnenBFajk3RmhUTWNTQkhUZ3RTV1ZpRkJIYWNTalpmdVhER0NPXzhCcUVqeGtpVkcw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2015-08-27T22:53:50+00:00",
+      "company": "Microsoft",
+      "title": "Microsoft Azure Blog - Microsoft Azure",
+      "summary": "Microsoft Azure Blog &nbsp;&nbsp; Microsoft Azure",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96VVZFcDE2TXI0ZVl1V0dkaHRjYWt3SFlBU044VzZwNHhseGl5TU1ZOS16aHhSSDJlWHhNeVg4OEdZd3dKaXBEa2FFN3MyeHpU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-03T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon SageMaker AI launches multi-turn reinforcement learning for AI agent model customization - Amazon Web Services (AWS)",
+      "summary": "Amazon SageMaker AI launches multi-turn reinforcement learning for AI agent model customization &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjc2aDZGNzJ1RFVoNzZOQUNmMVNHY1gyWXhWUVYtajROWHhPMW9WVGZuWmhIZU9aSkpteTBpWlpEOHk2YjNUeVhnNzZKT3hscVhyQ0lsNmpTa3RLZGNQVGEyOHJSWm0xcXpYM2Z2YnFDT3hqdWhvZzFhcWJCbS1NYmdZcWdwSDk5LTlENlE3cTdLMGJrb1lYb1dJcDN3b0N0c2sw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-21T11:47:25+00:00",
+      "company": "Baidu",
+      "title": "Baidu Qianfan - Baidu AI Cloud",
+      "summary": "Baidu Qianfan &nbsp;&nbsp; Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xeUd5eDFielo2NDVlYU9iZUY1ZTNKVlhzYkZkTkRqRlFSZDVlZ1pkMW5pT2xlV0pHYjJLdE9aeGMyT0NyMXY2OVZWbFhJcVJ1Umdvd3luZ21Hb1ZWT3c?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-06T15:00:59+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "AI voice generator for Indian languages. Free. - Sarvam AI",
+      "summary": "AI voice generator for Indian languages. Free. &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TZDN1bWtWVXV0N2tERFI0Mk1iejdYSmVhQWJhQ3VQZFo5aEgzTUZlMnVBT2pKVFhJQ2xqZVBXalRMWDFsWExFZWsxNWp1WTk3S3VuTXpVQlVYcHFfeEdlY0RMY21qdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-08-08T11:50:26+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build Voice Agents in Minutes | Sarvam - Sarvam AI",
+      "summary": "Build Voice Agents in Minutes | Sarvam &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44SXNYRXgtNEhTU2lPMGRqVXJmakthRVEwbE9reTB0SERKY25MbjAxNm0xb1ZPa1hLeV9ZXzRLdU5XY3JiN3BFLWxWZUROWC1UckpxZDJ3?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-08-03T10:59:19+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Document AI API overview - Sarvam API Docs",
+      "summary": "Document AI API overview &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGd4OW5aeGhBM2V3RFAwUGZqcGRfdlJjTjJsSndfdnIwWlNzSDNVeFVsSlVNM3N0NzQ1UGlMXzMxbG9BX2tENlBZOHlKRTdhTktNekw2cUZCeGwxTVcyeWVFbHdyejhELXlqZGlXYWhjeXRraXB5MTNVUEFEOHlrNWFlRE4?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2025-02-04T19:04:07+00:00",
       "company": "OpenAI",
@@ -4425,142 +4561,6 @@
       "title": "Formal Verification of Signal’s Protocol with Gemini - Google DeepMind",
       "summary": "Formal Verification of Signal’s Protocol with Gemini &nbsp;&nbsp; Google DeepMind",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUlo2UThlRWNiS3o3M2FURDhTVUwteDMxYjBrM1FjR19YUFF0SUJiejVDdVhMdnZNeHRGQXVPQU1Ibk43ekFfY2RFSUE2Zm1Fc3NsVlZTMDZ5ajRmdjZfNzVpcnJzVFdK?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-07T07:00:00+00:00",
-      "company": "Meta",
-      "title": "Introducing Muse Image and Muse Video - AI at Meta",
-      "summary": "Introducing Muse Image and Muse Video &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLOV9WdnUwRW1WTVZjVm9UaC1xeTV6eEFVV1hYOTRRMVZNV2lScWctc2NOR3B5ZWNEcmNaMmpNSkFTWHkwYlV1V1ZJejYyRFRqUjJmcW45VGItRXJ1bi1EVlc5R1Z3anFRNzBWM1ZzT2w?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-27T07:00:00+00:00",
-      "company": "Meta",
-      "title": "SAM 3.1: Faster and More Accessible Real-Time Video Detection and Tracking With Multiplexing and Global Reasoning - AI at Meta",
-      "summary": "SAM 3.1: Faster and More Accessible Real-Time Video Detection and Tracking With Multiplexing and Global Reasoning &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mQWxBRkJZVUptTTA0eF9rcnVUbTltSkxKSE5LM0F6SlA1RF9iaXJFWUp3SGpCZnhrZlk0dHRHOGREQWRoSTlTRC1tREdJbDNXY3NDTXluOWxSNVBoT0lB?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-06T06:41:52+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Qwen Code 1.0 - Qwen",
-      "summary": "Qwen Code 1.0 &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE56X20ycnVUdHFyMlQ5aUhUXzVsa3p0OXQ5dW9Tc1pHQWhsNzAtVEhxem5QTW1zQkdvSVZzdg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2013-04-13T07:25:15+00:00",
-      "company": "NVIDIA",
-      "title": "Technical Blog - NVIDIA",
-      "summary": "Technical Blog &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiSFkxb1RyT0YzR0w4cVU3cjV4VFV4Ymc1M3RmM0QtVHVJVG0xeEVFR3lFZ1g0UWg5eVg3c1JKQWxyS1lzUWpyQTVB?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-10T16:04:30+00:00",
-      "company": "NVIDIA",
-      "title": "Running AV Reasoning Models Within Onboard Compute and Latency Limits | NVIDIA Technical Blog - NVIDIA Developer",
-      "summary": "Running AV Reasoning Models Within Onboard Compute and Latency Limits | NVIDIA Technical Blog &nbsp;&nbsp; NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNenBjcEZMVlVoTTJBN3BaWHRtdzF3QjItZU96b1N3Q1NkbFhneFhzektYS1RxLXhPSnFkOHVHTGVjQ2lQX0tuYUtpWU1NRVB6bk1sbm0zaG14d3d4akE0eTRTSi1BejNEbExNNGNZQXJKQ3p0M0l1bDBUb0xBblV5RlM4R1BqLVVzV3NLa2Y4c3pYZFAyVnRXVGF1XzEtWEYybU5XeVhGbw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-04-09T09:49:22+00:00",
-      "company": "NVIDIA",
-      "title": "AI Infrastructure Training for Professionals - NVIDIA",
-      "summary": "AI Infrastructure Training for Professionals &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JaHZqZFd4TnBvWHdMMFREN2dhWlFmT2VpUnliSEFvUEpCN1Nydm5HV0pKT0lWZ1RlcmNPYzZtamRkbG9oWUN2S2V6WHBKR2NlanVMUGJwZGEyZw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-11T04:39:16+00:00",
-      "company": "Baidu",
-      "title": "Introducing ERNIE 5.5 Flash Preview · ERNIE - Baidu ERNIE",
-      "summary": "Introducing ERNIE 5.5 Flash Preview · ERNIE &nbsp;&nbsp; Baidu ERNIE",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jWXdkRGhpYmpsaEgyN1FLd2lNd1dCTDZZa1BtTFZtNkZERy1mNDl5cnRwOVA3dy1Sa2JHTXZ1dXJhTkJDcnIyQjVmbVk1OEZodnZYUzR1WlhrSzFqNWttNTU2WndLQ28?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-09T21:32:08+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Kimi K3.1 Pro API | Sarvam Token Factory - Sarvam AI",
-      "summary": "Kimi K3.1 Pro API | Sarvam Token Factory &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PUG53SGhjeG5NRGhXV013cC16TzIyeWdtNjZZTURzbzRZa0tzMEEzbDRSWEVUNWU5RjZWcWgtbkIzTVJGR3ptWHJoajQxdlZvdlhwcGxrSV9GR2FMbnVwWjE3b2JnSlk?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-10T17:39:24+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemini 4 Carbon - Model Card - Google DeepMind",
-      "summary": "Gemini 4 Carbon - Model Card &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RM29OZF9TR192S1BSQ2RoUlhvVWluQjJVVUhUcEtfTjl4bWZPOEI0S1NySTJTZVJ4WjRBaFBGSURSZ0N5OHRKeExxNlFXbjFPUFRjdDZSUjdmRHBvUVVQTkg4MGZWR0pNOTVB?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-10T15:00:35+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemini Robotics 2.5: Accelerating Physical Intelligence - Google DeepMind",
-      "summary": "Gemini Robotics 2.5: Accelerating Physical Intelligence &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnFDRm1lR21jZXRpR2JUak1nSUpZeU9jSXkzRFVfanhaVll4clRtdWUyZzZFeXcwb2ZiS0NsUmoxaFZkcDlGbnJqa2lIM2hBdmNqb0hPTWl4UWc2LXFXcmRPbHF4Q2VzZWQ2UG96Y1FrUzE3dkVUT0dvNHkzLWN0Y25ZR3V1SVE0TGxxb1U5YVNfRUJxc25iaVZR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-26T07:00:00+00:00",
-      "company": "Meta",
-      "title": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli - AI at Meta",
-      "summary": "Introducing TRIBE v2: A Predictive Foundation Model Trained to Understand How the Human Brain Processes Complex Stimuli &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Rd2pOUU1CV2NoemxULUp1amQyRU02NkVBUmV1WnJfLVRHV0MyVFFPWl9fMTg3TUhhNFRibG4wbUU0Z2txeWc4MGRkYkdLLUJuMGVUWXh4ZnRJOERieDhNamhpVUxvZktJTENLdkFBVExVR2lmNV9z?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-06T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Introducing Mistral Large 4 - mistral.ai",
-      "summary": "Introducing Mistral Large 4 &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55RWFreEtWVXNoUTdCcnVmaDllQmJsLXNJbTk4bVZNWnF2bmE4azU1d0lzTGx0WnhtelRzZWtMdllmM2dXM3h0RlVVeXBkRTJfNlE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2012-10-25T07:12:55+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Developer - NVIDIA Developer",
-      "summary": "NVIDIA Developer &nbsp;&nbsp; NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBUMElPaTI3NkllcGQwekp0ZkhGczdqd2g4eEU2WENWdkFGVlJmbXFQTDlISnVnTFFGckg1YVhTakthb1E?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-30T00:35:48+00:00",
-      "company": "Baidu",
-      "title": "Baidu ERNIE（Baidu's artificial intelligence brand）_Baiduwiki - 百度百科",
-      "summary": "Baidu ERNIE（Baidu's artificial intelligence brand）_Baiduwiki &nbsp;&nbsp; 百度百科",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zLWtPaGtDWXRNSm5aMmNYRXV3Wk5QTGdfNnJVRzY3YUlaLVNSZXRLRlhpazJKUzZiSUZZLXFjOTMwTFV2T2w3bTlkUnBWLXJBNmRfcS1BLUh6dl95VXVfdWVPYw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-19T10:42:46+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam Models: Speech, Text & Translation AI | Sarvam - Sarvam AI",
-      "summary": "Sarvam Models: Speech, Text & Translation AI | Sarvam &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB3cmFHbDUwUExaQW5nRmdyRVI5T2Z0dGhzVUlTZGQ2ZHFMMFhGR2xVMWU1czU1LWFWS0ZxZXdBaFZBUQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-07T05:45:31+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Download Sarvam 105B Model - Sarvam AI",
-      "summary": "Download Sarvam 105B Model &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qRVJ5WUdUNWxMVVUzVnhXcEs4VFpTUGZZMmg0eE1aRldZQ0tDUWc0Y2ItT0x3SElfci1Zc0lNbDNzOThHV0RjYmNxN3NXai1jaDVkbEZpVm1Vclp4?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-23T07:00:00+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam-M multilingual language model - Sarvam AI",
-      "summary": "Sarvam-M multilingual language model &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xMmYzX1JXYUtSWm9yWXNyWjV1NDM4Q0l4VTdadTNFMDdMc1daVWUtV1pSZ1lkd3NrOXU4RHpzMWpMNWVBcEo2dF9ZdEc?oc=5",
       "kind": "News"
     }
   ]
