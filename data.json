@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:49:17.781208+00:00",
+  "generated_at": "2026-12-12T05:49:33.192329+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,94 @@
     }
   ],
   "updates": [
+    {
+      "date": "2025-05-20T18:06:31+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Robotics - Google DeepMind",
+      "summary": "Gemini Robotics &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyZXVlM25PNzZSQzN0WXdoV0Y5aWJuT09mYXpWU3g0S3psVE5nYVFNZGgtcmxXV3RyTmNpMEVRb01sYnlvMHlXQ2QwM3lPTU1VeGxDbkVOam1RMUE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-07T07:00:00+00:00",
+      "company": "Meta",
+      "title": "Introducing Muse Image and Muse Video - AI at Meta",
+      "summary": "Introducing Muse Image and Muse Video &nbsp;&nbsp; AI at Meta",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLOV9WdnUwRW1WTVZjVm9UaC1xeTV6eEFVV1hYOTRRMVZNV2lScWctc2NOR3B5ZWNEcmNaMmpNSkFTWHkwYlV1V1ZJejYyRFRqUjJmcW45VGItRXJ1bi1EVlc5R1Z3anFRNzBWM1ZzT2w?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-12T03:21:39+00:00",
+      "company": "xAI",
+      "title": "Public Summary of Training Content for Grok 1.6T.docx - media.x.ai",
+      "summary": "Public Summary of Training Content for Grok 1.6T.docx &nbsp;&nbsp; media.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlhFQzVfb191RnRQcGpVckl1TXNqdERTX1BETmZNMU41YTVRNVFmWDBVTTdXUWNmOVNYa19pR2xibHdodDRSTjNYQjMyaVFxRmhjYTFOcllQWTBsNlBsZlFqeHdnNWt2ZHY0aHpoWl9tVkVfb0M2SWd6S09HMWVBaGVWNUpLZXNQay0tMVJIS3U5Wk5DT1E?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-06T07:00:00+00:00",
+      "company": "Mistral AI",
+      "title": "Introducing Mistral Large 4 - mistral.ai",
+      "summary": "Introducing Mistral Large 4 &nbsp;&nbsp; mistral.ai",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55RWFreEtWVXNoUTdCcnVmaDllQmJsLXNJbTk4bVZNWnF2bmE4azU1d0lzTGx0WnhtelRzZWtMdllmM2dXM3h0RlVVeXBkRTJfNlE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-03-12T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon Nova is now available in AWS GovCloud (US-West) Region - Amazon Web Services (AWS)",
+      "summary": "Amazon Nova is now available in AWS GovCloud (US-West) Region &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcS0temtpMlVzbUJialpjcnZwMEpzT1NhYWNtM01iZGw1WENQZW5PTm1pOW1Gdkk2SGx6NjlSQXpLRC1uYnpDbFRyZjU4NTZLNVR3dmdYbERROGxYdUxXNzdQbTViX3Z2Y1l1Rllpbk9NeFExeWtPSlg3MHN1MXcxekdGYXIwQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-10T17:19:36+00:00",
+      "company": "Databricks",
+      "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI - Databricks",
+      "summary": "Genie Code CLI is Generally Available: A local coding agent for data and AI &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUy1uQkVkaWFhM09fcUhyYS1GbW1zaXlDZFo5UGp2WWg5MFRWNzZiMGFCMm05WkpJd3ZoQzZ4MmQwc0xqSG5EQzBQckxTc0prRERSdkY1WVZvOWptOTE3c29oUllOSmtQTG9NUFBGUjlURFRfQS1zb1UwRUNxTC0xVUhjU280bnVnNFI3N2NLd2VTWnZTMHdleGxXVU5MUQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-11T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "Introducing ERNIE 5.5 Flash Preview · ERNIE - Baidu ERNIE",
+      "summary": "Introducing ERNIE 5.5 Flash Preview · ERNIE &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jWXdkRGhpYmpsaEgyN1FLd2lNd1dCTDZZa1BtTFZtNkZERy1mNDl5cnRwOVA3dy1Sa2JHTXZ1dXJhTkJDcnIyQjVmbVk1OEZodnZYUzR1WlhrSzFqNWttNTU2WndLQ28?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-11-11T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE-4.5-VL-28B-A3B-Thinking: A Breakthrough in Multimodal AI - Baidu ERNIE",
+      "summary": "ERNIE-4.5-VL-28B-A3B-Thinking: A Breakthrough in Multimodal AI &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nejFvNlRRVEhMZGJBNnBtMGgwSUZLb0h4TUJ2d0VaTlRRTHZYa3hENmFJQXYtSmVhZGdvRUhTRU9GWDc0OXAxSGszU05rT2w4azd4UlpfdGdaLV9hRk9fT254UFNacjlFcktVMDJqV3BFS2RMM2JqLQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-09T16:56:02+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Legal Counsel - Commercial Contracts - Sarvam AI",
+      "summary": "Legal Counsel - Commercial Contracts &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHLXp6MGdFY0FsM2VNd3BEUUJ3MUU5enFzYzZEQ0FBRWdUM1g5Q0NkVlUtNnk0ZkJIQms3N3A5NXc2XzlYMUcxRWpqQmFkLVNMcHdteXhBSl9zWVpTOElmY1Q0UjZNNkU0ZTQzMXd1dzBvVXdvSTZoVGRNWQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-30T08:22:30+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Coding Agents | Coding agent for long-running work - Sarvam AI",
+      "summary": "Coding Agents | Coding agent for long-running work &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLcWYzSlZ6LXVSOGdhLVVxYTBXWnYwS21wb05DVFAteXZlRUd4SnZPTTc1V25FQmdIeGtWZ0swOGRlT2hfdUhRdjRvYjZ4WkhnaHEycXdRYw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-11T13:47:18+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build with Sarvam AI in OpenCode - Sarvam API Docs",
+      "summary": "Build with Sarvam AI in OpenCode &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYjRzcE1DOGV1N3hWNFAzOVlicXBpeXVRS2N4TlZ4NTloNDBRTWZQTUFKRWs0VzhZNGE2YXIwZFQ4a3UzRlhJMDlhQjlzNW1OXzRoYk9od3NtUlU?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-11T00:35:13+00:00",
       "company": "Anthropic",
@@ -4473,94 +4561,6 @@
       "title": "Gemini 4 Hydrogen - Model Card - Google DeepMind",
       "summary": "Gemini 4 Hydrogen - Model Card &nbsp;&nbsp; Google DeepMind",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSWIyVFNhRzBhY2kxdlVFTTgxeFBQZzJVWDBSSEJUSWwyWFRNZ3cyUU5rYWZ2bVVRSWs4cmZNN2NrVmxxRFZOOEpVYmV1dEV0NGM4SDN4QkRidWFYUkpLOG1lMF9EUktFbEIzaFVn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-11T09:20:40+00:00",
-      "company": "Baidu",
-      "title": "ERNIE 5.1 Officially Released! Topping Multiple Leaderboards — A Model That Writes Better and Understands You More · ERNIE - Baidu ERNIE",
-      "summary": "ERNIE 5.1 Officially Released! Topping Multiple Leaderboards — A Model That Writes Better and Understands You More · ERNIE &nbsp;&nbsp; Baidu ERNIE",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwdmdTN0EyYklVai1lR0MtaE1zQmNmLWtST1oxWDhKZGxndlFoUXZwb0ROWkR6UUl1YWZLWG5MdktFOGV3cVhUNHN5UzNGc2x5Skh5Nk9qRGpWTnFob1dnZmdZdEYzcVpLSUk5ckRaRQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-03T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing the Services Track and Partner Hub of the Claude Partner Network - Anthropic",
-      "summary": "Introducing the Services Track and Partner Hub of the Claude Partner Network &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSHlhS1hiNk9fQmJqWTJpQVpvRHFqNFNnSmVQemlpX0xBZWkxS0tGNVFxelhxTG1jR0NZRG9aNERIN3liMXZNdV9jRkJqRUw4b0pIUDdPX0psSlRtbFhNV21LeVJ4MjRP?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-13T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing Claude for Small Business - Anthropic",
-      "summary": "Introducing Claude for Small Business &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaGlNU1BTa0ZESnJCcWhQVnB6anhtUDJOU28wYVhGTEJNcnNUbWdIeFRyUGpzMkFhR0dMbmg5Y2lCa3JHcDBmQ1NGYnZRcjJhOWdMMHVHUHp1V2dmZmtRcU9qTVpCOXM?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-11-03T17:37:44+00:00",
-      "company": "Google DeepMind",
-      "title": "Google SynthID - Google DeepMind",
-      "summary": "Google SynthID &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKdG5EaDBoNVh0NVRCRFJMUTc2aHZGclJjcktuNWplMm1WakFFVFB6U3J5NmZSSjZVT05XbEpDWE9reVFDUVFpVXY2eC1vcTVu?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-10T12:08:45+00:00",
-      "company": "Google DeepMind",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth - Google DeepMind",
-      "summary": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUlo2UThlRWNiS3o3M2FURDhTVUwteDMxYjBrM1FjR19YUFF0SUJiejVDdVhMdnZNeHRGQXVPQU1Ibk43ekFfY2RFSUE2Zm1Fc3NsVlZTMDZ5ajRmdjZfNzVpcnJzVFdK?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-12-09T08:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Devstral 2 - Mistral AI Docs",
-      "summary": "Devstral 2 &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OajZ5cWJrOUYxUFdCXzctWHFYOFlnNmY4XzZyRGJWVW9DQjdtcHhVaGwwVFZ3T2ptRDFQcDdiMUJsUTI1akJBTG1jU2VGdGlnWWp1eU9ueGlNOU0?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2019-08-29T10:26:06+00:00",
-      "company": "NVIDIA",
-      "title": "AI for Healthcare and Life Sciences - NVIDIA",
-      "summary": "AI for Healthcare and Life Sciences &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pcERoZTFRZ2lZLXRPWS01VmhqQnZ4SjVPRkdXcVNxRGI2bTFZUlgwNzJHS29KeG9PSll6YzRuZmkydnhGUGlsaFpic0RYUF9naDh2S2xEdFJGOWpkUm1OaGhIdTdXTzBKamlLUmx0alZ5bVU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-01-13T08:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA and IQVIA Build Domain-Expert Agentic AI for Healthcare and Life Sciences - NVIDIA Blog",
-      "summary": "NVIDIA and IQVIA Build Domain-Expert Agentic AI for Healthcare and Life Sciences &nbsp;&nbsp; NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hOFNqeFRvdW5ySVMwaHJCQUYyQXJEVUZmRHJaektjTFE5QkdfcUNWc09fZEVMbVVHSXo5Q2theVhlVXlHcVR0cVNULW5wWEFCdjFRMVc4emwzdk9DYjE2LXcyNnRHZmZ2LWc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-09-04T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Updating restrictions of sales to unsupported regions - Anthropic",
-      "summary": "Updating restrictions of sales to unsupported regions &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlh5ZjB0TmpYeU1mZGZnMkd4a2MwdUVxaFNuT1lqTERhdU0xb2V5SkRKSW9rSlVac2tzRENLR1J0VlZPZUVEUHNoR2E5UjVzcGYxMGFwRi1YV2VVSkRxSFVUM3ZHZ2g2b0QxeVc3MWhTU0VDUjRHSW00NW81emhiSncxRHlqUHNreG9NeA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-27T13:23:54+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemini Robotics 2.5 - Google DeepMind",
-      "summary": "Gemini Robotics 2.5 &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WldRRVdjZER1ajZMMm9fOXZ3Vm01dlRJVmdxVHFhWTQ1R1o4YWxIdmo4WnFKaHhtZlJiWkdFclo5NW1jZUtLUTBheHVGZGxsVXhyaWhEcUtLTENVSkw0Sw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-10T12:07:17+00:00",
-      "company": "Google DeepMind",
-      "title": "Formal Verification of Signal’s Protocol with Gemini - Google DeepMind",
-      "summary": "Formal Verification of Signal’s Protocol with Gemini &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUlo2UThlRWNiS3o3M2FURDhTVUwteDMxYjBrM1FjR19YUFF0SUJiejVDdVhMdnZNeHRGQXVPQU1Ibk43ekFfY2RFSUE2Zm1Fc3NsVlZTMDZ5ajRmdjZfNzVpcnJzVFdK?oc=5",
       "kind": "News"
     }
   ]
