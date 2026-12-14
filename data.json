@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:20:22.346371+00:00",
+  "generated_at": "2026-12-14T03:44:40.014953+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,86 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-10-06T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Expanding the Cyber Verification Program - Anthropic",
+      "summary": "Expanding the Cyber Verification Program &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HZElZMTI1d1F3R09RWTFKLU1xMXViLW9fRF92bDNFcjZxTzViUHprTmRCOVR5WGJHOWNEdS1IaEZsZjBPRU0ycFB6M1Rpd2h0ZkZwdk1wZWJUdzc5cFB3bG93RWRYQzFI?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-11-03T17:37:44+00:00",
+      "company": "Google DeepMind",
+      "title": "Google SynthID - Google DeepMind",
+      "summary": "Google SynthID &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKdG5EaDBoNVh0NVRCRFJMUTc2aHZGclJjcktuNWplMm1WakFFVFB6U3J5NmZSSjZVT05XbEpDWE9reVFDUVFpVXY2eC1vcTVu?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-20T19:44:54+00:00",
+      "company": "Mistral AI",
+      "title": "Chat - Mistral documentation",
+      "summary": "Chat &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54SUpsQjJoZG1sSy0zdERiNGY4ZENPZzNCc295MmcwLXdMbms5UTF1dC02V3gwUjdpSklnRkg5SjJLa09NNlNxbGd0VFJoYnhtLUd3?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-04-23T07:00:00+00:00",
+      "company": "Microsoft",
+      "title": "Introducing Phi-3: Redefining what’s possible with SLMs - Microsoft Azure",
+      "summary": "Introducing Phi-3: Redefining what’s possible with SLMs &nbsp;&nbsp; Microsoft Azure",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMm5RY3RnSEhqcWpveDJRZlR0YnQ4TzNXTEN4RmoxN011LXJVWWwzNVQ0S0MxS1IwdXZ6eUpZeEJ5NnF4SmpLZnV0bFJjVHBXMllITEd2cjUzSTRiMlN3WXVabmtCZDZDR0xVQXVYd0xpYXVMTXh2RklhTERibUVscWV4cF9UYW9HbTN3SnpGME1nMlpVTDdPVA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-05-03T07:00:00+00:00",
+      "company": "Microsoft",
+      "title": "Announcing Phi-3 Models - Microsoft Learn",
+      "summary": "Announcing Phi-3 Models &nbsp;&nbsp; Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQi1PQ2hjQjNzcE9PNTRCZk9OVHI3VDVvbEhOR2YtckJ2WWgwRU53WlJtd3MwUDgtVmJBNk5kdlZOTVVNQ2FiNm5Cek1nODFsM3BDNjNKaVlMcGUtMkhBUXZVSGN6WWVZbHM0dFJEaEtqVVFmNHNvdkktUQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-11T22:51:41+00:00",
+      "company": "NVIDIA",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog - NVIDIA Developer",
+      "summary": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog &nbsp;&nbsp; NVIDIA Developer",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXRYTXRTNnV5TmNfNXZLNmZ4bXdVTWJDeF9RRjlVZHFJSlJGd3ZyUjVqajkzR0FSZllFWmZ5cFlIckNKNllybDJ3RGp6TjlVRW1lZDBtMUFLN3A3dW9fS1F5bzFBZ2M0d0xxYW4xUDV4RVlKUEJBZnNURi0yVURqVXlxSldSZXljV3pHUWJybWZIeUU5WXRUV2VkMS03cVE5YXFEd3AwNlRkNjBKcWZJcEljbTU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-03-23T21:06:00+00:00",
+      "company": "NVIDIA",
+      "title": "AI Models by NVIDIA | Try NVIDIA NIM APIs - NVIDIA",
+      "summary": "AI Models by NVIDIA | Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WY3dqX3k2blRGNlVoZFB6X042aUlybm1SWlNURmxBVGU2emNMbGQ1Nzc4WjBHMVhFZ2JRU2xIeklRNWp5blE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-04-15T14:49:06+00:00",
+      "company": "Baidu",
+      "title": "Real5-OmniDocBench - 面向真实场景的全规模文档解析基准 | PaddleOCR - 飞桨AI Studio星河社区",
+      "summary": "Real5-OmniDocBench - 面向真实场景的全规模文档解析基准 | PaddleOCR &nbsp;&nbsp; 飞桨AI Studio星河社区",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ha0NnRl8wVWxlb0x5bjNIOVhGb1NkaWNpQW9jczRCQlBoc211UXgta1BSX3Y0NEhweEZlRkkya1hzNW1HWm1CZUFqajVvb3BzbGlvaUVndTEyUQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-08-11T11:53:59+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Deployment Engineer | Careers - Sarvam AI",
+      "summary": "Deployment Engineer | Careers &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Wb3IwLUpDbHRfMzBjWTMwaHZXVU11NUJBd0RlOFBhNkFuUGJ1b1FzSWpWQkFycFFTZEZPVi1mNEtfQ0pUazB4d0hVSWJyX0JFcFZRTHcwR1o4aUR4S2dua3VaUlRBaC1KMnFERTNWOENLQ1pCOW9uWFlHOA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-30T06:51:46+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Sarvam Vision - Sarvam API Docs",
+      "summary": "Sarvam Vision &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaXE5UFNpZWFfV1pvUERFMUYycklyeGgtc1BzNUxNRnFaUnlZbDNTUU1xNFE4U1U1Q3dFYm00VElPS2s3Qmx1NExEN2FHVHdHN21tV21rZkdtX0NDMzlsOGhxSk13Y2U2UWliaXZEY3ZYNW4tM01V?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-03-26T07:00:00+00:00",
       "company": "Meta",
@@ -4481,86 +4561,6 @@
       "title": "Announcing on-demand deployment for custom Amazon Nova models in Amazon Bedrock - Amazon Web Services (AWS)",
       "summary": "Announcing on-demand deployment for custom Amazon Nova models in Amazon Bedrock &nbsp;&nbsp; Amazon Web Services (AWS)",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHc1VWVaMGZPU19zMEc2TUFsZEM4em5JQkVuSWxwZlk2MkVkczJTX0tLSU5Vb1NUUnJMWHdCdlpFSWtaQzZfQUFTYlRWNFFmNTNiUWZWelIyV2dyNDRsZmZmdGlFbDhjaXo4Nl9LSjZ3Z3VKR1RhVm1FUEZCbFRaZ1BJNkZNRlRvZGNVdlBOaXJIS0FVdFctaVV1YUpyY0Q0ZEExZHNSaHNSdw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-23T08:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Detecting and preventing distillation attacks - Anthropic",
-      "summary": "Detecting and preventing distillation attacks &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUxlWTM0OXZ3cENhMEpobm5TWEM4cVRLOXRpRHlYSUZ3bThyNE1wcXhFY2ZCSkNHYUJEV1YtZ0VkSWxfVW9tc0lkVExFSFBhRUFPZENhNFNZQk5MNjJxQTdhT3dJYjl6ZUJseVplanY4R2NDcHdSU2RJWlV2MzlGYVhR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-12-06T14:38:47+00:00",
-      "company": "Microsoft",
-      "title": "Tải xuống ứng dụng, trò chơi & nhiều hơn nữa cho PC chạy Windows của bạn - Microsoft Store",
-      "summary": "Tải xuống ứng dụng, trò chơi & nhiều hơn nữa cho PC chạy Windows của bạn &nbsp;&nbsp; Microsoft Store",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95bkFYUkEyMFpydFR6Yk1JNmlONmgtblBQQnBDdnRKNk5BalpTUXdSdHJ1WVRXZDhlSVZ6amEyS0Z2S1FSVFZOOV9ZeVhqeGczVUxkM1F3RnBuZw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-25T04:58:20+00:00",
-      "company": "Microsoft",
-      "title": "IF function - Microsoft Support",
-      "summary": "IF function &nbsp;&nbsp; Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwaFJMZ1pWVjRlaE1vMU1HTXBWXzVLLUhGOVMzQU5Cb0FFSmFvLURHWkpkRmQ3ZW03N1NJTHhnRHpNdXpPQTU3VXdianRnS3RqTmVmTld2ZlZCdlM0Zi0wUHNzS1h1M3FrbTlReDdhUlU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-04-30T07:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation - Amazon Web Services (AWS)",
-      "summary": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTFVjem9WbGFJVktmd3dDSDE2UHk0MzRxOE9IWWJXOG5uUUtSY1lBRTVwTE12SENENEppbGtmNTQwS3hrSnNJQjRfZDdFM2ViZU5UcU5yRFpHYnlQLVdCaXNDUWtCYmsxeG5ZY1RpWDhQb1czenp0XzRRT0xXNXIwdWJkc0QyZFNTdHkxZnZXcXV6THl5Q0ZoNGU3alFjY2xscHlDZlJEdw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-02T07:00:00+00:00",
-      "company": "IBM",
-      "title": "IBM Granite 4.0: Hyper-efficient, High Performance Hybrid Models for Enterprise - IBM",
-      "summary": "IBM Granite 4.0: Hyper-efficient, High Performance Hybrid Models for Enterprise &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0haZE1fYzBBR29ad0hzQWUtX1U2a2JWTEFhV0V0SE84a1BGaEdPTGx1WUdBYmliYk4zWldzSFZQanNQeXpGVXVfQm9XLUtKOUw1eVJQTVBSMmV6bFVzLWJSLTQwYkdlWlE3c29SeHozdTFnUkRVLWpkamVHTDFBSGdBenBRNUlMYkkzaFhtZmxZOFlwdXRoUXhHMVdCbkliOFE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-02-26T15:33:57+00:00",
-      "company": "IBM",
-      "title": "IBM Granite 3.2: open source reasoning and vision - IBM",
-      "summary": "IBM Granite 3.2: open source reasoning and vision &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjJiem14c2ZBV1M0a3RJZElvT3JDRkdWQmh2YXhBUkJ0Q1E5SDJwMzJNWWNEaTFUbWFiYS0xeHE2MDhTaUF6cVNJUTU4MmJCUWpIQmZ2NVZTVTQtMXRmRmdfa21pVXVISGN0cG5BbmdqY2lyNmpsakU5R3MtZ0pqVHBuVm9yR01obXZSaTg5aw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-02T13:00:44+00:00",
-      "company": "IBM",
-      "title": "IBM Granite 4.0 Tiny Preview: A sneak peek at the next generation of Granite models - IBM",
-      "summary": "IBM Granite 4.0 Tiny Preview: A sneak peek at the next generation of Granite models &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbHM5YkZXWUlPcE15RjlqNFpjdmhmS0JhRGJISXg2amFtZzQ5Ukt5ZEZDRDg1a0hHdEpnc1F5bWdvdURZSTl4RFVueDBiODNuV25XMi1kSDlIVDhuRHR0LUNfXzlKOVZEZEk1Wktqbkl4TFRsZVpoeTNjeEUwVFRxTmFhSQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-10-09T10:40:23+00:00",
-      "company": "IBM",
-      "title": "Scale enterprise gen AI for code generation with IBM Granite code models, available as NVIDIA NIM inference microservices - IBM",
-      "summary": "Scale enterprise gen AI for code generation with IBM Granite code models, available as NVIDIA NIM inference microservices &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUVuNjc0bGU1d0VibmFEcEc1MXRrLUN0SjRhbW9NTUlTdTlHV0l2Mm8zemZYSW5YWmFKZGVMZDRuRi1SZGRzQWFiQ2ZtMFVZMlpPUXVQVjFBVW0zSlJZZW5odmNndGV2VDNpMXZCakVEWUdCNE9Xa3IyX0k4ZEJOZkRHeHNtUGdQUVVvMUFvc3diczVYakFsQ1ljMXZNMHN1SkxGV1dvS2NCbEhiaVZV?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-02T08:00:00+00:00",
-      "company": "xAI",
-      "title": "News: Research, Product & Company Updates - xAI",
-      "summary": "News: Research, Product & Company Updates &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiM0FVX3lxTFA5M2w2Tm1Kd0l0LTNhWUk0RGFSRVE2V3p0a0o2dzlmRlducGlxTFhuSjlKWQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-09-27T15:21:42+00:00",
-      "company": "Mistral AI",
-      "title": "Latest news - mistral.ai",
-      "summary": "Latest news &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBUM3NrbTVBR1B3Y1BTbGplTjBfUnR0djFGZkJGMjlkOEI3ZDd1ajRwdExRWUl1V1lGZGZzWQ?oc=5",
       "kind": "News"
     }
   ]
