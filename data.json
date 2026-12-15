@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:44:40.014953+00:00",
+  "generated_at": "2026-12-15T10:01:20.598251+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,94 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-24T17:56:03+00:00",
+      "company": "Mistral AI",
+      "title": "Timestral - Mistral documentation",
+      "summary": "Timestral &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Jc1ROY1BmS2c0ajZUajZWVmZpX1VZb2I5VzVTczlEYXcxUjFnMXBsbDVwNkVETjBvMUs3Y1dkMXJNMzExcjlxWDZ6TTZGRzNDdVE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-24T16:59:02+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral Mini Transcribe Realtime - Mistral documentation",
+      "summary": "Voxtral Mini Transcribe Realtime &nbsp;&nbsp; Mistral documentation",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MVGNmRWZjQk11ZWtHUVlwUmhsODhFa1N1OGtHZ2RoQU9zeGtzWmVic2Q5cXZiempRREFUb2JQREpnaVk4cndHaFRjRHRjc091LWZoeTc1dVdwWnFqMHFzN2hiSEFSdzJsNllOUkNMM2k?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-07-15T07:00:00+00:00",
+      "company": "Microsoft",
+      "title": "Download Microsoft .NET Framework 3.5 from Official Microsoft Download Center - Microsoft",
+      "summary": "Download Microsoft .NET Framework 3.5 from Official Microsoft Download Center &nbsp;&nbsp; Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCMXJnYnVOVmhXVmVPeEtCYmoxSlZIRm5VZVZDZU1qN1VOUmY5MmhLcWdKdm9GNjFJV1Y5Z0x1N0tKS3Q4Q3dueVZJUW9saDFuRjg5ZGRjQ3lKNWh0VWJuNTdnVE01ZEpHUUhz?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-14T22:56:45+00:00",
+      "company": "NVIDIA",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better? - NVIDIA Blog",
+      "summary": "What Should Companies Invest in When AI Models Keep Getting Better? &nbsp;&nbsp; NVIDIA Blog",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52XzhFTS01ellEbGQ5Y0Q0d3JveGtkVWlFVkVpdHdOOWxoNVBySlh1OHgtLWRmdFFlSG9MU29OUk9SMlJjVVpoRnNjazRvOGtBTzFtaThaczY1VkJvSkNWSlROVTZsSVlEQmVYWkpjYjFtVGExdmtyUTAybVk?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-04-30T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation - Amazon Web Services (AWS)",
+      "summary": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTFVjem9WbGFJVktmd3dDSDE2UHk0MzRxOE9IWWJXOG5uUUtSY1lBRTVwTE12SENENEppbGtmNTQwS3hrSnNJQjRfZDdFM2ViZU5UcU5yRFpHYnlQLVdCaXNDUWtCYmsxeG5ZY1RpWDhQb1czenp0XzRRT0xXNXIwdWJkc0QyZFNTdHkxZnZXcXV6THl5Q0ZoNGU3alFjY2xscHlDZlJEdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-08-07T17:58:02+00:00",
+      "company": "IBM",
+      "title": "OpenAI’s open-source models available on IBM watsonx.ai - IBM",
+      "summary": "OpenAI’s open-source models available on IBM watsonx.ai &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZlRkRVlIUlc0RVA5VGh3MGdlcDA2Zmg0VW1TY1R0bzVTYldkeFIyOG5zOEVFanNUV0ZUeGQ1LWMwczBrY1VWSWN3UDd0WDVTVWRvanUyZU1nandxMlFnRzFLUXVCRk5KU190VElmX29xSDhpVU1DTGx3MFd5NXUydU55cjllc21mZnNRNlJ3NnlLYkdUcF9RVA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-11T13:25:24+00:00",
+      "company": "Baidu",
+      "title": "PaddleOCR - 文档解析与智能文字识别| 支持API调用与MCP服务 - 飞桨星河社区 - 百度一下",
+      "summary": "PaddleOCR - 文档解析与智能文字识别| 支持API调用与MCP服务 - 飞桨星河社区 &nbsp;&nbsp; 百度一下",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RcS1wMDZzbXRzT1QwZmNJcUVqN2U4bjRaZ2ZTbklkbktidXppS0lKaEpSc3NpcGN6THRvNFZuYTFIbHJqNm5tX1RvR2w?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2010-02-21T01:28:23+00:00",
+      "company": "Baidu",
+      "title": "Investor Overview | Baidu Inc - 百度一下",
+      "summary": "Investor Overview | Baidu Inc &nbsp;&nbsp; 百度一下",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5JRVBYNzF2dktSTXpYcm5tai1DZXdaeFFiTXdQeXA1dWlCOVVsd2hzVzdMSWdNa0Zr?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-29T09:25:47+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Software Development Engineer 2, API Platform - Sarvam AI",
+      "summary": "Software Development Engineer 2, API Platform &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bVVRdi1IZzVpeUY0cnF0SGVRSlQ5aG1sVExWQk8zR0V1OGRpZW9tR1BhcmpNWHpaQTZHS0puckh2NmlYdjJWSWdEMG1Qb1ZRcDVoQ21kQ1RwRVJ0ZVM4cFQtWVVPZ2dGdWRuQVF4U0loZ1VNaWhwYVpBaw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-20T06:22:14+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Choose a model - Sarvam API Docs",
+      "summary": "Choose a model &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUm1TckRxVUdrV1RVR0dOVG9yVk82aU96Y2d0U0pxd1Q4X3RDMUJwU1N5dzFEb2pENGV5TVJqYnI0bGNsQzNnX0ZraEY3NThPZS13WlNQMzVmOGRITE5tRGxRcjBNUGlNejg2TVF6MjNzRDlYY2dLOF9MZnlpamF3b2JPMDhHbUU1V1ZjQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-08-17T07:00:00+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "customer story - Sarvam AI",
+      "summary": "customer story &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rVFRtM2FKeUxhYWx5UkhHM1NhbFhXQlVjUkd5elZpN2FkWDM1NF9kdVBEa3lNZzloTkNZUDVxY2NXQUIyQW5zWm11RQ?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-10-06T07:00:00+00:00",
       "company": "Anthropic",
@@ -4473,94 +4561,6 @@
       "title": "Grok Bot 101 - xAI",
       "summary": "Grok Bot 101 &nbsp;&nbsp; xAI",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YcGY3eTI5b29XNmlYNFUzTTRlUlByZWNUVTVSc294eTJEU2tyRUhZYzVlOWx3TlhOLUJqNDhVcTRkX1Q2eDdycS1adWk?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T16:07:30+00:00",
-      "company": "NVIDIA",
-      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain | NVIDIA Technical Blog - NVIDIA Developer",
-      "summary": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain | NVIDIA Technical Blog &nbsp;&nbsp; NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORER4YUMzampBckdKb0tzOWMtbGt0eVhxakFkb3NvTGxMNEdRdmJGbkVYVU1fVjVLNjJWTVg0NVdwWjBfTEpDeWJrRDZWWUpqVTJoSzhTX2hFRmhaWmp1YWdVWjhKaGRzQ0VBalhHUGRBS1lpUHZtZnJmeGRxb1lCdHRuRndNWHFPX3pITzR1X2RjQl92WmQ4LUJodlZ5MFdSS3c5ZVdsUnRPYVRkWkhpWQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-11T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "nemotron-3-super-120b-a12b Model by NVIDIA - NVIDIA Build",
-      "summary": "nemotron-3-super-120b-a12b Model by NVIDIA &nbsp;&nbsp; NVIDIA Build",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1NDczbjYtOHpPZ19qRUdSQnpjRWN1NkF0Y1A3X1ZmcUhoaVYyZTR1UTZuMzc3SnZYOTJONXdNRF9EYlpBaktWbklJOEFWOFNKdHdEbHNkb292c0JxNENhM1dXb0tJcUJjOEE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T23:09:06+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab - NVIDIA Blog",
-      "summary": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab &nbsp;&nbsp; NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BSlc0SnE1YXVZbUtRTFBjTEZVNnQySGFzbEtIUi15YVNpR3R3cGFlWXU2eW1XRmRSaGxjb0RDb3hzY1Vlb1FoSzI3emo0aVRYMGVXZWdybmtYVGhMUEdEZVFhZ3RlTkNZd0E0MzNzSVQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-04T04:55:13+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Models | Sarvam Token Factory - Sarvam AI",
-      "summary": "Models | Sarvam Token Factory &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KazNLTkpOa1l6N3Z3TjFMMExiSmdOR1RsNkZIRzBQVmg5eEFTSFZ3bUpBa3Z4MnVIYlRRNjJROF8xUm5XekZKR3RVWWt3Wmo3RTZ4SA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-30T06:47:46+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Token Factory: OpenAI-compatible LLM API by Sarvam AI - Sarvam API Docs",
-      "summary": "Token Factory: OpenAI-compatible LLM API by Sarvam AI &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kS1p2NWxhX08tRVdTOHFLQ2FxOG12S1hxOTJReVpoMnJvbzdDblJua2hqTzhTS19jZVRlQVQ5cE8wNXhwR1lzX0MtVUhBdnAtX1E?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-02T18:44:30+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam Token Factory | Open models, Indian inference - Sarvam AI",
-      "summary": "Sarvam Token Factory | Open models, Indian inference &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TLU8zMkJlOUlMMTc0dlRKWFQzOXBucHV6OHZOT052aURzQ0RlYmhUZ2pMR25abnVmcHBIQVlSbTlrRFM3VXBpRDVRaw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T20:03:09+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Introducing Sarvam Token Factory - Sarvam AI",
-      "summary": "Introducing Sarvam Token Factory &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83V0tPeENuUWtsM25nWXctSWRhdXNJalkzTjhQaXdieWVFYnc1OGpfOHBYUGVtV2l0LTdMUEZEQ0hmTHdWckZPQmNXLV9yZkN0T2hZbFZnUGdjTGZr?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-04T18:44:04+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Token Factory Pricing - Sarvam AI",
-      "summary": "Token Factory Pricing &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95ZjFoelNndVQ1M2pVWmdsbkxpOGVNdjAzanNKZEIwbEE2WVdGRENzLTJTU1BSNDE2a2ZHNlBLQ2ZlNGg0d0h0bWtmeVZrRDlOVTd4bXln?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T02:13:39+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Qwen4-Max: Your New Teammate Has Arrived - Qwen",
-      "summary": "Qwen4-Max: Your New Teammate Has Arrived &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKVUtuODlrcjNUdVBTMEkwR3lwNWVpSDQ2UmY0SjNXUGZzQ3pQLXM5TFNER05UWlZHRnhkZWV1N1FZUzcxWm5vMg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T16:04:02+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents - NVIDIA Newsroom",
-      "summary": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents &nbsp;&nbsp; NVIDIA Newsroom",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORzMyeWZXb2Q2WWk4cFhhNW5xbW1wN2piRFpkYVRUanNEZVlhdnQ1Y0pnVzJwMmxwWE9fOHFIeWM5OFFjMU44SEY5Z0N1akZCeDZpaHRSdWZzNHVlT210aUxkMkhNRWtnY0NMSGJwRm5SSVg3THF6V0pqM3dqUnJrSHFfMVViSThGNjltVEdHanpDQk1jZThINm1MUDJyLWtyQnJKUlREbkVyLUlWQVZCaQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-07-16T07:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Announcing on-demand deployment for custom Amazon Nova models in Amazon Bedrock - Amazon Web Services (AWS)",
-      "summary": "Announcing on-demand deployment for custom Amazon Nova models in Amazon Bedrock &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHc1VWVaMGZPU19zMEc2TUFsZEM4em5JQkVuSWxwZlk2MkVkczJTX0tLSU5Vb1NUUnJMWHdCdlpFSWtaQzZfQUFTYlRWNFFmNTNiUWZWelIyV2dyNDRsZmZmdGlFbDhjaXo4Nl9LSjZ3Z3VKR1RhVm1FUEZCbFRaZ1BJNkZNRlRvZGNVdlBOaXJIS0FVdFctaVV1YUpyY0Q0ZEExZHNSaHNSdw?oc=5",
       "kind": "News"
     }
   ]
