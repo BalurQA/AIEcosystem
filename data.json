@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:54:18.194961+00:00",
+  "generated_at": "2026-12-16T21:00:24.983873+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,134 @@
     }
   ],
   "updates": [
+    {
+      "date": "2023-03-08T08:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Core views on AI safety When, why, what, and how - Anthropic",
+      "summary": "Core views on AI safety When, why, what, and how &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RSXEwQkhIekYzdnV4a3lqTW1TdEpMeTFNWDZmc0dzcGp6SjRicnJXZFFxSjNuT3VaSjB1Y2dWcXhHdnNncUNCdmhVck1iVUVYVF96dGpzWUN0dVVaLUlTTmdMWXI?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-09-02T16:00:15+00:00",
+      "company": "Google DeepMind",
+      "title": "The Fairwind Program: Gemini Cyber Models for Defenders - Google DeepMind",
+      "summary": "The Fairwind Program: Gemini Cyber Models for Defenders &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XT1o1dzdFUTVJY3Z2dXY1eUd3R2ZKeUF0Nk9kQ1JmMG9xNnRhR0h4WVJZSy1mVjN6MndEM05UYVJVMGw1ZTY1X0YxbzBmLXRtNGgw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-28T09:04:17+00:00",
+      "company": "Mistral AI",
+      "title": "Vibe Code - Mistral Documentation",
+      "summary": "Vibe Code &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZQ1F6UVg3OC1weEhTUzY1V0dWSzhWcHBCdTgwT3VTWEZDZVJBQXFGR29HdkMybURTSURKb2lGNGlob29qQjRUOA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-08T16:42:29+00:00",
+      "company": "Mistral AI",
+      "title": "Crashstral - Mistral Documentation",
+      "summary": "Crashstral &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXTmU1MXlEQ0tEbmhCeGJQcUp0RW9LeFgyVHVwaEo2aHVUaHo3MXdlMDNDX3BZS3lfdk84Wlk4VzRNVnMxdHFGb0RXd3V5UFBrdElGUmZXUjZ5T1J4TGhwR2xEb0c2NVpH?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-30T10:28:12+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral 3 audio model family released in Public Preview - Mistral Documentation",
+      "summary": "Voxtral 3 audio model family released in Public Preview &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEJnVHJQbnZia2VuVzU2TjZVSktnMlBYM2pVUGJkdUFoOG9lajlScXV4MzZvLXhQRV85bm9SWjlVUFJoY2ZmYV9ZdHpSM1c1VlprTlQ5V0xodHJhX3BSVkxpLVl4bjgwcnZOWnhKT3BGbE5oSFI2OEhRVm1VT1Q1SUZucXpiem9FeFA4U0hheDBYSzg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-11-19T08:00:00+00:00",
+      "company": "DeepSeek",
+      "title": "DeepSeek-R1-Lite-Preview is Now Live: Unleashing Supercharged Reasoning Power! - DeepSeek",
+      "summary": "DeepSeek-R1-Lite-Preview is Now Live: Unleashing Supercharged Reasoning Power! &nbsp;&nbsp; DeepSeek",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14RzBVM253Zk90Y1diOGJpWUVnN19PSWZWdVN3U0tyQU43YkgwcDVwXzNlNUFBMzJsT0haZF91TmdMQVZubHBoY3NVWTdERU1jaHJ0QVQxNVl0QjcxSkE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-10T08:00:00+00:00",
+      "company": "Microsoft",
+      "title": "What is Microsoft Copilot? - Microsoft Learn",
+      "summary": "What is Microsoft Copilot? &nbsp;&nbsp; Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nUkp0b2FzSVQwWTdqMS1wcmhOelp4Sm13S08xNXNZMW1YWXI4MW00d2VqNXphYkt5ZHhWdnJhTFdvV2RJOU9IYTFLQW1NUkNuYmVXNTZidllRSkdrSkg2bUsxamFNMHd0Ml80emN2VzU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-09-24T15:40:36+00:00",
+      "company": "Microsoft",
+      "title": "Microsoft Copilot Studio | Create AI Agents - Microsoft",
+      "summary": "Microsoft Copilot Studio | Create AI Agents &nbsp;&nbsp; Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fSmdFbEkyNHhoT3VvdmNtMEtHWG4tSG1ta3A1N1d3VHdsNmVUN1B3cmRSdUpFYjVWWHlXQWVtU25CQncwLWRicmVENmFtdUp2bmRYSmlYbVVvT05lZ0dwbmhNcHhWenlkLTU4Q1BCbkw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-12T20:20:59+00:00",
+      "company": "Microsoft",
+      "title": "Sign in to SharePoint - Microsoft Support",
+      "summary": "Sign in to SharePoint &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblRlV2d3QzhGUGhPX2hGU1dtN2ZwWjJtYUNBNUFkVUpDdTVSSzRqYUxjdUN2WHdaU001Y1h1dHYxMGRfTmZCYndRZ1NMd1BaMHJSbFZfbUd4Mk9QWkloOUxfYm9ITHM1OTR2bGVPNmFpX19tSHB5V2d5QWJITlB2bS15TXZOUEtKWlNKR3c4YjA5RzdDd1RzNlRsMlQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2017-06-25T12:51:17+00:00",
+      "company": "Microsoft",
+      "title": "Nonprofit offers - Microsoft",
+      "summary": "Nonprofit offers &nbsp;&nbsp; Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XX08wRUhXOXVydGs2R3JWV0JXcUcxU3ZWaDh4ZjhkUWhvT201UG42aTRXSmo5R1JIN0ExbFRCZzRSeTJBbFM0?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-15T08:15:31+00:00",
+      "company": "Microsoft",
+      "title": "Send encrypted messages with a Microsoft 365 personal or family subscription - Microsoft Support",
+      "summary": "Send encrypted messages with a Microsoft 365 personal or family subscription &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlRxWmNaWldrTEtPamFPSXlRWkpmSTlzV0I1N3BnOXJYMURWb2FrLWdJdF9NcGcyTFl1MDY5V2RJV3p3YWQ5TzQ2T2VLT2lnNlUwaDVDQVJ6Y2h1VlBCZ1dudzV4Tk1qSm5ZLUlTUEtZQnRSRk9EVVBNS1dnMnNLZ1djdEtDV0JzdWNjNUJoMEc0amQ5TERlaFdiX2M1OVFwNnJJajNhVHlUb01OQ05PcTFlU0lXSkNzRk92TQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-15T22:30:56+00:00",
+      "company": "NVIDIA",
+      "title": "Model Card | NVIDIA Nemotron 3.5 Decision 8B Model by NVIDIA | NVIDIA NIM - NVIDIA",
+      "summary": "Model Card | NVIDIA Nemotron 3.5 Decision 8B Model by NVIDIA | NVIDIA NIM &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GY2RzbDBoUklKd2xlQ29FNTZGV3B3blk4NXBQaUpsMnhhOXBzR3pMa3RuejhWU0NrWlk3M0JfMFRpdTFxbmhSV0pWNVJUQUZDM2ZMb2Y2dEhjejBuRlpXenVwdG42bHZud2tiTUNpUkxLM2pp?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-09-23T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon Nova Act extension: Build and test AI agents within your IDE - Amazon Web Services (AWS)",
+      "summary": "Amazon Nova Act extension: Build and test AI agents within your IDE &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQW5IWHNPRFo5NmpqN3lITG1ZTlV0RUpkLXRNMEJRQzBZN01WZGRwcUk4Si1qWEV6a2NwdDRrRDhOTjhtV0tScy0xSUg3VmlJLWdNVThkeW40Y2JFRTBqWk1xWjJJb0gzTXFvZWZKOWVwYnZJVTd2ZjZ1TXl5U3Qwc05SZHdnQmNMMXlTbGpsT0RBS1h5SXVYR3c5cFFxSkpSNEZtWQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-16T13:33:24+00:00",
+      "company": "Databricks",
+      "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI - Databricks",
+      "summary": "Introducing Unity Ontology: the open, governed context layer for enterprise AI &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmIyNGgzdmljRTI2S3JPVGwyZHp6TlhwdW1tRm4waURleUNHTnA3WXpETVpPY3MycTNfMzBaeEVRbkpKclNwMTdwdUFmVGUwV1Nkd1E5Z3lyYTJvaGl0d1ROUS1NWVVqV083UVlKQ1VRSzQ2dHlfX1puWDE3ZEVpX29EQVJ6VXRSNEF5dVc3cUhNS0ZzUDZKWEJtRHQ1VEM3eGc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2020-02-27T00:24:39+00:00",
+      "company": "Baidu",
+      "title": "Baidu ERNIE - Baidu ERNIE",
+      "summary": "Baidu ERNIE &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE01RFpDMFE5NEtZeFJselFtdDg5WUVnMUhiV05kM2J5Z0k4MFl0WER0UnA0S21jODdUT2lfVw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-13T08:43:52+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Sarvam AI Quickstart Guide - Get Started in 5 Minutes - Sarvam API Docs",
+      "summary": "Sarvam AI Quickstart Guide - Get Started in 5 Minutes &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oSkNESl9DSjQxa3hIb3lSSWVDWldOcWJSbzhrN3FVMUNCem03TUo3cHJiZFJvMk9DRkg3Nm4wUy1pSlJzZ1ZzRFNWd09OdktiR1JYc3ZqenBWaFVJTlVhblY0bw?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-15T18:11:26+00:00",
       "company": "Google DeepMind",
@@ -4433,134 +4561,6 @@
       "title": "Product User Research, Intern - Sarvam AI",
       "summary": "Product User Research, Intern &nbsp;&nbsp; Sarvam AI",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAybUJHRmp1QW1Ed0tDVjVHRXJ1VF84NlBxdEJPaVU2WkIycVp5VG4wV3MtbVlfeUFyUlBZS2haSElJYjRDLUpoRUpibzBmMWo5TnFPNEo3b0JCelNCQzBGZ09hWkFkN1B3U2tZa1VnOThxUWtGODh2SjgtOA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-11-13T08:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic",
-      "summary": "Disrupting an AI-orchestrated cyber espionage campaign &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dFRNdGRsMmVuU1RsMmI2dUlFUG9fUVEweEJsQ0hZUTFTNnk5NVk1a3QzWG5jUFVnVFY2bGEwSnlhQWk3bHd0c0NnOXAyS0hMelA3MW9ZTldsOXJ5VURESHJYNWg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-10-22T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku - Anthropic",
-      "summary": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IdVhfWl9idzlHQVE1eTRYaFJZYWpDbF8wQUEzSjlwb0otSmxnWWNKTlJlMlZZeFE4aDRrMURQeXRCMzJ2Q0E2NEFOcEJrUldOcENhb2NOaDNETTdNbGNLZFZNbFFnTVVHOXc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-18T21:51:51+00:00",
-      "company": "Google DeepMind",
-      "title": "{Model name + Version} - Model Card - Google DeepMind",
-      "summary": "{Model name + Version} - Model Card &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMDBhNnFaYU9QNDBlamg0MFItWXUtMDUtQkpGTWtnZTdpcW9UeUNqQ2J1dWZhWUNYNjlhbHZQRVFuaDRlLUozeWEyeUNJbDhHRFhWbTdHREV5YXNfaFNRMmFKdmlIaDl6?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-18T19:40:02+00:00",
-      "company": "Google DeepMind",
-      "title": "Genie 4 - Model Card - Google DeepMind",
-      "summary": "Genie 4 - Model Card &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMVY2Z0lvNUwyOG1zV1k4czFKNTNBNGNIOVl1YlFnTm4yNVd4N0g3bmh1aEFzZnVHcXlmN0Mxd1pQRHZXOWF2NEM2X2ZSZlNyMVczenZfWmtxbmlKbkJiYQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-05T00:46:52+00:00",
-      "company": "xAI",
-      "title": "Grok API Documentation | SpaceXSI Docs - docs.x.ai",
-      "summary": "Grok API Documentation | SpaceXSI Docs &nbsp;&nbsp; docs.x.ai",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5ISEtPSFFmY1dKRzBoTWhTbllpSmhXX0lWVXZ5cS1WSXI0NmRPR0twM2NqQVpTbjA1Q1hOVTMzNA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-17T15:33:36+00:00",
-      "company": "Mistral AI",
-      "title": "Code on Desktop - Mistral AI Docs",
-      "summary": "Code on Desktop &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hcTBzV1RNMU9TQXRmSGNvYWZUVmIxUlpuUFk0WVQ1V1lpazlwQkhSM3JNSVlONzY4Z0R4WE5XdUxpQnBPSXpJY1lldDdmal83VjFHMTUzNDZwbjA2TUxr?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-04T13:00:07+00:00",
-      "company": "Mistral AI",
-      "title": "Chat completions - Mistral AI Docs",
-      "summary": "Chat completions &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aaGRRRjI4N01wVWxrWUtTV2NYek1rUzVMdlZ5Q3M3a0Y4RW5ZNVlsdlJpLWgxRnIteXNUcVFLTV9YNi1pbXhVYW4zdVJMb3lVc2pRd3JSV2c3UWwzbUU4a0pEQU83RDlMd2FkR2s2RGs?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-11T16:04:23+00:00",
-      "company": "Mistral AI",
-      "title": "Model lifecycle policy - Mistral AI Docs",
-      "summary": "Model lifecycle policy &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CZUxXdlU4NnBEanJUYlJlREFFb1pZalhLdVRaLWpNNzBvZEtERHlxS3FtdDMxT1lSLWQzX1pWcGJ2c005cEYwLXFtSjF2TzNweEdoamt2QkFHbUt5TkE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-06-10T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Magistral - mistral.ai",
-      "summary": "Magistral &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYZGFxUDR4blAtUjBhODdFRGlhWmxWMlVJTW9rcVRjdHIwWkZVMFkwajFLSTVVMTM4YWtJWS1fZk5DdTV6b3o1ZGNn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-12-11T08:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Mixtral of experts - mistral.ai",
-      "summary": "Mixtral of experts &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lWUdYc2NpQU1fSnZETENad3JiNWphT2R2cGFTMzhnSUM5dW9RSzhFZFVaaVVILXF0M1h1WjBxaFJFZjFpMDRMLV9TU0ZaUW5UdmVSRVBB?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-12-02T08:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Introducing Mistral 3 - Mistral AI",
-      "summary": "Introducing Mistral 3 &nbsp;&nbsp; Mistral AI",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44VzJRSjFJc2dXT3FiMHJuenBhb0RidlhCU01WOHBZam5CbFFfMlBvMV9nM190dTJoQXp2S1QtVEpFLV9TM1JaMzZn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-01-21T08:00:00+00:00",
-      "company": "Alibaba / Qwen",
-      "title": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! - Qwen",
-      "summary": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! &nbsp;&nbsp; Qwen",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PenVrN0lrRC12VUNGQTN5bUZ6SVJoMjE2NXMtTG9EdG43bUY3QkYxS29YeU5zcmhFblJCN1R5SWJzc3pYclQyRTU3WXhuQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2018-01-05T19:19:44+00:00",
-      "company": "Microsoft",
-      "title": "Cloud Products - Microsoft Azure",
-      "summary": "Cloud Products &nbsp;&nbsp; Microsoft Azure",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91bDNPTGY5b041ejFKMTJoNjExcm9iUE4wNTR0bWlOT3o1eTYzS2E0SUJXX3lCcUVQM0hhX3VtQ0RMb0k3d0NGUXFTUmhBOVJUU2JOaA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-10T13:31:11+00:00",
-      "company": "Microsoft",
-      "title": "Open encrypted and protected messages - Microsoft Support",
-      "summary": "Open encrypted and protected messages &nbsp;&nbsp; Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGpIcjlHZmlvYWNMTUFraXV0NlRPR2RyNDJSOFczT20xdjRFTFh2Zk1qeGI3Z25EWVJvVnNPYTVKZl9RMVFHN3EwMjdFV0t1RzBDdGlfNnNCYnJRZ2NhZU14SElXS0dpY3dHMmcwNEJGdzhUOTBGRDkxQWkyUE13cUFzaWU2NXh2ekRJNjZSaw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-16T15:31:42+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Associate AI Model Development Certification - NVIDIA",
-      "summary": "NVIDIA Associate AI Model Development Certification &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVIzQWVDZ2d3aWI3Qll4aW1yekp3Z0dacUxTUEsza1VBYlZPdnB2SG90dTFuUTZNVnB0YUVtcEZ2TTRxRWJrbDZZWGpPTVB2eGNPUUVWdW45QTBRRS04T2VjTjI2QVJHNXZVYnItYjNQQjNLWU5fdGZqUkR6SGI2dVZuTjgzci13SkFoQU5MYnRiR0FIcDc4?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-02-23T16:51:47+00:00",
-      "company": "NVIDIA",
-      "title": "Certification Exams - NVIDIA",
-      "summary": "Certification Exams &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02THlPOVhJZnNPdURCOEc2VXdKSFp4TDBheVc1b3hOU0ZZNkJMdE9ndmJiUFUtV2kzeEc5VnhGUW11ay1DRXVBc0JxSnhfTUxHTEVhLUs0Tngxd0FkVEE?oc=5",
       "kind": "News"
     }
   ]
