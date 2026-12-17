@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:00:24.983873+00:00",
+  "generated_at": "2026-12-17T17:54:14.784602+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,126 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-16T20:20:53+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Live Duplex 1 - Google DeepMind",
+      "summary": "Gemini Live Duplex 1 &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hMTZ5MnNlX1NmNC1kWlBwV2RwM3N6eXQ4SzlrUHdGcm13eWRRX0J1TnBuVjVCc0FwMmoxeS1rRWdwTXl3TEpjeDRGaXlOMWxEdVZzS25aQTJUYmF6UnY4TDJ3aWlZWFhyOGJvU1R0YVBHQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-16T20:20:52+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Live 1 - Model Card - Google DeepMind",
+      "summary": "Gemini Live 1 - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldHpaX0t6MnBRMGF5dXpueWFIMWpmcXZUZUs0N3FZODRTdmZxdkczaFhWZW9xSFoyUEFNZlVUTkJObzBXQ3I3VkFtbWdiWEIxb0t1RHdOaUdKTTMzV3ZJVzF1T1hsX1B6?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-07T08:00:00+00:00",
+      "company": "xAI",
+      "title": "Grok Bot - status.x.ai",
+      "summary": "Grok Bot &nbsp;&nbsp; status.x.ai",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sRDVzZU1aRHotVVdfWk5zcFgyZ043Y1pNV25ySXRON0lydlc1MVNjbnlZdFQzR3dreGJXaXVsU1Zudw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-22T18:18:15+00:00",
+      "company": "Mistral AI",
+      "title": "GLM 5.3 Flash - Mistral Documentation",
+      "summary": "GLM 5.3 Flash &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UWXJrY2w2Vm5nTjZPTEFHNjFzTVRZUWlFSzZES25LbENxcE8tS191VUNrN1RRMlNtejc3MGMtemZaQmR6ckljR29YalNhb2VEZTRTNDZlNk0welVU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2023-10-26T08:27:15+00:00",
+      "company": "Microsoft",
+      "title": "Microsoft Copilot: AI built for work - Microsoft",
+      "summary": "Microsoft Copilot: AI built for work &nbsp;&nbsp; Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vTjh1eThWYzN5eldNWVNZd1lQRkZFMDNyMWk4dlhlckVidndVY2NKM29iSEg1LUZwYkc2aGhIeC01RWJsVENLaU4yVDRkTHJs?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-15T01:21:06+00:00",
+      "company": "Microsoft",
+      "title": "Open encrypted and protected messages - Microsoft Support",
+      "summary": "Open encrypted and protected messages &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDdUZnJFS3FzZ00ycTAwOXBQR2tWN1JpeG51d19ybzdEbEN0ZDBqb2J6d2d6UzVVbTNwSkdiQ004Z1YydndNMDVXMzRTY0l2T01qZHk2aExmLW0wZUdUWkM2eG9XbktaZjF0ZW1CbUpTRngybzB3UzBsZzFTRTJNbWFGNEM0MEstQWlpRE9BZw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T00:39:33+00:00",
+      "company": "Amazon / AWS",
+      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access - Amazon Web Services (AWS)",
+      "summary": "AWS Identity and Access Management launches Cross Organization Delegation and Access &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHRIenYwTDJpUnVSWmU4Y25mWS1yTWpWNHhyMC1qTnRpbTZKYzd3LUsyZXNsZW9PYjQ4dDRMU1hpOXVRVTdTWnlkTGY2TDB2YzVGWTBZS2YtNXR6TGwtZ2t2M2tySWl4Z2c0X01OWDNtdTRSTUlzaFU4X3BubmEzdXEtZGZZZ0R3bHlrcA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T02:45:19+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores - Amazon Web Services",
+      "summary": "Amazon RDS simplifies encryption changes and cross-account snapshot restores &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb1M0dWJ1NmZRUGJvR01zT2MxcDNPaWI2RlBMcl9XRlMycG41OFpaU1RSMTRHR2FsR1Y5RHpWXzlZbEg4SEY0emdxMGxjRFdsNlowbTdiNXNVQ09QaXc1MG1oYnJSSzQ1Qk9xenQ5ZTBNTHp0aDdYdTgtSGpPcFhDTnpDVGRDWGZ3VkNPRXV1Zk0zMms0X2x6OHdxTl9yV3lwNDB2YVk1dlFWQ3ctTGQ4WmY5R3JOSHAxUENrVUQtRElZQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-03-11T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon Nova Creative Models now available in Europe - Amazon Web Services (AWS)",
+      "summary": "Amazon Nova Creative Models now available in Europe &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFlKMDFTSHdQWFpIRlRDcG5ESy1QYXBJWjFUeGprZGdYdFNKM0pIZnFDYjh0LVpFRkRIamNwWUxVTUE5SmprYkU2WVZpTFJuLWVZZ2lMdGN1Ymt5WHdKcnZ5dHBaVXlNQ1JEQzB0b1BvZ1JaNTYzMDYxY3hGVS03NVg2bGtEWEFmTWN0V2ZZdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-03-12T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon Nova is now available in AWS GovCloud (US-West) Region - Amazon Web Services",
+      "summary": "Amazon Nova is now available in AWS GovCloud (US-West) Region &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcS0temtpMlVzbUJialpjcnZwMEpzT1NhYWNtM01iZGw1WENQZW5PTm1pOW1Gdkk2SGx6NjlSQXpLRC1uYnpDbFRyZjU4NTZLNVR3dmdYbERROGxYdUxXNzdQbTViX3Z2Y1l1Rllpbk9NeFExeWtPSlg3MHN1MXcxekdGYXIwQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-16T13:33:30+00:00",
+      "company": "Databricks",
+      "title": "Introducing Ontology Manager: The control plane for your enterprise ontology - Databricks",
+      "summary": "Introducing Ontology Manager: The control plane for your enterprise ontology &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjJGbmc2Z2p2WXJPekFhNzVUZURiTnl6cXZzZkdxZWNTMldoX05nUHZxSklMMjdXaDRnV2N0dnN1ME1kWEVvUHNoVnRkLWNKVUUxUHJxTTM4STQ2WFBRNFlkd1FpdnR2eWpDS1hjRVBwQTVQalJBMkRzcDhTZzl3YnQzRkJoQktsdW44RGlqYTgxaWMwMFFNUlJfQWduVU1f?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-03-02T18:50:57+00:00",
+      "company": "Databricks",
+      "title": "What are Large Language Models (LLM)? - Databricks",
+      "summary": "What are Large Language Models (LLM)? &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45bXpSQ1hzbXB1eTk4ZVF1ZURrcVM2X011a2pGU19lNUdnSF9XLUdMWlVYakJHcHQ2NlVyb0dreFFWTkJZNjFlZ2xmb3pWWDVsUTVOS01vY3lPUjZMWlJ5UllDSVdfMkJ1T2FYZi16cw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-05T09:30:04+00:00",
+      "company": "Baidu",
+      "title": "Introducing ERNIE-Image - Baidu ERNIE",
+      "summary": "Introducing ERNIE-Image &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Da1VQLXlGWnV2ei1TaVlJanp3c21YaGlNNEJtRjl4bGdDbC0yeUV5a2ozck5VRmxwTFZwUTlqRnZZVFUyNExlMjBJNG1iWjhsbTgzWGtsSk1NbFZLWmRRQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-02-05T04:35:25+00:00",
+      "company": "Zhipu AI",
+      "title": "Teach machines to think like humans - zhipuai.cn",
+      "summary": "Teach machines to think like humans &nbsp;&nbsp; zhipuai.cn",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81d1VjWUh5RUJCa3FoTUdSaE9DM1liZG9EVEh3UFZNdURnMWV5QmNuQ2Njb0N5bFpsVGpReE5lYUJZa1BaVmc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-14T02:03:36+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Text to Speech - Sarvam API Docs",
+      "summary": "Text to Speech &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HdFhQNGFJd2xEYW9HWjl0eHhMMlVlTENWZHJuWE44c3E1S3VvbmpNdTlmaW84SW5aaWFfMXpzWkd5WW8tYml3eFVRNnk4WGRaVlhPQ0dlamZSdw?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2023-03-08T08:00:00+00:00",
       "company": "Anthropic",
@@ -4441,126 +4561,6 @@
       "title": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation - Amazon Web Services",
       "summary": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation &nbsp;&nbsp; Amazon Web Services",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTFVjem9WbGFJVktmd3dDSDE2UHk0MzRxOE9IWWJXOG5uUUtSY1lBRTVwTE12SENENEppbGtmNTQwS3hrSnNJQjRfZDdFM2ViZU5UcU5yRFpHYnlQLVdCaXNDUWtCYmsxeG5ZY1RpWDhQb1czenp0XzRRT0xXNXIwdWJkc0QyZFNTdHkxZnZXcXV6THl5Q0ZoNGU3alFjY2xscHlDZlJEdw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-31T07:00:00+00:00",
-      "company": "Zhipu AI",
-      "title": "Z.ai 2025 Annual Results - zhipuai.cn",
-      "summary": "Z.ai 2025 Annual Results &nbsp;&nbsp; zhipuai.cn",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fMUFhR0g3U1dzNjdXZl9PTWRJdWswbjBCbVpZdVZMd3dtTDVQWEVJUXN2N0xLUVlYYkdkeDliQkNvMFVYVkhBVUxn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-13T07:00:00+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Introducing Bulbul V4 Flash text-to-speech for India - Sarvam AI",
-      "summary": "Introducing Bulbul V4 Flash text-to-speech for India &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaMWlnenc3Qm5vOVppYWxDV1AyVng4WWROSmZQSUYtX0VnTVpoYndNM2JPemZDZ2owWmdHU00zNUJ1d05UZkQ1WjBOZTZSYkhJR1duX21R?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-03-14T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing Claude - Anthropic",
-      "summary": "Introducing Claude &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tYVlnN3MzNmp3ZXJDQzAwUUktTmFMNFY0V1JDZ3RKVlBjSnRFUHJuYmdJU1Q2NjlWd0I3YkVpbHdWR2g1VXhnWVdRRHZfT21zY29rYVR2dTdzbm1kVUE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-05T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Agents for financial services - Anthropic",
-      "summary": "Agents for financial services &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IS1R3ZVd5NUxtWGJjRlFBQXZfOXJPS2xlY0wtaWZhSmx0M2RNaFUwN3FCU1Y3bTh5dkhqOEtIUE94UXFtT2l1MEk0WFZyUVRYV1Fsc1JrMEU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-18T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Investing in the public benefit - Anthropic",
-      "summary": "Investing in the public benefit &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWMUFBangwVDdnUXBLeEFmOEtSVFYzN3NSU1lVdVduQl9iNFVTN0hfdEVkNS1yakJCLWFtdkVqTXlLM1VhblU5empsdmVKTVNDVy1PZ1JoUW1HYUlLb0FV?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-08-05T07:00:00+00:00",
-      "company": "Google DeepMind",
-      "title": "Genie 3: A new frontier for world models - Google DeepMind",
-      "summary": "Genie 3: A new frontier for world models &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HcVNvS2Z3dmRLQnJmYWlHUU0wb1NUemxGdG1UcndLejlhTmFIMjdPSjljd1RWZHNlRWJFSTRoRDVyTmx5TVZsSEZEU1l4NDFOc09fTEd3Si1xNVhsWm1OcDZDVFBjaXE2UFRTa0xfTGx6d2pZZlRoSA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-07-12T18:54:00+00:00",
-      "company": "Meta",
-      "title": "AI at Meta Blog - AI at Meta",
-      "summary": "AI at Meta Blog &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE04ZDBzNjRjOWd2VENjOG1ud3hfWUpSNU5yU3pZcnhhRldOcEU5VXFwR0U4dVBfUUZmQ2JITWhB?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2014-06-04T23:30:35+00:00",
-      "company": "xAI",
-      "title": "SpaceXSI - xAI",
-      "summary": "SpaceXSI &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiLkFVX3lxTE0wb0lPU05aVml2aGk5UzJSNDJuQWhNejliaUdncHJycHFpY2VqdEE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-14T18:34:39+00:00",
-      "company": "xAI",
-      "title": "Grok Build: SpaceXSI's Coding Agent | SpaceXSI Docs - docs.x.ai",
-      "summary": "Grok Build: SpaceXSI's Coding Agent | SpaceXSI Docs &nbsp;&nbsp; docs.x.ai",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxMFBVem0yRzBISWVLUXhHWEpFVjRQNGhvc3VESnExbU90MUZDbmJpLWpGOUFVMkVPSXFJR3c4cVlRdjY5R29F?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-20T19:26:47+00:00",
-      "company": "Mistral AI",
-      "title": "Mistral Embed - Mistral AI Docs",
-      "summary": "Mistral Embed &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabWFIR3U5am5JX1lRY1dLVFBpNGY2c3loRkk3bVpZNzQzWXB6OWVjdDgzR0M3dG5PRTd4bUlMOS1fUmRCMGZSV3o1RG5YY1dncUYxNkhBM3dPV2diUW5N?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-07-22T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Our contribution to a global environmental standard for AI - mistral.ai",
-      "summary": "Our contribution to a global environmental standard for AI &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlVHNDFjdzV6ZUhVY3YyUjR4VzI0MV9iYmU0SUtFczVmZUNwaXpCcFlpSFRTVTFjLTd5SThqSy11bUxoYmVXQ1RadXhzX2cyLVkzdE1faWdIZVZvdS1WaXBTZXppVXZPX1lSQ1N4M1A0NlJFNzdOdlpXUW8yQmxrc1Y2dHZ6TWhyQ1pj?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-13T19:55:45+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft Aion 1.0 Instruct: Advancing local AI on Windows and expanding to GPU - Microsoft Dev Blogs",
-      "summary": "Microsoft Aion 1.0 Instruct: Advancing local AI on Windows and expanding to GPU &nbsp;&nbsp; Microsoft Dev Blogs",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGhvMHlJNm0wbkZTLWE5bnFUYWViWnk3NUd5MUNYQzlDYWlJVFhTbFYwX0U4U2gtOXg4a3Z4ZHU4SFlWTjhWdkZwMmdBazVZVlJ6Qm8wSHo2Ty1XeWZIYWQ3MlNsazNXMUJCSWdqODY5UTZqTmtRNEFHVG1kcThTSmIwV2ZlcmpqZlhNQlJn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T09:00:39+00:00",
-      "company": "Baidu",
-      "title": "Baidu Announces Third Quarter 2026 Results - 百度",
-      "summary": "Baidu Announces Third Quarter 2026 Results &nbsp;&nbsp; 百度",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUGRydHFDQU9UX0daLTZhU0tQZUtfWVM1MU5HblBzSkZlRmVKckNSQTVGR0lubS1rclFIWTFubUVCUHMxR19OT1FGYXJOOEFJaWdnX1NSbko4NEl5Ym5KWW9hM2NyY0dfQmwteGJvaEw4MlZ4MkRHU3FGOEtwTmhUaDNmSmdpR0htc2J5aHdTZFA4MXptYkpCWGFnQjZNYWNp?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-16T12:38:16+00:00",
-      "company": "Baidu",
-      "title": "PowerPoint 演示文稿 - 百度",
-      "summary": "PowerPoint 演示文稿 &nbsp;&nbsp; 百度",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWZnFXaHVRZUpyTDF6eGpaNzUzNmpVQWpvTzZXZDVMLUt3ZVJ4YWR2dW1XTTU1MWZtTjY1UzZvR21pTkxxaldSQl9ndXl4a2VaNTIwUUtlTzMwcWV2cTBVVjFaVndra3JWTXZScVpGRnpaUi11MjIxUGNn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-20T07:36:35+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Product User Research, Intern - Sarvam AI",
-      "summary": "Product User Research, Intern &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAybUJHRmp1QW1Ed0tDVjVHRXJ1VF84NlBxdEJPaVU2WkIycVp5VG4wV3MtbVlfeUFyUlBZS2haSElJYjRDLUpoRUpibzBmMWo5TnFPNEo3b0JCelNCQzBGZ09hWkFkN1B3U2tZa1VnOThxUWtGODh2SjgtOA?oc=5",
       "kind": "News"
     }
   ]
