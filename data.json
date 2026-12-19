@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:41:16.358435+00:00",
+  "generated_at": "2026-12-19T16:58:15.092031+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,102 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-19T01:45:19+00:00",
+      "company": "Anthropic",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-18T17:59:14+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Helium - Model Card - Google DeepMind",
+      "summary": "Gemini Helium - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZlFTSEJZZzJBTGR0U1R5YzJlamR1emNBdkhyTXZseGo5ZDNNUmRTUTh0Zk50bWY4TDBNUDhwMWUtdmVoOVBFME1VR2R1d3g1dDF6NW9RZ2ZlYjE1LUdFUTBUclJ5cmt1?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-16T20:20:53+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Live Duplex 1 - Model Card - Google DeepMind",
+      "summary": "Gemini Live Duplex 1 - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hMTZ5MnNlX1NmNC1kWlBwV2RwM3N6eXQ4SzlrUHdGcm13eWRRX0J1TnBuVjVCc0FwMmoxeS1rRWdwTXl3TEpjeDRGaXlOMWxEdVZzS25aQTJUYmF6UnY4TDJ3aWlZWFhyOGJvU1R0YVBHQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-03-06T08:00:00+00:00",
+      "company": "Meta",
+      "title": "Building foundation models for understanding human pathology using DINOv2 - AI at Meta",
+      "summary": "Building foundation models for understanding human pathology using DINOv2 &nbsp;&nbsp; AI at Meta",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LbExUcXRBRDVlN0lkeVk5YjdJT0kydUx4Y0ZLZzM0N0tINXVwWF9uNlg0cFV0MXdBWFNOZFRYeUMzOFFESDBKTERPQ3NWc3lPWXFvRGlsRGZiSmVWZW9KellRYm5IRHBObThHQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-28T09:04:16+00:00",
+      "company": "Mistral AI",
+      "title": "Install the Vibe CLI and send your first prompt - Mistral Documentation",
+      "summary": "Install the Vibe CLI and send your first prompt &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CUHdKTXl0OXNVRndUd3lSdW1NSmFSeUNLaGxicnF3TG8xcGg5VzJxaTRXd3ozanpILThnSDZyZEZjSmQ2S1ZiV0hmcjc5SG5OZTdDTW1UUklrUEIzVnF5ckhUemlWWnpfRXF5VVFWRU5nZDJyYzZ1ejBBTjJMZw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-28T08:27:39+00:00",
+      "company": "Mistral AI",
+      "title": "Platform overview - Mistral Documentation",
+      "summary": "Platform overview &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRbWVaVzZWZjBibFBFQzZCMEdvMGFqUTVWczBZTHAwV3p0ZzBZSHV4NHFMc0VCNWVoV0hBY2lOQ1pzV09Mb04xXzZoWVY4NFV1ZkVQalA0dExkSjJ1TUZya2NNMTYxTEJO?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T18:03:00+00:00",
+      "company": "NVIDIA",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch | NVIDIA Technical Blog - NVIDIA Developer",
+      "summary": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch | NVIDIA Technical Blog &nbsp;&nbsp; NVIDIA Developer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU2oxMkdlTzJVZ2cyRXAxMjZhWGlwU3d0ek1oN0F5cnVsdkxFT1VhZl9KNG9aSFRicE5iUThLRUxMdURvQjFDM2J2VW5mcnBxM0JDdVpGZFJVVk5mMFVRNTdHUlBVM1g5T0tuampiYXMyZFBJWjhoOGVWVlFiZUZtY3otaEJndnZ1QnRqdk9Jcw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T04:32:26+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery - Amazon Web Services",
+      "summary": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0dXVUdpQUtHNTVXTXBLQnFwTXN1eDNDeUM1TEhWV1FSN2JaeGR2TjdraVpDd1pBb01mS01Wcmx4ZTZzZ0dYcm9jdkxCWFBGTmhDNEFqX0xuekNOdFlNOERQR0lPajk4ZVlmNzhXQTJoaGUyV3F1SnJLYjBaekdiclJBNmM5WUxC?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-02T08:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing Amazon Nova 2 foundation models now available in Amazon Bedrock - Amazon Web Services",
+      "summary": "Announcing Amazon Nova 2 foundation models now available in Amazon Bedrock &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS01IZ2hSVzVVQjRON0tNSnJmd0hoM3o5ZHFmS0dYN2pJbkFURnA4N2NSQldpdkdPOVdsdE9TVzFKRTB1Tm1YVW5oQUxwdGxEV0JPY0lNWVVuYlptdkt2WGNTblhRVW1vd1hQNHUtMmdqM051LXhaWHE2UVJ4cWVBaDNvRjV0dHVGWUQ2N0stUEIxWV8wbkE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-02T08:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Introducing Amazon Nova 2 Omni in Preview - Amazon Web Services",
+      "summary": "Introducing Amazon Nova 2 Omni in Preview &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYXpGQjVqeWp5eEE3UFQwWXppQTM2UGRnODdBZWlwbkdXX2p6Ml9WMVI4RlRnZVJYejVJNVY1UmFOZmdrajBhVlloUXMwSlBURS1FQTVUaFB6YmJFSWdzdE9fMngwYmx4R3R5RkJ4aTNhTVIyZ0tJMTdxcC13c1JlWHpkTEI?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T16:51:24+00:00",
+      "company": "Databricks",
+      "title": "How Databricks runs 700+ software factories on Omnigent - Databricks",
+      "summary": "How Databricks runs 700+ software factories on Omnigent &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRGNLb0VQSWF2QmU2cHRDQW9qZnlmS28yT2ZWOTJCOWdVT2RhRGpjQWFHcURNZmdUZEo1YXNzUDl1cjZEMk9DVkxkd0doQ3NheTE0N2Y4YVlHTGNoY01ST0ptWGlLUC11Rm15TDk1MzZMNmdPbC1fQ003SS1OMDdKdXFDdnBMQUY5amY4?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-07T13:15:56+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build with Sarvam AI in LiteLLM - Sarvam API Docs",
+      "summary": "Build with Sarvam AI in LiteLLM &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IdHNGdGEwS0l0OEplaXEyVmJ2SjBfaTNmNjBBZmJPOWF6RjVrLU9sdDBKLVJndkZjX1NGM3YxYTFKSUdrZzIxWEVuRmZ1bHBYVXdWdDZwWlRHdw?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-16T15:58:28+00:00",
       "company": "Anthropic",
@@ -4465,102 +4561,6 @@
       "title": "NVIDIA Graphics Firmware Update Tool for DisplayPort 1.3 and 1.4 Displays - NVIDIA",
       "summary": "NVIDIA Graphics Firmware Update Tool for DisplayPort 1.3 and 1.4 Displays &nbsp;&nbsp; NVIDIA",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBra1NCMHp6dWVxVy14Wk1YNDdxdnlSUk45dkh3MWd0TUwzbWJ6YndNcGhVRzVqZUo0ajUyb1lYRWNsYlk2MXExcnRhVWtMcVh4T0VlUW5qQy0tUWhiTVZ2R1ZRZ3dxWDg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-07-18T23:10:33+00:00",
-      "company": "NVIDIA",
-      "title": "Location and Regional Selector - NVIDIA",
-      "summary": "Location and Regional Selector &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mVElKenZPUDE0RDFIMTBWSmtCVTk3dVJDRUVMTlNsRnYzSXIzNURkQ3VHblZQNmFEZVZkOFJKY2hsUUp3eUlKcGgtSTY4a2Ewc2sw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-29T07:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Web Grounding: Build accurate AI applications with Amazon Nova models - Amazon Web Services",
-      "summary": "Web Grounding: Build accurate AI applications with Amazon Nova models &nbsp;&nbsp; Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDVYdE9NR2tPekltVlF2MHBRS0Q4SnhCT0tsMXlIbTRwQUdab19WbmNDT0FaUkQxNmZRMU0tdnM0ZUVZMERPUC1qN09FVk55VHpJVTNNZVlBa1dvU0kxejRWaDJxb0tJZDJvd2RUakpLelVVUUlnZTdfYmRkcjgtLURsWkVxb2pkcm5zVmpyTjlDZG52bXNWQUJTM1ZUX0xEcFE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2010-02-21T01:28:23+00:00",
-      "company": "Baidu",
-      "title": "Investor Overview | Baidu Inc - 百度",
-      "summary": "Investor Overview | Baidu Inc &nbsp;&nbsp; 百度",
-      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5JRVBYNzF2dktSTXpYcm5tai1DZXdaeFFiTXdQeXA1dWlCOVVsd2hzVzdMSWdNa0Zr?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-18T11:46:05+00:00",
-      "company": "Baidu",
-      "title": "Foundation Model Pricing & API Deals - Baidu AI Cloud",
-      "summary": "Foundation Model Pricing & API Deals &nbsp;&nbsp; Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNnMXJPOTdiT2VvdFFXZ3g4MkFoUjhpWm90UXEwelFaNU94T21LTjZmVmI5U2tiSVFtUzQtVk5YSTd2ck5xV29PaEVSaVBOZ1BIUWFXNTlRRkZuTWJINHktWW9vWjl2QTJPQjdmT0lZSk0xTF9NZGN5TEhRWGpCWllrdw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-22T20:03:12+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam-105B-1711: a new Sarvam 105B checkpoint - Sarvam AI",
-      "summary": "Sarvam-105B-1711: a new Sarvam 105B checkpoint &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10MzY2Y1daN0o5XzFhbWFEQjIxSGNwdmpubVJFbXZ1UndHcTkxdUFzVzQwZVBnd1AwY083OXhibXJaazUyOHc4Nmc4WHllOVozbWE5QXBmQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-13T08:43:52+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Text-to-Speech API Overview - Natural Voice Synthesis by Sarvam AI - Sarvam API Docs",
-      "summary": "Text-to-Speech API Overview - Natural Voice Synthesis by Sarvam AI &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CbWRkUDZQdzh0RTItZy1KdG9Uakk0dnhQM2doN2kzbC1rTmFrdmZmZVphOEVQN1VJelhhM2VLMk1ua0lTN21pUG1IX2dsYzkybVBXQUE0NTR1QXhJNGFfc1E0VmxZN3h1R0hZdXE0c1I0OGFoRHVxYXlfOA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-13T08:46:12+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Welcome to Content Studio - Sarvam API Docs",
-      "summary": "Welcome to Content Studio &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BUE1JNGt1TkdMVk5Fd0xvS3pjeGxVdzFXRVk0Q3NIYjF5T3lfaDF4NXJVWjhqYmx2QlNiaElGQnBOZ2ltVjlJQ0RBNU1lNWE0cUJVaEx5M3pUajQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-15T18:05:27+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam AI Help & Support - Get Technical Assistance - Sarvam API Docs",
-      "summary": "Sarvam AI Help & Support - Get Technical Assistance &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUFNNVFZxMzJCNE1xWlR1eWdtWVdMX1FTN25pbUVfc0dOUTJFbTFPeFFJM0FLQ19Jb1NyLXF0ektOa2VmS0ZOa1dZVl9Wc2o1ZTAxVXMwMFNfaXc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-04T06:46:27+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "GLM 5.3 API | Sarvam Token Factory - Sarvam AI",
-      "summary": "GLM 5.3 API | Sarvam Token Factory &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1QTFuX1JUeUVDYjI0eUZqdmFkblQwcm13YkZVX1Ixb1UzLW5EaWRIYVFzbmhsYWNjbWVHb0tLLUV6bkVHQmFvakhMWWprZUx6QjJnTWRuN0piSlpsWi1B?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-13T07:00:00+00:00",
-      "company": "Google DeepMind",
-      "title": "Gemini 4 Argon - Model Card - Google DeepMind",
-      "summary": "Gemini 4 Argon - Model Card &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBZk80VnBBMFNLcnJrZDdYMVYwaVBEWi1QcmNjQm1RNUhUNHBycXAtdHJ0M1h0X3FJbTRLNTVTa3NmOFJQNjM4amtzRjZYb3JzTEU4VTdVcHhLc25IUDV5b2I4eVR4X1Fzc3c?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-15T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Z.ai GLM 5.3 - Mistral AI Docs",
-      "summary": "Z.ai GLM 5.3 &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82OHF0TGZHbjdwSTZHbXlSRndSakxjZDBaVXdaTTJ3cWV6X1Z2QldZY3lxZG43MGdMM0xFSVc3UnBFalNiVW03b19CdW5KazlfWEdpdA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-28T08:25:12+00:00",
-      "company": "Mistral AI",
-      "title": "API keys and profiles - Mistral AI Docs",
-      "summary": "API keys and profiles &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Za0pZREZjeDR6VlBVNUxnS3U2X251MEwyalp2YndoVlJYMTU0S3B1M0NSUTAzMVZTYmtNNHNCcllIVkpEaWtRMjEySURSaEFGWE9nbXg1ckl4SHlBOEgwM1piZXZ2Zw?oc=5",
       "kind": "News"
     }
   ]
