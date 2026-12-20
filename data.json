@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:58:15.092031+00:00",
+  "generated_at": "2026-12-20T17:16:17.132169+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,54 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-04-17T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Introducing Claude Design by Anthropic Labs - Anthropic",
+      "summary": "Introducing Claude Design by Anthropic Labs &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JT2syNlBSbmRUM0xtZzl3bG02dTRicmR2N0J3UDRpQ29zY0tSeEhoUmp5dEJyWmhfY0I2MzVEbjY3NkV4UTJtYzhKbDB6Ri1PSGJDSnJhY3o3T1JfU3FMcEVFUjFjbkNVaGR3?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-10T08:00:00+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini Robotics 2.5: Accelerating Physical Intelligence - Google DeepMind",
+      "summary": "Gemini Robotics 2.5: Accelerating Physical Intelligence &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnFDRm1lR21jZXRpR2JUak1nSUpZeU9jSXkzRFVfanhaVll4clRtdWUyZzZFeXcwb2ZiS0NsUmoxaFZkcDlGbnJqa2lIM2hBdmNqb0hPTWl4UWc2LXFXcmRPbHF4Q2VzZWQ2UG96Y1FrUzE3dkVUT0dvNHkzLWN0Y25ZR3V1SVE0TGxxb1U5YVNfRUJxc25iaVZR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-28T08:29:58+00:00",
+      "company": "Mistral AI",
+      "title": "Choose Work or Code - Mistral Documentation",
+      "summary": "Choose Work or Code &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rR215LWxDd0VTemdGVWUwTXZiM2l4MVVURGZtd2lkZktzS1FKQ1dRZXB4WldwWmw2c3ZYa2p1LVdJRGtCdkI5aXVkMEhpQzBzZlRjV3huTS1qakhYVkFR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T08:00:00+00:00",
+      "company": "Databricks",
+      "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs - Databricks",
+      "summary": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs &nbsp;&nbsp; Databricks",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1hlZ1gwaW45U05WMVdHa1AwMXhfODR3VjJ0UXhvb2FMaENKOWhaTmRqSmhzTDZvY3BFbWZmeDVWVWFFR0tsOTBHNmRLWEhTZUJZVmpUXzF6Z01UdjhpT0FfalVDTHlsX2RZZ3Vvb1d5TU9xMlR1RXpsNlNYLVlXQkM3LThVZm9GMmFncnJOdUJFR2tlOHZKRW5XeTZzYTlGemx6bDJLdGxxSnctQnZnWlhIT00xUnhWV3FMZE13?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-15T18:05:27+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Sarvam AI Help & Support - Get Technical Assistance - Sarvam API Docs",
+      "summary": "Sarvam AI Help & Support - Get Technical Assistance &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUFNNVFZxMzJCNE1xWlR1eWdtWVdMX1FTN25pbUVfc0dOUTJFbTFPeFFJM0FLQ19Jb1NyLXF0ektOa2VmS0ZOa1dZVl9Wc2o1ZTAxVXMwMFNfaXc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-22T08:00:00+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Sarvam-105B-1711: a new Sarvam 105B checkpoint - Sarvam AI",
+      "summary": "Sarvam-105B-1711: a new Sarvam 105B checkpoint &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10MzY2Y1daN0o5XzFhbWFEQjIxSGNwdmpubVJFbXZ1UndHcTkxdUFzVzQwZVBnd1AwY083OXhibXJaazUyOHc4Nmc4WHllOVozbWE5QXBmQQ?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-19T01:45:19+00:00",
       "company": "Anthropic",
@@ -4513,54 +4561,6 @@
       "title": "AlphaFold - Google DeepMind",
       "summary": "AlphaFold &nbsp;&nbsp; Google DeepMind",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLNlY5RF9yX2pfb0h5cUdGanU5ckVzWE9QQVBGNDM4WjVyRlBTcWt2bkxva1pnQVIyT3FTOG9JcTRVNHBwZ250aVBkbTBDdzlrSVZWZA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-10T21:42:29+00:00",
-      "company": "xAI",
-      "title": "API Pricing | SpaceXSI Docs - docs.x.ai",
-      "summary": "API Pricing | SpaceXSI Docs &nbsp;&nbsp; docs.x.ai",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qZExlbzhKdzREd1NuZVZnMzd6eFZmTUQzN1hSYWF6Z0REdHMtbXpQdjc1VnJjX2dNVzVDVjlzZWJDaDFDYkZKVDZoc20?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2020-01-30T12:54:02+00:00",
-      "company": "xAI",
-      "title": "History | SpaceXSI Status - xAI",
-      "summary": "History | SpaceXSI Status &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LU3lsV1hkWGVCX1Z0eE4ydG9UWEhfYVVfMGRKYjJsbWR1c2ppeUMxUzBLSDkxeXp0MFVRNDVLNmQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-15T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
-      "summary": "Timestral: Mistral's time-series foundation models &nbsp;&nbsp; Mistral AI",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-09-27T15:21:42+00:00",
-      "company": "Mistral AI",
-      "title": "Latest news | Mistral - mistral.ai",
-      "summary": "Latest news | Mistral &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBUM3NrbTVBR1B3Y1BTbGplTjBfUnR0djFGZkJGMjlkOEI3ZDd1ajRwdExRWUl1V1lGZGZzWQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2022-07-27T13:09:48+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft Azure Sales Support - Microsoft Azure",
-      "summary": "Microsoft Azure Sales Support &nbsp;&nbsp; Microsoft Azure",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiZGN3ZFlDZzdCMnkydmVwSDRHdUlyb0xDdkJkT0JLZUVvaTYxRVRGSTh3VEg5TUtqdkpyNTBsSi1CalJKYVRYaGhlbWpmV1czQ2JF?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2019-09-07T21:03:04+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Graphics Firmware Update Tool for DisplayPort 1.3 and 1.4 Displays - NVIDIA",
-      "summary": "NVIDIA Graphics Firmware Update Tool for DisplayPort 1.3 and 1.4 Displays &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBra1NCMHp6dWVxVy14Wk1YNDdxdnlSUk45dkh3MWd0TUwzbWJ6YndNcGhVRzVqZUo0ajUyb1lYRWNsYlk2MXExcnRhVWtMcVh4T0VlUW5qQy0tUWhiTVZ2R1ZRZ3dxWDg?oc=5",
       "kind": "News"
     }
   ]
