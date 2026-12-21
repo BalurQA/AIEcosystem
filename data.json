@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:16:17.132169+00:00",
+  "generated_at": "2026-12-21T21:01:26.732897+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,110 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-21T18:03:22+00:00",
+      "company": "Anthropic",
+      "title": "Updating Claude’s constitution - Anthropic",
+      "summary": "Updating Claude’s constitution &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-17T08:00:00+00:00",
+      "company": "Mistral AI",
+      "title": "Mistral 5 Nano and Mistral 5 Flash in Public Preview - Mistral Documentation",
+      "summary": "Mistral 5 Nano and Mistral 5 Flash in Public Preview &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTZGTUdlUUtQVnZ0c2UwNTI5TVJjRVJlZVoxVGhTN1JpLWpTNnlUTklpZHprSWQ3ekJOOFEzR1FsNWtsaDQxRzZvd3dTVGF5MTRCdDA3LXUzSWtscmEzSWlkbWdxREVwWEZfTnNBMVo3b2Exa2VDVnJsSlJNdlFoUlplN1h1R3V5RVFZdElMbWFnWkpCWUNlQ0NZS1dhTkU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-04-17T13:05:21+00:00",
+      "company": "Mistral AI",
+      "title": "Admin overview - Mistral Documentation",
+      "summary": "Admin overview &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93eU1IVXd5NERDUUxuMzZxQkwzNU9iQ3BvRGJDUkZ2eENJVm5XR3MwLTh5S0U4RUxoRVh3SHdzaDZud2c?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-15T07:00:00+00:00",
+      "company": "Mistral AI",
+      "title": "Timestral: Mistral's time-series foundation models - Mistral AI",
+      "summary": "Timestral: Mistral's time-series foundation models &nbsp;&nbsp; Mistral AI",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05ZVhoN0NkX3dmRnJrMGtrbDRQb1NlaVRETlkzZmVyLWFrT1JNWkFhWG4xYnlrQWQzbmh5RS1EU01nYV92ZUMxR1l3?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-09-16T14:10:20+00:00",
+      "company": "Mistral AI",
+      "title": "GLM 5.3 - Mistral Documentation",
+      "summary": "GLM 5.3 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82OHF0TGZHbjdwSTZHbXlSRndSakxjZDBaVXdaTTJ3cWV6X1Z2QldZY3lxZG43MGdMM0xFSVc3UnBFalNiVW03b19CdW5KazlfWEdpdA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-11-18T05:03:23+00:00",
+      "company": "Alibaba / Qwen",
+      "title": "Qwen Coder - Qwen Coder",
+      "summary": "Qwen Coder &nbsp;&nbsp; Qwen Coder",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE8tUUxpRVJYUUhaRUhrZi1RWGtTRHNrc2REM05kYmNJS0JnOGhrWFdrUVRKYzB0dmhaOWc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2014-04-16T20:51:41+00:00",
+      "company": "Microsoft",
+      "title": "Microsoft Store - Download apps, games & more for your Windows PC - Microsoft Store",
+      "summary": "Microsoft Store - Download apps, games & more for your Windows PC &nbsp;&nbsp; Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1LVHFFZ1lJR1VvRUhIRmdNQ0tIVFZZczEtX1U3a1pUbjI5Z0puRnJkeXoteGtfYVg3OHhxVmlKMU0?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-19T17:42:23+00:00",
+      "company": "NVIDIA",
+      "title": "Nemotron 3 Ultra 550B – HTTP 400 DEGRADED function cannot be invoked - NVIDIA Developer Forums",
+      "summary": "Nemotron 3 Ultra 550B – HTTP 400 DEGRADED function cannot be invoked &nbsp;&nbsp; NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSm5CWDNYNDBEb1VwdGg4X3c4RUZ3N0VreFMzTW4zYWNYcVpOX0RQR2ZoT00zZ1F5akpZaW1vd1VTcHhTRGx4bjVKOFdkUHFaQkY5a21ORDNjdVZxTmM5WUtCQnVtQXJnd0hzZmVMQmhzcE5PTF9EajEtZmpsanpNSEFoMmhNOVdXMlVPZHpfT3hEdXEwQ2N0Zmlta3BmVjJ1V1VKS19ZMFluSlliQWhrdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-04-08T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing Amazon Nova Sonic, a new speech-to-speech model that brings real-time voice conversations to Amazon Bedrock - Amazon Web Services",
+      "summary": "Announcing Amazon Nova Sonic, a new speech-to-speech model that brings real-time voice conversations to Amazon Bedrock &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdkg5MDZKQUhPMEliTjJRR3Y1dGRWRmJiOEc4cGRxZnFqNGZuN3dhMzNRZDFfZUdMMlE1dEpDcjJZdERVTGdwRDdPLVJGeDNLaXVvNG1FSGtNWW12YldZSWtLQThxcUpiOWgwUWNUWUh3cHFoeGcwWElKZXl1VTRDRUlsTF9GWDcxa1RfMm45bTZqU19aSDdKSFl0ekRTVWVmcmxMNTF0MjVpWU1x?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-02-27T08:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon Nova understanding models available in Europe and Asia Pacific - Amazon Web Services",
+      "summary": "Amazon Nova understanding models available in Europe and Asia Pacific &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFpJQVZhLW8yLXlVQjQ5NFhBZXJFUHlGT19KRUpLcXFNbjJQZU1mR3lfWGxqRzF1bVJUSUhHVHZTbFRYWlNSdVBXbFdIRDk3QjF2MmdweDhpWnY4T0hhU202SV9fQUxvcTNZLWJ1SVI3WFhwU2lOcy1sZGw1SjlHWkwyaDlibDlSMlBzaW53Wng0U3hLNk5IeXd2cFpsQ2VrOVk3RGZSUQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T13:20:38+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build with Sarvam AI in Agno - Sarvam API Docs",
+      "summary": "Build with Sarvam AI in Agno &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kSEozdzVadzNJRnZCd1FTZlFwdjB4ZTFuRlQ5cVFvXzNMWVAzLUtxZzM1SDREcDB1aVdrMGxlZ3FZWndpUV80TDExRHFtcHpnQ0FIMGln?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T13:20:38+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build with Sarvam AI in Mastra - Sarvam API Docs",
+      "summary": "Build with Sarvam AI in Mastra &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRMFlndnByOFhDNE1jZHR1Sks2Q1ZmRFExbkFMWEN4SmlyMHN5WXFaWC1rb05xS3pHcGxtSUVvMF9yMV9NYUk0RU9McW4xYW1ucE9wQ0tmSVE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T07:42:10+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Deprecations and legacy APIs - Sarvam API Docs",
+      "summary": "Deprecations and legacy APIs &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XbDdja21NUWJXanZhd0FWT1hZdWRCNDhacnpiOFE1X1hGVWxiNV9iYW13VEFSLTF6S3lNSGlEajR3aWVoRlN2Y0d2aWdlcDc3MHQ2ME80Q2d6ckRyV2JjeGlFWEF5dw?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-04-17T07:00:00+00:00",
       "company": "Anthropic",
@@ -4457,110 +4561,6 @@
       "title": "Use live captions to better understand audio - Microsoft Support",
       "summary": "Use live captions to better understand audio &nbsp;&nbsp; Microsoft Support",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlF4dm5iYXNmRGg4QXc1d1JxR3ZKMktwUlF4WE1BdG1HUzdwUGtDbDB3Wm5yRkg1ZkFQZjlJczJUS0xVTHR0YmZnVklTM1poUGpwVmNKaW9IWUVmME5SVGlGYWZoTUxmRE1HX2ZodjZrTjl0ZHVLNzdHM05XUEZWTFV4WE15X1RudzJ2QnZUUVl6MDR3MWZXblV4bkMzVEx5TWd2dA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-03T19:50:35+00:00",
-      "company": "NVIDIA",
-      "title": "Nemotron AI Models - NVIDIA",
-      "summary": "Nemotron AI Models &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVZl93Vk9LTGNFLVdHN1Itb0Fxb3Q3YjhSakx4SkF5VHZLTkxMQURkb0hsakhvam1ZNVNZYmVQRXB0VTREMmJ6WHlEdlVJNGVXMWlWblV4NkV1MHM?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-21T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "llama-3.1-nemotron-70b-instruct Model by NVIDIA - NVIDIA Build",
-      "summary": "llama-3.1-nemotron-70b-instruct Model by NVIDIA &nbsp;&nbsp; NVIDIA Build",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83bnd4cnV1SGRVVE9aU2F5N1hVWHlrNDJNbnVQTnk2MU9PMTRXNS0yckQzeFZsTUVCeHhLOG1yZDJDNjhJeVZhSjZ2dFpMSHg1OThpcThSby10VExPYUtsVDJKazllQ1hBWTJ5bkZRcFE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-03-21T15:38:43+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA DGX Cloud - NVIDIA",
-      "summary": "NVIDIA DGX Cloud &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwVnhBZG5vdGN1Q1NqUWI4VUN0RFRjNnBGSnBIanFYeksxX2hjR3VPbmQ4Wk5yZ3poaTNjTzFzZDl2S01ETEk3bThtWW5XQkVlRUZCVm95MjhmbVBOREtVYw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-11T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "nemotron-3.5-lightning-30b-a3b Model by NVIDIA - NVIDIA Build",
-      "summary": "nemotron-3.5-lightning-30b-a3b Model by NVIDIA &nbsp;&nbsp; NVIDIA Build",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmZ3SzhtV2FZYWc2aExSbVVVSXVBU3FYRGVSZTBJdVBiMlJDYzFmXzJYWTVlTnlIUFFGMkRfT1lIbnh3YjJzNmVxcHVIaWltWkFGQVExcHdScXpDbEk1UGdfZGRKVzNhZVNDdi14a1ZuY0ZsNmxHMEJJM2pVWHYyNi1vU1c?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-04-07T07:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Amazon Nova Canvas now supports fine-tuning - Amazon Web Services (AWS)",
-      "summary": "Amazon Nova Canvas now supports fine-tuning &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWZHdWVlMkVNUWU3cFFlc2xpQnZ0d2xwYTZ4TEpxSlR5VU9aaXdpWG82S3JTQVlRYjhsczZlbjZVSVdjZ1IwVmtBc1pTQUpicFdkZGJ4aC0wU05DMVZPMXc3MTJzWVpnd2JqUlJQZ1VEblY3SFhfdEhRQmxrbDNVNG9aY25INWtiWTRYVnZPSUVIYklKUWc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-01-26T03:04:41+00:00",
-      "company": "Zhipu AI",
-      "title": "智谱 - zhipuai.cn",
-      "summary": "智谱 &nbsp;&nbsp; zhipuai.cn",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBX2xQWEs1YlVkSXBYU0VCQ3JtMHYwZF9QMzZXeFBVaHpCMENmdHl0VjhCMm9jZTNLWjJpa3d4S1FVclR4MS04MHBpc1NhM3BxWUNv?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-12T04:55:56+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam Voice Agents: an AI voice agent platform for India - Sarvam API Docs",
-      "summary": "Sarvam Voice Agents: an AI voice agent platform for India &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ybVZmdXNaNVNSdFRHaloxYlZ0azNkTEdlT0xiNF8yd1FDUWJGeUpxMUhaempUdHVXY0w4SmFFczlkOWlGWU5XWWkyd0xzSzNDX05CX3B5WkFiZG82?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-13T08:43:52+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Build Your First Voice Agent using LiveKit - Sarvam API Docs",
-      "summary": "Build Your First Voice Agent using LiveKit &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81cmtfWGdOeGd2TkNTNjFPRWpmRXJKR0dxVzNWN2tSR2E1b1l0V0NsemMwRHl0N002czdtTHZfS2VKQk9vRVpPc25raDF5N21NVWh5OWp5b2dRcG1zRUVmS0VZQnkzQWJsYkpCQVkyUlpSYnJfa2RxTFF3?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-02-24T08:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Claude 3.7 Sonnet and Claude Code - Anthropic",
-      "summary": "Claude 3.7 Sonnet and Claude Code &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IRFlNaHhKZlNHSjlFdlEtaEM1VXJ1UzFhdXNWMGJWY2E5ckgtYjN6SHZjU3U1VFFWQ1NxeFFUeGlvRXVibGlsODEta3A5NlBWY25iajFhekl6T2Fa?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-04-02T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing Claude for education - Anthropic",
-      "summary": "Introducing Claude for education &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDRDZ4Uk1nV09FN2NjQ3Y3MHE3TEtROXlzdk1mS3NCR2tIQjdxYlJucHZORTFPNnNSWDlZcmJwd2syeHlUSmxlNXBfWjJYN3Q5TmpTRWNmUjlQVWlZbXNaaG1sSlpKNUFUV21qMnFkOWI?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-03T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Claude Partner Network Services Track and Partner Hub - Anthropic",
-      "summary": "Claude Partner Network Services Track and Partner Hub &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSHlhS1hiNk9fQmJqWTJpQVpvRHFqNFNnSmVQemlpX0xBZWkxS0tGNVFxelhxTG1jR0NZRG9aNERIN3liMXZNdV9jRkJqRUw4b0pIUDdPX0psSlRtbFhNV21LeVJ4MjRP?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-06-25T07:00:00+00:00",
-      "company": "Google DeepMind",
-      "title": "AlphaGenome: AI for better understanding the genome - Google DeepMind",
-      "summary": "AlphaGenome: AI for better understanding the genome &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFQ5aUtPaDZPanB6TFdxRHZmdFZOS3UzNnVDT3BNdXF4YWJvWHUycS1hRWotOVZ6X3h5czhIVHdKcW81Q2ZTMTVaOWxzaTd2alo0RlUwcGJZdm9SZHBOZVZmNWpjdGswWl9kcnpHemo1Q0h4SjBKdWE2Y19vTGtDVmxnczg5T0E?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-20T17:49:33+00:00",
-      "company": "Google DeepMind",
-      "title": "AlphaFold - Google DeepMind",
-      "summary": "AlphaFold &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLNlY5RF9yX2pfb0h5cUdGanU5ckVzWE9QQVBGNDM4WjVyRlBTcWt2bkxva1pnQVIyT3FTOG9JcTRVNHBwZ250aVBkbTBDdzlrSVZWZA?oc=5",
       "kind": "News"
     }
   ]
