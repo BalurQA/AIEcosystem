@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:01:26.732897+00:00",
+  "generated_at": "2026-12-22T19:15:26.352913+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,86 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-21T23:57:16+00:00",
+      "company": "Anthropic",
+      "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+      "summary": "Piloting a speed limit on AI self-improvement &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T17:09:58+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral 3.1 audio model family in Public Preview - Mistral Documentation",
+      "summary": "Voxtral 3.1 audio model family in Public Preview &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLU42MDk0WUFVZi1PcDJqQ1JidVdHTlREY0F6YVlBYzl1MFVKN3c1NXBzR240R2FoQUQxNFFIbEtsc2M3T3lBLTFlS1RRQU5pV3gxaEdXbW80SjZYcms4dkZsSXlNUUFra2ZWc2FOSHZfS3BJa0RPUVZNNkIwRFhuSW9RRlhsYWRvX0NR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T17:10:33+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral Mini TTS 3.1 - Mistral Documentation",
+      "summary": "Voxtral Mini TTS 3.1 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeHFKS18tVk9ySkFYOFBDX1EyQzJPRFZsS0E4UVNiUGZJRHJudDVibkVIZThfQTJBN3A1UUtlX2I0THBFT2RfalVUUzRMbGczV05XM2gzc1V6T2ZXRW5QTw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T17:09:57+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral Mini Transcribe 3.1 - Mistral Documentation",
+      "summary": "Voxtral Mini Transcribe 3.1 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBId2FZTUpWblYzRnBxMUJPeFZtTHZRckRZNlVTQl9CQ0tLbVQzREMxRHR3ZWJTejIxZHJJeUJrbjB6dl9jQ3JGeHdfbG1WTlRDdDJ4MWtsQklaWlREZkdfUjJxdzVNUUktVWc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-18T14:56:01+00:00",
+      "company": "Microsoft",
+      "title": "Frequently asked questions about Microsoft Copilot Chat - Microsoft Support",
+      "summary": "Frequently asked questions about Microsoft Copilot Chat &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZDh5VTVYSWRCZTF6Rm1qZVRJNmdIVXJkV2F1T2xjSWNhUW0yMWpnLUdnelhUVFNidmtMMnN2Wm9qTEZsZmJqMFFWb2o5ekQtU2lEQVZtZHpzQXA3THhFMW9jREVadVhEcExGWUM2ZlVEV1pRVUk1Qk5GSnRtbEQ2Y0p5VkUxWkhvano0Y3ItNWswejFDUFMzNGtya1FBdHJWQVFuaEJreVdCa3NleUpNSHhYNXgtdFh4?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-01-06T21:44:22+00:00",
+      "company": "NVIDIA",
+      "title": "Blueprints | Try NVIDIA NIM APIs - NVIDIA",
+      "summary": "Blueprints | Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VNUR2dko0c1IweGNaaXcxRzhSUXhieU1PaTlQYnBqODIyZXpJdEtRLW94WnBuSjhNQmxKWHkyX3JQbkhUSTZyd1hEVQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-18T08:00:00+00:00",
+      "company": "NVIDIA",
+      "title": "Nemotron-Labs Cascade-3 - NVIDIA",
+      "summary": "Nemotron-Labs Cascade-3 &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8taUpuT0FOaFhjNWRQMVNJbjJ2Vlk5SEZSVnYyOXVTZDNUMDY0WHVSWHZmMDdyTklONzV4bGVDVWlqZXJfUy1YTzVqd20tbVJzczYzNENCaWVhWFJwaEQ0SjVKVWFzUGhhU3dTN1Fn?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2010-02-21T01:28:23+00:00",
+      "company": "Baidu",
+      "title": "Investor Overview | Baidu Inc - 百度",
+      "summary": "Investor Overview | Baidu Inc &nbsp;&nbsp; 百度",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5JRVBYNzF2dktSTXpYcm5tai1DZXdaeFFiTXdQeXA1dWlCOVVsd2hzVzdMSWdNa0Zr?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-01-26T03:04:41+00:00",
+      "company": "Zhipu AI",
+      "title": "智谱 - zhipuai.cn",
+      "summary": "智谱 &nbsp;&nbsp; zhipuai.cn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBX2xQWEs1YlVkSXBYU0VCQ3JtMHYwZF9QMzZXeFBVaHpCMENmdHl0VjhCMm9jZTNLWjJpa3d4S1FVclR4MS04MHBpc1NhM3BxWUNv?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-13T08:43:52+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build Your First Voice Agent using LiveKit - Sarvam API Docs",
+      "summary": "Build Your First Voice Agent using LiveKit &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81cmtfWGdOeGd2TkNTNjFPRWpmRXJKR0dxVzNWN2tSR2E1b1l0V0NsemMwRHl0N002czdtTHZfS2VKQk9vRVpPc25raDF5N21NVWh5OWp5b2dRcG1zRUVmS0VZQnkzQWJsYkpCQVkyUlpSYnJfa2RxTFF3?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-21T18:03:22+00:00",
       "company": "Anthropic",
@@ -4481,86 +4561,6 @@
       "title": "Chris Olah's remarks on Pope Leo XIV's encyclical - Anthropic",
       "summary": "Chris Olah's remarks on Pope Leo XIV's encyclical &nbsp;&nbsp; Anthropic",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UGI4bzVyUmNNQURqVFpBZ0tkNjNyMy1GLWxwTXpBSGJzZEpKcTUycEFkVURaeDlkR3lodUpOY1pmN01YdE1wNkFSNTdTRG5keWZSb2tPTjd5SWpFVlFRdkZKTUFBcHAtZGpYdmVR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-12T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "$100 million for the Claude Partner Network - Anthropic",
-      "summary": "$100 million for the Claude Partner Network &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jYWd0QXY3MGNWNnVCLUNwbVloUFpSTDd2cThsNC1JeTNxMDFlY1dvVDBWZHlLNDZidDBMbWdoU3JrMGE2M1ZRdnIyMFlOcUQ3bTRqc1p5M0pGbjlTNEhKa0w5WQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-29T13:45:58+00:00",
-      "company": "Mistral AI",
-      "title": "Subscriptions - Mistral AI Docs",
-      "summary": "Subscriptions &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13V0FFZ2pIcVZRVC13OW5IbXFzazNWRDR4eXM4Z0tUOEhGSHU5dEpjUWxZbUJsZ0ZGWTBxSXhIcDZJZGpPYjIyU0V5T3U5RFdpM2gtcW5nYW44c3J5Zl9xQ3hiYk9lRU5l?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-20T19:44:54+00:00",
-      "company": "Mistral AI",
-      "title": "Chat - Mistral AI Docs",
-      "summary": "Chat &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54SUpsQjJoZG1sSy0zdERiNGY4ZENPZzNCc295MmcwLXdMbms5UTF1dC02V3gwUjdpSklnRkg5SjJLa09NNlNxbGd0VFJoYnhtLUd3?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-20T19:31:08+00:00",
-      "company": "Mistral AI",
-      "title": "Models Endpoints - Mistral Documentation",
-      "summary": "Models Endpoints &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zSTFXRUFsdWp3dG5Yei1BY1V4a3NTZ3FhSFBVRXh6U25sWFI3SC1TNlRRUHoxRUNJOVo4OGZDSFRwS0xWQnkzVFVhZk80VlJRX1NLaWNB?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-11T16:04:20+00:00",
-      "company": "Mistral AI",
-      "title": "Document Processing - Mistral AI Docs",
-      "summary": "Document Processing &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QdzlBeWtFOGo0Q0FQbkJPSlUxUC1fYjA2aHRaUVNjSHJOeDVIdnl0UkhPeFl2UkNSdGxZWlpsTVlzcTg4azJIQXBtVkRLYjZ4cWZVdkxkMEE2WTNHR1MxenF4MDNGaEU3Yk1z?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-12T06:51:27+00:00",
-      "company": "Mistral AI",
-      "title": "Resources - Mistral Documentation",
-      "summary": "Resources &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CeVloa1N3QVpkQXQxUXhnTkJReHhUTVljVUxwQVA2dnc4TWMtMEhxRUVqM09rdGVaRVNxbzFkRkZWbHFhZHFIWQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-17T15:36:10+00:00",
-      "company": "Mistral AI",
-      "title": "Knowledge - Mistral AI Docs",
-      "summary": "Knowledge &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4aUFBaUYxOHJKY3pKWnM3bXQ4N1RET0hPMk96NDJNcjJ6aW8xNDl4Ql9hQWpSVVhmdHcyWGwtXzlyOFBZZTMzUGw0N0w4MzRjN21BNnZzLTlJQ28?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-24T16:59:04+00:00",
-      "company": "Mistral AI",
-      "title": "Devstral Small 2 - Mistral AI Docs",
-      "summary": "Devstral Small 2 &nbsp;&nbsp; Mistral AI Docs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GR0FwLTFwUTFZMTVsUEVsenlUY0RzanR2MmRFSDE5NWVpSHF5V2llN2N5WHNRRFBfUkI3eGh6TE9hSk01UlNjMDlsQnNVZW1jd2ZhdHhZOEJOcGM?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-09-05T07:00:00+00:00",
-      "company": "DeepSeek",
-      "title": "A New Open-Source Model Combining General and Coding Capabilities - DeepSeek",
-      "summary": "A New Open-Source Model Combining General and Coding Capabilities &nbsp;&nbsp; DeepSeek",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MVUgxVHBKR0FRN3h4SXFvTldFYkNsenhKd0YtUGdSckRlcVlnbXUxcjVnRHN4NGFxWHFPVUFONWU0bVZVMEhUU3BZc2ZXMHVhVlVlS1lhREJWOGs?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-06T18:49:54+00:00",
-      "company": "Microsoft",
-      "title": "Use live captions to better understand audio - Microsoft Support",
-      "summary": "Use live captions to better understand audio &nbsp;&nbsp; Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlF4dm5iYXNmRGg4QXc1d1JxR3ZKMktwUlF4WE1BdG1HUzdwUGtDbDB3Wm5yRkg1ZkFQZjlJczJUS0xVTHR0YmZnVklTM1poUGpwVmNKaW9IWUVmME5SVGlGYWZoTUxmRE1HX2ZodjZrTjl0ZHVLNzdHM05XUEZWTFV4WE15X1RudzJ2QnZUUVl6MDR3MWZXblV4bkMzVEx5TWd2dA?oc=5",
       "kind": "News"
     }
   ]
