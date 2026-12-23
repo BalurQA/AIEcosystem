@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:15:26.352913+00:00",
+  "generated_at": "2026-12-23T18:57:51.021910+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,94 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-01-29T17:02:53+00:00",
+      "company": "Google DeepMind",
+      "title": "Genie 4 - Google DeepMind",
+      "summary": "Genie 4 &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ad1pldmNsMTdqRFVBMHpCanpSMlUtdDRHYjMtV3RORUF3THIxcW1CeU9LbjZGNFZQZHJha2YtMzBscmtEMHJlQ3cwa3A5Zw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-31T07:00:00+00:00",
+      "company": "Meta",
+      "title": "Agents Rule of Two: A Practical Approach to AI Agent Security - AI at Meta",
+      "summary": "Agents Rule of Two: A Practical Approach to AI Agent Security &nbsp;&nbsp; AI at Meta",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nSUN1ajhUdHhrMDNvcjYzZGNrSUZqdHRmR0RGZzdMV2tycktLcEJFVDBqMFlYaC1rc0VfWmY1alcyRlAtaXFpZkdjWGJmcFZBcWhvdDM5Z0h5eTZwQ0gzZHRTVQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-22T15:34:38+00:00",
+      "company": "Mistral AI",
+      "title": "Mistral Discovery: Open Science Research Team - Mistral AI",
+      "summary": "Mistral Discovery: Open Science Research Team &nbsp;&nbsp; Mistral AI",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-09-04T07:00:00+00:00",
+      "company": "DeepSeek",
+      "title": "A New Open-Source Model Combining General and Coding Capabilities - DeepSeek",
+      "summary": "A New Open-Source Model Combining General and Coding Capabilities &nbsp;&nbsp; DeepSeek",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MVUgxVHBKR0FRN3h4SXFvTldFYkNsenhKd0YtUGdSckRlcVlnbXUxcjVnRHN4NGFxWHFPVUFONWU0bVZVMEhUU3BZc2ZXMHVhVlVlS1lhREJWOGs?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-10-01T15:27:19+00:00",
+      "company": "Microsoft",
+      "title": "Buy Office Home 2024 for PC or Mac (formerly Home & Student) - Download & Pricing | Microsoft Store - Microsoft",
+      "summary": "Buy Office Home 2024 for PC or Mac (formerly Home & Student) - Download & Pricing | Microsoft Store &nbsp;&nbsp; Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGdOS1BRZGw4VmEwQ2N4SkxlNkhJX0JjajZwXzJkeWRsazhmS0JQc2dpM1J1cUZCX1ZLX1VCbWRtSk0wZnI3X1FocGhXWlA0c0YzVlhpY1gxUlBwekx6QXV2WjJiN3ZFaDI5OUVRUlpBd05sS1RJR2VXb3hNMTVnUWZ4UQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-22T08:00:00+00:00",
+      "company": "NVIDIA",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA Nemotron - NVIDIA",
+      "summary": "Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA Nemotron &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95TjdDWlZZaW5uTHItN3M2ZUhCU0hHaXlxYVlQMVB5dmxscGYtaHlaTHBqY1lsVmcwdGpYLU16djVNeFlaMURGRUVJUnIwSVY4S1FlQVVidWJpWEpIbkdj?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-06-30T07:00:00+00:00",
+      "company": "Baidu",
+      "title": "Announcing the Open Source Release of the ERNIE 4.5 Model Family - Baidu ERNIE",
+      "summary": "Announcing the Open Source Release of the ERNIE 4.5 Model Family &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0UzlOOVk2VHZwaFBPQjZCVDVJc1d6ZEdKTWFSa3NMdHZfdEhfZ250MHhONmRPU3BPQnJMVGxfUlNWaXdUeWtFUVR0Y3EwbHhiV0QyakRSeDhmWnZx?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-09T07:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE 5.1 officially released, topping multiple leaderboards — A model that writes better and understands you more - Baidu ERNIE",
+      "summary": "ERNIE 5.1 officially released, topping multiple leaderboards — A model that writes better and understands you more &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwdmdTN0EyYklVai1lR0MtaE1zQmNmLWtST1oxWDhKZGxndlFoUXZwb0ROWkR6UUl1YWZLWG5MdktFOGV3cVhUNHN5UzNGc2x5Skh5Nk9qRGpWTnFob1dnZmdZdEYzcVpLSUk5ckRaRQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-23T16:56:31+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Year-End Hackathon - Sarvam AI",
+      "summary": "Year-End Hackathon &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VWZSbFcwc2RQRkpBV0s0VkNwLWM1OHFoUDdyNDVhNjV3LTNNV0tHdnhxY3d5YkJCTXNMazUzVHNNdW50YVgyNEx2R0pubmcydFE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-23T07:10:14+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Audio Data Annotators - Sarvam AI",
+      "summary": "Audio Data Annotators &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMVRSMm1tdGhVcER4akJNd01KYUYyenEtTVdxQk9seEZCYzF6Y2dXTHd0cURoXy1rMWhBNlVlSGo5dTE1dk5oSXpTcnA1OGFXRjc5bjlqclQ5bm5Yamhkai1SOXJQQ2ZCaWxBNnpHcUhCNkpDUS1QVXZybw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-11T13:47:18+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Build with Sarvam in OpenCode - Sarvam API Docs",
+      "summary": "Build with Sarvam in OpenCode &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYjRzcE1DOGV1N3hWNFAzOVlicXBpeXVRS2N4TlZ4NTloNDBRTWZQTUFKRWs0VzhZNGE2YXIwZFQ4a3UzRlhJMDlhQjlzNW1OXzRoYk9od3NtUlU?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-21T23:57:16+00:00",
       "company": "Anthropic",
@@ -4473,94 +4561,6 @@
       "title": "Document Processing - Mistral Documentation",
       "summary": "Document Processing &nbsp;&nbsp; Mistral Documentation",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QdzlBeWtFOGo0Q0FQbkJPSlUxUC1fYjA2aHRaUVNjSHJOeDVIdnl0UkhPeFl2UkNSdGxZWlpsTVlzcTg4azJIQXBtVkRLYjZ4cWZVdkxkMEE2WTNHR1MxenF4MDNGaEU3Yk1z?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-24T16:59:04+00:00",
-      "company": "Mistral AI",
-      "title": "Devstral Small 2 - Mistral Documentation",
-      "summary": "Devstral Small 2 &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GR0FwLTFwUTFZMTVsUEVsenlUY0RzanR2MmRFSDE5NWVpSHF5V2llN2N5WHNRRFBfUkI3eGh6TE9hSk01UlNjMDlsQnNVZW1jd2ZhdHhZOEJOcGM?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-24T16:59:02+00:00",
-      "company": "Mistral AI",
-      "title": "Mistral Small 4 - Mistral Documentation",
-      "summary": "Mistral Small 4 &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SWk1yanhXQTA2Z2x4dlhDTFpVa2tCVVk4REJSbEpEV2M2OUZlU2JzVVhUSUs0bnNiX21Wamw5UG53WDFSaHE0U2hoZE1GOVdDekFJTExXVFR6QQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-04-19T05:02:31+00:00",
-      "company": "NVIDIA",
-      "title": "Build Your AI Agent with OpenClaw and Nemotron at GTC - NVIDIA",
-      "summary": "Build Your AI Agent with OpenClaw and Nemotron at GTC &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FMGJjMDMxRU5WcmVZRkJzV0dqdVJlV1YtUGo5MmVuTmt0MGZzbEdVa0NiVVVrTmU3bzNieXZ5VWpVNnRTRmpIelh5S3NUOHhibVJuajd2VWRpZlc0SFE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-15T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Nemotron 3.5 Super VL Powers Specialized Agents with Multimodal Reasoning | NVIDIA Technical Blog - NVIDIA Developer",
-      "summary": "NVIDIA Nemotron 3.5 Super VL Powers Specialized Agents with Multimodal Reasoning | NVIDIA Technical Blog &nbsp;&nbsp; NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSW82SDRIOTB3UElVN0NhamZVakJWcEF2ZHg4aWhfODdHYTVmRTFlQzdaR005SXV4U2d0d0FJUnAtenRibGNLUHMxUmM1N24tdS04a3phX1E2ZzEySVZsMFZKQmVoVU9yMk50b2t5bG0wN3BCeUoxaGg5ai1ndzZKNk9XUzY3SUlXNHo3bkprYUU2SmY5TGFJNUEyYUxJVmlwbExoRW5QSE9mQmx4c2FmbXRSbFFWQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-12-02T08:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Announcing Amazon Nova 2 Sonic for real-time conversational AI - Amazon Web Services",
-      "summary": "Announcing Amazon Nova 2 Sonic for real-time conversational AI &nbsp;&nbsp; Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTd2dVFRN0hTVE05R3pCUVRPUWVJNVhXeko4ZGtJRlFMYzBLUUtnay0zYW5OZ0dPZV9OVVp6RDdXNnJYM1g2QVVYb3lpVm0xYzFOTkRkSGZ5dUJVTlJKSVBTZWxUMzUzR1M3N3NUcVM5TWlHc2lXX2p5akltaFpqUGRMQjQtS3ZyWGx1ajZVc1hSaDVmeDJaVnp5dVF6MjZE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-12T08:30:04+00:00",
-      "company": "Zhipu AI",
-      "title": "Inspiring AGI to Benefit Humanity - 智谱华章",
-      "summary": "Inspiring AGI to Benefit Humanity &nbsp;&nbsp; 智谱华章",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15QlRQMDk3YUtqNmNGbVctLUFOcW15Vlc3bkE0MlpOVnBVWG5ZeGZlNmc5TjZ5dy02UjNQSW43a0oyVjJHTlgydFdR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-04T13:21:45+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Careers - Sarvam AI",
-      "summary": "Careers &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FYm9xdDg1a3dCbFppNTNDWEZHV3pfc2ZRQ1JGWnBDajFJR1gzeUF0dmlzQXR1LUdXMzVvXzMxdzRnYVU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-24T20:03:12+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Introducing Sarvam Extract - Sarvam AI",
-      "summary": "Introducing Sarvam Extract &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tOC1mYnEwby1pallNRVRoNWZmOV9JS1hhT2VWVzhrZDE3TFRGb2tlcXJpSzJuVDRFTDB5LTBIZDl1dGd1LTM5SF9aTkJhZFNH?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-15T08:00:00+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Introducing Sarvam Akshar - Sarvam AI",
-      "summary": "Introducing Sarvam Akshar &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5weGEtLXVramtoS084aWxxMGRhVVZQUEVJWjJLckFYOEdsNDhKcG0xVkg3UTBvN0U0M3puVXJuT1NPcTE5ZXhORnZ2MjkxTElBR2hj?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-18T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Partnering with Accenture on embedded evaluation - Anthropic",
-      "summary": "Partnering with Accenture on embedded evaluation &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41YnFXeHFUcVFFaWNCWVNqMjU3NTVVcnIyT0dtTjFfdDk4dlRJWXhocm00bkVjT2tqZ0RQMXphRktyT3lVUFo2Q0dOZEI0QkRkU3RJcnBLOEFvcTBhWEZlckprbURaVmRGWjk2Yg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-25T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Chris Olah's remarks on Pope Leo XIV's encyclical - Anthropic",
-      "summary": "Chris Olah's remarks on Pope Leo XIV's encyclical &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UGI4bzVyUmNNQURqVFpBZ0tkNjNyMy1GLWxwTXpBSGJzZEpKcTUycEFkVURaeDlkR3lodUpOY1pmN01YdE1wNkFSNTdTRG5keWZSb2tPTjd5SWpFVlFRdkZKTUFBcHAtZGpYdmVR?oc=5",
       "kind": "News"
     }
   ]
