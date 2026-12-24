@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:57:51.021910+00:00",
+  "generated_at": "2026-12-24T18:41:46.312711+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,150 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-09-01T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Developing Enterprise Frontier Safeguards with our customers - Anthropic",
+      "summary": "Developing Enterprise Frontier Safeguards with our customers &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yV1o0ckNzLXpGbEVxUTZqMF96dGlPUXpseUdheWpDS1lrNjRfV2I2aXFOYTJqM2hkSTNrNHU1UTJhZHU5d3hscUlkdGpyajBENkZQbmt3RzFVWEZUSzhWTkxqZ3oxb1FpLTRPOGlB?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-13T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Introducing Claude for Small Business - Anthropic",
+      "summary": "Introducing Claude for Small Business &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaGlNU1BTa0ZESnJCcWhQVnB6anhtUDJOU28wYVhGTEJNcnNUbWdIeFRyUGpzMkFhR0dMbmg5Y2lCa3JHcDBmQ1NGYnZRcjJhOWdMMHVHUHp1V2dmZmtRcU9qTVpCOXM?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T17:10:02+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral Small Transcribe 3.1 - Mistral Documentation",
+      "summary": "Voxtral Small Transcribe 3.1 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80Nkd6U0NqYVliSnN1T2dRVU1xLWFtamVreUVCX2kxTUtId2p6QlBBa3JNc2hJU2ZJOGlWSHV6bVRPRVZDZjk0dFhyQ3JWN3lXWHFEN0wtSTM4S0NfbDZRNFRDT21nSFhlZ3ow?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-21T17:11:45+00:00",
+      "company": "Mistral AI",
+      "title": "Voxtral Mini Transcribe Realtime 3.1 - Mistral Documentation",
+      "summary": "Voxtral Mini Transcribe Realtime 3.1 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdzZsd2dUUHNJelpjSUJzU1I5blRyUW4xWXBndFJOcFA0MnFxLTdaVF95ejFzamlUd3YxcXVlb1U2M0U2ZkMzc2NaZmc0MTVUWHo4WG5WTzdLR3VGdUxMV1hlVFRMRktYVkFUTUoxTHJ5NkF4QUE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-29T14:12:52+00:00",
+      "company": "Mistral AI",
+      "title": "Mistral Large 4 (Le Chonk) is now open weight - mistral.ai",
+      "summary": "Mistral Large 4 (Le Chonk) is now open weight &nbsp;&nbsp; mistral.ai",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmcTVuLWp4c3dYY2lGelVhaG9GdnRZdDlpcEIxLUhjcTJRZ0dCbFRxMVdTaFNfT1NTYXdDMWFVRXRBMzA3MnBUS2paNmZETlV6bGtlWmlGdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-01-21T08:00:00+00:00",
+      "company": "Alibaba / Qwen",
+      "title": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! - Qwen",
+      "summary": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation! &nbsp;&nbsp; Qwen",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PenVrN0lrRC12VUNGQTN5bUZ6SVJoMjE2NXMtTG9EdG43bUY3QkYxS29YeU5zcmhFblJCN1R5SWJzc3pYclQyRTU3WXhuQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-12T13:00:28+00:00",
+      "company": "Microsoft",
+      "title": "Region availability for Foundry Models sold by Azure - Microsoft Learn",
+      "summary": "Region availability for Foundry Models sold by Azure &nbsp;&nbsp; Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3BvZkpJejBPR29vNjkyVzhsQWV5dEtWdnJ2bVE5T1ZhNDVjQXRqalJfY3Raa3hGNUNPVU1vanVFTzIwY1ZBQ05heTVndmtDSENLNmpsTEpISjlHU0V2ZXczTUpQakpENVN4eWx1SzhHbWthem1lZXJXRFNSSHI1TF8zVlZVLW1NclhaQWpxOFJ0U05yZzRvVWdNS09iNktUVXVYd3hTUE5CRktULU1qWF9FNjQ1UUlUSWNsZUNR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-25T04:51:25+00:00",
+      "company": "Microsoft",
+      "title": "VLOOKUP function - Microsoft Support",
+      "summary": "VLOOKUP function &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZ2lHdDdEVEI2NmFrUE8tajhKMXRBOUVCR1poNUNzSXR5b1E5M2RvajB2MEM5LXlfc2ctTUhKMUtJeE9jbEdlcHJmZF9UdWdIOHdMMlRaaVgycW1zbDk2Y05MejZOSVNTMkg0UHQ2V2c3NUhLbVRR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-22T08:00:00+00:00",
+      "company": "NVIDIA",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA",
+      "summary": "Dory2.0 4B: A Looped Language Model That Teaches Itself &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95TjdDWlZZaW5uTHItN3M2ZUhCU0hHaXlxYVlQMVB5dmxscGYtaHlaTHBqY1lsVmcwdGpYLU16djVNeFlaMURGRUVJUnIwSVY4S1FlQVVidWJpWEpIbkdj?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-24T07:00:00+00:00",
+      "company": "NVIDIA",
+      "title": "NVIDIA Open Model License Agreement - NVIDIA",
+      "summary": "NVIDIA Open Model License Agreement &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVk1akZQRFNFdVBNcXlsTTVUNG9CTmdvU0ZvWXBNc19KR3pFUFNFQlB1MkJseEx4RGhDMlZDLS1XdDN4T1VORURPRmNHdU5TZi03QTVvMzBwZ19FaVVwTGNsc2gxQWpUMkJPMkZiMjhQMDJxZklwazBGSnljWXdiWnRHTmRNMHJwemFreW5taw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-22T00:27:12+00:00",
+      "company": "Amazon / AWS",
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock - Amazon Web Services",
+      "summary": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjdkcGlOXzdiazV3RVJqMGdCN0FRWnVaUWVJcjQ0S3gwajhwdTdkSVQ5T2JRQ2FVaUZzam1FNkJLVWRIMGhfcVZuWWN4RGpUcHFOUDBxMndBbmxGMEV3dnRQOUJ5eVA3aVVPVFJjdnhTdlpaZElELTJscV96dFFkZDFkLTd1ZEtwQTFZTFBzTXRhQ0RSN1RFbmxkSTI?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-02T08:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing Amazon Nova 2 Sonic for real-time conversational AI - Amazon Web Services",
+      "summary": "Announcing Amazon Nova 2 Sonic for real-time conversational AI &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTd2dVFRN0hTVE05R3pCUVRPUWVJNVhXeko4ZGtJRlFMYzBLUUtnay0zYW5OZ0dPZV9OVVp6RDdXNnJYM1g2QVVYb3lpVm0xYzFOTkRkSGZ5dUJVTlJKSVBTZWxUMzUzR1M3N3NUcVM5TWlHc2lXX2p5akltaFpqUGRMQjQtS3ZyWGx1ajZVc1hSaDVmeDJaVnp5dVF6MjZE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-03T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Amazon SageMaker AI launches multi-turn reinforcement learning for AI agent model customization - Amazon Web Services",
+      "summary": "Amazon SageMaker AI launches multi-turn reinforcement learning for AI agent model customization &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjc2aDZGNzJ1RFVoNzZOQUNmMVNHY1gyWXhWUVYtajROWHhPMW9WVGZuWmhIZU9aSkpteTBpWlpEOHk2YjNUeVhnNzZKT3hscVhyQ0lsNmpTa3RLZGNQVGEyOHJSWm0xcXpYM2Z2YnFDT3hqdWhvZzFhcWJCbS1NYmdZcWdwSDk5LTlENlE3cTdLMGJrb1lYb1dJcDN3b0N0c2sw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-09-18T11:46:05+00:00",
+      "company": "Baidu",
+      "title": "Foundation Model Pricing & API Deals - Baidu AI Cloud",
+      "summary": "Foundation Model Pricing & API Deals &nbsp;&nbsp; Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzNnMXJPOTdiT2VvdFFXZ3g4MkFoUjhpWm90UXEwelFaNU94T21LTjZmVmI5U2tiSVFtUzQtVk5YSTd2ck5xV29PaEVSaVBOZ1BIUWFXNTlRRkZuTWJINHktWW9vWjl2QTJPQjdmT0lZSk0xTF9NZGN5TEhRWGpCWllrdw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-01-08T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE-5.0-Preview-1220 Becomes the Sole Chinese Model in LMArena Vision Top 10! - Baidu ERNIE",
+      "summary": "ERNIE-5.0-Preview-1220 Becomes the Sole Chinese Model in LMArena Vision Top 10! &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjAtTVE3NTRhcDFnTzZybFRMQU9PUEQxT0tQUVprT3J3MmFqdG5uMlJSY0dId2x1clFlbnN2UlRWQjNpdlBtWDFfOEQ3X25ObHJ4SHI3RTk0X0oyTExMSHlhNnh2cE5oWWtuOEZ3anlzM3JRTkFUYXJnRjVRUmxDMmxUMkMyemhZ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-02-06T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE 5.0: A 2.4 Trillion-Parameter Unified Multimodal Foundation Model - Baidu ERNIE",
+      "summary": "ERNIE 5.0: A 2.4 Trillion-Parameter Unified Multimodal Foundation Model &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fLWIwZElHR2VoYXVWR0pBb1RVSmNPazFXcm5wVmYwb1JseVpsMXFtTDYwWWtFSmY1dkNaS0pSazhiMXB5OERoN3JLSFZrc3pGcWNUTWpUNHVtLU1W?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-05T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE 5.5 Flash Base - Baidu ERNIE",
+      "summary": "ERNIE 5.5 Flash Base &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uTlY1NElWcHpPOFdqdWJUVlJoZEpRak9DTXZwU2pneW0tTUVtYVE5alhpcllTMGQ0VVp4ald6VzBtdW1wU1M2QjFnUVNfQmFzRlNlM29TNXhIa1JVUXZTSUs5Yw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-02-04T13:21:45+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Careers - Sarvam AI",
+      "summary": "Careers &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FYm9xdDg1a3dCbFppNTNDWEZHV3pfc2ZRQ1JGWnBDajFJR1gzeUF0dmlzQXR1LUdXMzVvXzMxdzRnYVU?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-01-29T17:02:53+00:00",
       "company": "Google DeepMind",
@@ -4417,150 +4561,6 @@
       "title": "Try NVIDIA NIM APIs - NVIDIA",
       "summary": "Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
       "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA0MmpmS25INk9ucm5JZDRRMkJFcEFMb213X210X2kxR2dsanVNT0dNVFZzMWxGQTdFdFFhczRR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-15T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "nemotron-3.5-super-vl-120b-a12b Model by NVIDIA - NVIDIA Build",
-      "summary": "nemotron-3.5-super-vl-120b-a12b Model by NVIDIA &nbsp;&nbsp; NVIDIA Build",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xWW42aTRiWmlFQzFualhEZTJrT1VNSlNfeFJpTVBxeGh6dG41c2RBbVhIUUoxWGlrZXpqaDZ0dFNTY0s3SmpzSkdYNm9XZVJiX2I2X1pOOG81WVZZUFRJNkJZQ1dDeUtqWngyZGRjQW8?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-21T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Open Models Advance Europe’s Sovereign Intelligence Across Industries - NVIDIA Blog",
-      "summary": "NVIDIA Open Models Advance Europe’s Sovereign Intelligence Across Industries &nbsp;&nbsp; NVIDIA Blog",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xZklzeGxaemZwSzRIeFFEUG1UU2hybHh2V0FOWVZlajBOQm0xVzZBNEFWbXNxaV9YaGFFQ0dla3BrRkZRQmJPREhIYmtiZlc4ckFhY0ZWTFJZa29keXZqY2tvanNyOE54SUE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-04-07T07:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Amazon Nova Canvas now supports fine-tuning - Amazon Web Services",
-      "summary": "Amazon Nova Canvas now supports fine-tuning &nbsp;&nbsp; Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWZHdWVlMkVNUWU3cFFlc2xpQnZ0d2xwYTZ4TEpxSlR5VU9aaXdpWG82S3JTQVlRYjhsczZlbjZVSVdjZ1IwVmtBc1pTQUpicFdkZGJ4aC0wU05DMVZPMXc3MTJzWVpnd2JqUlJQZ1VEblY3SFhfdEhRQmxrbDNVNG9aY25INWtiWTRYVnZPSUVIYklKUWc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-20T07:00:00+00:00",
-      "company": "Databricks",
-      "title": "Research posts - Databricks",
-      "summary": "Research posts &nbsp;&nbsp; Databricks",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02eTE0dDRoOG5UR21FYWdFdUFsZThLVFRGM3c3Q183QUJXQldKNlhBOExsZWJTLUE2QlNMTHJ2MHoxRnVfY0hYcjZnczNlc0UwMHZST1h1MzlxRllGUFE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-04-15T14:49:06+00:00",
-      "company": "Baidu",
-      "title": "Real5-OmniDocBench - 飞桨AI Studio",
-      "summary": "Real5-OmniDocBench &nbsp;&nbsp; 飞桨AI Studio",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ha0NnRl8wVWxlb0x5bjNIOVhGb1NkaWNpQW9jczRCQlBoc211UXgta1BSX3Y0NEhweEZlRkkya1hzNW1HWm1CZUFqajVvb3BzbGlvaUVndTEyUQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-05T09:07:57+00:00",
-      "company": "Baidu",
-      "title": "Research - ERNIE (Baidu)",
-      "summary": "Research &nbsp;&nbsp; ERNIE (Baidu)",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3aDd4a2hoTFBGenY2c0Nlc0hiVHFBbzcwTFNrN2gwcElzekFmaG5NSVAtZ3VWVzRJRTUwMS04Y1pmY0lXZ3ZiMg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-20T18:05:40+00:00",
-      "company": "Moonshot AI",
-      "title": "Uptime History - Moonshot AI Status",
-      "summary": "Uptime History &nbsp;&nbsp; Moonshot AI Status",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UeWFlS0V2czVtZURiVWZEVHRzd2xxX0dGNURXZ3o0aU40NFVfVFZJamtHNmZ3T1lzSVRQalpqbjhVb3NQVEFRRw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-31T12:18:32+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Extract Fields | Sarvam API Docs - Sarvam API Docs",
-      "summary": "Extract Fields | Sarvam API Docs &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95Q3JfY0tWOFBnUGdHMUN5QmxremJQWDBwbm1MeF9vbFJQN2h0elg1Q1h5a21tVmtfZHZVY0dyOHczdUp1bHpQeGxEUmlXQkRoeVpnZEUwRXlzd1R6WVJwTmFSSkxZQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-07-13T08:43:52+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Voices - Sarvam AI Text-to-Speech Samples - Sarvam API Docs",
-      "summary": "Voices - Sarvam AI Text-to-Speech Samples &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lbjRBbGxoUHJoVVplaUNyWmh0UDlDNHNxQ1Btb3lTVkxhcmpnb3pJVmhHblV1dTZsNkVobnFzSXN2ZnJyd2JtdzZucHk5Yzd3cnJUWnBzaGhzSWt5a2xrWmZXSlBsT243a25RZEJ0RGVTVFBUeE5fYQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-11-25T08:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing the Model Context Protocol - Anthropic",
-      "summary": "Introducing the Model Context Protocol &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zUFVpaHVJY2ozLU50SC1PNHFvX19JbXJ6bWV4VTUzTmZsTktVWjZPbV9VMGFGRml6Q1E4aXFLNW5RWEhsSzltUXRmRWd5Q2FBdm5sdXh6bUNnU0FnOE9OLTJZVQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-23T17:00:25+00:00",
-      "company": "Google DeepMind",
-      "title": "Finding faster quantum algorithms with agents and formal verification - Google DeepMind",
-      "summary": "Finding faster quantum algorithms with agents and formal verification &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHgtLVdkZ2RMbU9jQTdrTS1ZeVpJaTBSTERLM2RObThRYmRtQW9kNW8ycUxLX3ozSXJDcTM5cHdsMjNYME5hWmM4anJUREVMMG9ndzQwdlVWVS1DdVhHcnZqclBQUDNoNmtmeEYwbWxqdlB0ZkpVMWVXUnpEb0oxcHJFUTd2bzcwd1phVWtPRzRiSEFmWFdNNzBsSmNYWVlX?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2020-10-19T07:00:00+00:00",
-      "company": "Meta",
-      "title": "The first AI model that translates 100 languages without relying on English data - AI at Meta",
-      "summary": "The first AI model that translates 100 languages without relying on English data &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWZHSFdBbVRmOWsxeXZSQlNsTnNBZVBoMlNMdHpRanhfWXhNOGJjNnduM3hqLS1JNGthZTR3SEZDWmp6a0lhN1NLd1R6Y0NKY0Nqdi1NdEQtaWltT3dzcVNKRHJNN0NTZjhnQnRvNEVHZzJWN3ptVFlhTl9ueHBmd3JTdVN1aV9FUjY4?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-12-11T10:34:21+00:00",
-      "company": "Mistral AI",
-      "title": "Models - Mistral Documentation",
-      "summary": "Models &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2WHdEUmowWnd5TWRfMnRqZE9zQmFqS2FuOWtMcEwwWGVuTzRXXzNGOVVKS21nZndVUUJkV2xlNFRXVS1X?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-09-27T15:03:28+00:00",
-      "company": "Mistral AI",
-      "title": "Welcome to Mistral Documentation - Mistral Documentation",
-      "summary": "Welcome to Mistral Documentation &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE81YWoyRG11X0tyM0JzbXdQWUw2WDJWeENiQnZPMi1Zd2ttaFpFbGF5MXNjcmRmcTJjbzJBYg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-29T13:45:58+00:00",
-      "company": "Mistral AI",
-      "title": "Subscription - Mistral Documentation",
-      "summary": "Subscription &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13V0FFZ2pIcVZRVC13OW5IbXFzazNWRDR4eXM4Z0tUOEhGSHU5dEpjUWxZbUJsZ0ZGWTBxSXhIcDZJZGpPYjIyU0V5T3U5RFdpM2gtcW5nYW44c3J5Zl9xQ3hiYk9lRU5l?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-27T21:29:33+00:00",
-      "company": "Mistral AI",
-      "title": "Responses - Mistral Documentation",
-      "summary": "Responses &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16emd3VGRnLUJKdUl6YXBhc1RJZDRSSWpOM0xnenZPOTZwamtnSlItNTJKcnJORzZGYU5uMHFnaGxzVDBPR1F6VHNYbDExaVpzU1MyeDV4ek1CZw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-04T13:00:07+00:00",
-      "company": "Mistral AI",
-      "title": "Chat completions - Mistral Documentation",
-      "summary": "Chat completions &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aaGRRRjI4N01wVWxrWUtTV2NYek1rUzVMdlZ5Q3M3a0Y4RW5ZNVlsdlJpLWgxRnIteXNUcVFLTV9YNi1pbXhVYW4zdVJMb3lVc2pRd3JSV2c3UWwzbUU4a0pEQU83RDlMd2FkR2s2RGs?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-11T16:04:20+00:00",
-      "company": "Mistral AI",
-      "title": "Document Processing - Mistral Documentation",
-      "summary": "Document Processing &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QdzlBeWtFOGo0Q0FQbkJPSlUxUC1fYjA2aHRaUVNjSHJOeDVIdnl0UkhPeFl2UkNSdGxZWlpsTVlzcTg4azJIQXBtVkRLYjZ4cWZVdkxkMEE2WTNHR1MxenF4MDNGaEU3Yk1z?oc=5",
       "kind": "News"
     }
   ]
