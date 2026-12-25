@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:41:46.312711+00:00",
+  "generated_at": "2026-12-25T18:41:03.417554+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,78 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-10-15T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "An update on independent evaluators - Anthropic",
+      "summary": "An update on independent evaluators &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-12T07:00:00+00:00",
+      "company": "Anthropic",
+      "title": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5 - Anthropic",
+      "summary": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5 &nbsp;&nbsp; Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zenRuR1poOHZpSXNMMjRsVXBlelkwNWlNdjM0TEx2b3hYS0F3UWtDUUVFN0NVZUFtWlRrT1NTZlNLVkpZVERwbVBVOWxKR1NLNEdGNUV0S3E4eWlBWXBB?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-05-14T07:00:00+00:00",
+      "company": "Google DeepMind",
+      "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms - Google DeepMind",
+      "summary": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXEwTndBUGVKNlRFbE9BNkV5VHRfNy1Cd3B4Ylota0s4NWNwNTFnX0RZWVM5RGxIV21uVUxUelBIUExTRkV2U3lKXzQ2Q2Vjc1dBbXJnalBuXzBvYWJvTTVIMVBveGxxeDNuek9PdmhuNTk0TUI4bkRIZ2dtV0NnbTdBelJNZTRUbVRwX1JJQ3QzVkd3a3dMWTRfaUR4Y2NjZkdLbEt1QmY?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-29T16:15:16+00:00",
+      "company": "Google DeepMind",
+      "title": "Frontier safety - Google DeepMind",
+      "summary": "Frontier safety &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ3lrZ09Uc1R3NlNQZTJ2M3htQjAydEtCTEVpcEpuUTlISm5nRTFrRWZDM003dDQ2cnBYSmpXdjVVRFdlM1dkSVMxQXRZbkFiaEE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-10T08:00:00+00:00",
+      "company": "Google DeepMind",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth - Google DeepMind",
+      "summary": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUlo2UThlRWNiS3o3M2FURDhTVUwteDMxYjBrM1FjR19YUFF0SUJiejVDdVhMdnZNeHRGQXVPQU1Ibk43ekFfY2RFSUE2Zm1Fc3NsVlZTMDZ5ajRmdjZfNzVpcnJzVFdK?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-05-20T17:49:33+00:00",
+      "company": "Google DeepMind",
+      "title": "AlphaFold - Google DeepMind",
+      "summary": "AlphaFold &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLNlY5RF9yX2pfb0h5cUdGanU5ckVzWE9QQVBGNDM4WjVyRlBTcWt2bkxva1pnQVIyT3FTOG9JcTRVNHBwZ250aVBkbTBDdzlrSVZWZA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-23T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "Best Text model from China in LMArena is now ERNIE-5.0-Preview-1203! - Baidu ERNIE",
+      "summary": "Best Text model from China in LMArena is now ERNIE-5.0-Preview-1203! &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFhwMlhIRGpYdlFHQld0a3lnWWU3eFhQTzNSaExMSmhHdHpPSVFWYzFhVGlYb1RfTm00VU9KaENleEZ6Mzh3cU51WFZDX3p5ZGtzMGEwOVBBZEVJZUltNDhOZTlVUDFQak8tU0JuRDFOVEJ1TVMweFVtd3lteWowelQxMEhNd1JO?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-23T08:00:00+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Sarvam Year-End Hackathon | Dec 25-30 - Sarvam AI",
+      "summary": "Sarvam Year-End Hackathon | Dec 25-30 &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VWZSbFcwc2RQRkpBV0s0VkNwLWM1OHFoUDdyNDVhNjV3LTNNV0tHdnhxY3d5YkJCTXNMazUzVHNNdW50YVgyNEx2R0pubmcydFE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-07-13T18:02:22+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Generating speech - Sarvam API Docs",
+      "summary": "Generating speech &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14Ym1acUVXeTlnZDI3SzNzMHZtVWhtMWFxa1dZTEZ5bWJYU3h1dmpEMHVmTUs1SUN0LUFLaHdtb0hwNUhNbUpkRm1XQWZYTEJFazRDVVdNMA?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-09-01T07:00:00+00:00",
       "company": "Anthropic",
@@ -4489,78 +4561,6 @@
       "title": "Text to Speech & AI Voice Generator for Indian Languages - Sarvam AI",
       "summary": "Text to Speech & AI Voice Generator for Indian Languages &nbsp;&nbsp; Sarvam AI",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2bkNTcUZTaExTSXRxOGlVV2hqNGptU29GMlBKY0taVXFMMi02U2RMbnZaclRnRDZRTU40Q1ZuZXJZTnZkTm9Vb1pSaUY?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-06T07:00:00+00:00",
-      "company": "Google DeepMind",
-      "title": "Introducing CodeMender: an AI agent for code security - Google DeepMind",
-      "summary": "Introducing CodeMender: an AI agent for code security &nbsp;&nbsp; Google DeepMind",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNy1BWkt1eGJfblgwaUZKZFdJWmZVYmVPSzVIRld5ZjFRMTEzY05YVnBpRDYzVEhjS3pmQkhrNEJ1WGIwb0ZXNURtMklwSXZFQ2dCN21VdFgyS04zTW1zX0k4SDlIR3Qxam96dWJETjdjQXNFeHFYYk5jckVUUVJnUmxWR1VmRXpYblE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-06T01:16:49+00:00",
-      "company": "xAI",
-      "title": "Grok Build - xAI",
-      "summary": "Grok Build &nbsp;&nbsp; xAI",
-      "url": "https://news.google.com/rss/articles/CBMiNEFVX3lxTE5Nc0dJWUpTQWxfeWJfZXZDUGxBQm1HMUJoQWZ5RVlvbHdVQmxGWmU1ZmxjVzg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-28T14:29:07+00:00",
-      "company": "Mistral AI",
-      "title": "DeepSeek V4.1 Flash 1017 - Mistral Documentation",
-      "summary": "DeepSeek V4.1 Flash 1017 &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0TXh3VGNBRkxNUnNhNGVMY1BYc0ZRV1JlN2tfaVVHSzZpeFkxOFd0QjZPQkxzejU2aEpiOUNyUG5oRXBBdXFyS01NQ0o4M2Q1djhxalZlY043b05ZeDNCbC00QQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-02-17T08:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Mistral Saba - mistral.ai",
-      "summary": "Mistral Saba &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03UENyakNDMGZiUWtoQ1JORlF2YXhYYm9abW9VUTFib05oTy12M0l1ZWhjaVk0M3oxQlI5Y0EzTG51eWxRTkpoUS1MMjdqQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-09-27T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Mistral 7B - mistral.ai",
-      "summary": "Mistral 7B &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdVVIcFZ4V2hGeWI4SHVkdXA1bHloLTdrMVExb3NvekxlQTF1Uk9TSmJqNGhsY1p6d21ETmpBeFN4b0Q1dGFzYXp2SVd1My1DaTd5X0FzYi1qdw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-20T19:26:47+00:00",
-      "company": "Mistral AI",
-      "title": "Mistral Embed - Mistral Documentation",
-      "summary": "Mistral Embed &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabWFIR3U5am5JX1lRY1dLVFBpNGY2c3loRkk3bVpZNzQzWXB6OWVjdDgzR0M3dG5PRTd4bUlMOS1fUmRCMGZSV3o1RG5YY1dncUYxNkhBM3dPV2diUW5N?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-20T16:10:10+00:00",
-      "company": "Mistral AI",
-      "title": "Voxtral Mini Transcribe 3 - Mistral Documentation",
-      "summary": "Voxtral Mini Transcribe 3 &nbsp;&nbsp; Mistral Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1S3pOSjB2Wlp0eHlfSDgwc1l1QzQxUVNFUjMxcmE1QWY0MzU0T1ZqWFFGRGliM1RlVGg4V2pfWnFQek5jd3o4S0RTT01yY0lhT1NnT0pveF8wZEVpZ3B3NWttbVJqWVFiWlE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-11-04T20:38:36+00:00",
-      "company": "NVIDIA",
-      "title": "Models | Try NVIDIA NIM APIs - NVIDIA",
-      "summary": "Models | Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCRmZiT2Q5Z0tjc3pQSDBoMzh3Q2hyYUYzTkk0ajE3TTlmbDNoMDZKaUhISktEbnhjVnhVdExFZno4N1VObkE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-03-22T03:52:37+00:00",
-      "company": "NVIDIA",
-      "title": "Try NVIDIA NIM APIs - NVIDIA",
-      "summary": "Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA0MmpmS25INk9ucm5JZDRRMkJFcEFMb213X210X2kxR2dsanVNT0dNVFZzMWxGQTdFdFFhczRR?oc=5",
       "kind": "News"
     }
   ]
