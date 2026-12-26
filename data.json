@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:41:03.417554+00:00",
+  "generated_at": "2026-12-26T17:38:55.298206+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,54 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-08-13T15:38:03+00:00",
+      "company": "Mistral AI",
+      "title": "OCR 4.1 - Mistral Documentation",
+      "summary": "OCR 4.1 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56V21TUjV6Mm9aYm91d1cyT2RqbHVUY3JOcGNtRnpfYnFWcWdJcEJ6UGhmZnNBT3R6OXIxQVJlYURTdzFiXzhHZkJ3R2prcUE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-28T14:29:07+00:00",
+      "company": "Mistral AI",
+      "title": "DeepSeek V4.1 Flash 1017 - Mistral Documentation",
+      "summary": "DeepSeek V4.1 Flash 1017 &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0TXh3VGNBRkxNUnNhNGVMY1BYc0ZRV1JlN2tfaVVHSzZpeFkxOFd0QjZPQkxzejU2aEpiOUNyUG5oRXBBdXFyS01NQ0o4M2Q1djhxalZlY043b05ZeDNCbC00QQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-14T21:37:03+00:00",
+      "company": "Mistral AI",
+      "title": "Managed Agents - Mistral Documentation",
+      "summary": "Managed Agents &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyQV9KMkRhYU1Qb1BhbHRPZ1hiUmNlSktwUk81bDh4WmdsNVVySmxPbXZCekczM3FpN3lMOS1BMUNTRVpHMnZsTWFSQmM1Zw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-11-04T20:38:36+00:00",
+      "company": "NVIDIA",
+      "title": "Models | Try NVIDIA NIM APIs - NVIDIA",
+      "summary": "Models | Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCRmZiT2Q5Z0tjc3pQSDBoMzh3Q2hyYUYzTkk0ajE3TTlmbDNoMDZKaUhISktEbnhjVnhVdExFZno4N1VObkE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-03-22T03:52:37+00:00",
+      "company": "NVIDIA",
+      "title": "Try NVIDIA NIM APIs - NVIDIA",
+      "summary": "Try NVIDIA NIM APIs &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA0MmpmS25INk9ucm5JZDRRMkJFcEFMb213X210X2kxR2dsanVNT0dNVFZzMWxGQTdFdFFhczRR?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-29T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Web Grounding: Build accurate AI applications with Amazon Nova models - Amazon Web Services",
+      "summary": "Web Grounding: Build accurate AI applications with Amazon Nova models &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDVYdE9NR2tPekltVlF2MHBRS0Q4SnhCT0tsMXlIbTRwQUdab19WbmNDT0FaUkQxNmZRMU0tdnM0ZUVZMERPUC1qN09FVk55VHpJVTNNZVlBa1dvU0kxejRWaDJxb0tJZDJvd2RUakpLelVVUUlnZTdfYmRkcjgtLURsWkVxb2pkcm5zVmpyTjlDZG52bXNWQUJTM1ZUX0xEcFE?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-10-15T07:00:00+00:00",
       "company": "Anthropic",
@@ -4513,54 +4561,6 @@
       "title": "ERNIE 5.0: A 2.4 Trillion-Parameter Unified Multimodal Foundation Model · ERNIE - Baidu ERNIE",
       "summary": "ERNIE 5.0: A 2.4 Trillion-Parameter Unified Multimodal Foundation Model · ERNIE &nbsp;&nbsp; Baidu ERNIE",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fLWIwZElHR2VoYXVWR0pBb1RVSmNPazFXcm5wVmYwb1JseVpsMXFtTDYwWWtFSmY1dkNaS0pSazhiMXB5OERoN3JLSFZrc3pGcWNUTWpUNHVtLU1W?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-11-13T13:20:27+00:00",
-      "company": "Baidu",
-      "title": "AI Studio-帮助文档 - 百度AI开放平台",
-      "summary": "AI Studio-帮助文档 &nbsp;&nbsp; 百度AI开放平台",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fMFBnSkZZbkZDS3JSNlI5M1FNaTU3T3pYVXlhWnllYWhqdlo2OUhwcmZWQzlkRkU3eVZaUFY4eXRtN1c5cUJ3WnJveUYxcHlzb3Z2NjV0NGlqQQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-06-29T07:00:00+00:00",
-      "company": "Baidu",
-      "title": "ERNIE 4.5 Technical Report - Baidu ERNIE",
-      "summary": "ERNIE 4.5 Technical Report &nbsp;&nbsp; Baidu ERNIE",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OcXFTQWhzelpIdnloU1ZJRlFUWTU3MWVLcklaQjhLVEFMWVhtV2RUdEU1ZjBMVzd2WS1lSWtwX2UtSjdLMWdqWW1sbVUzQ05GUGNic3BhUzFhYzNQNHkyY0FlVElqZUtLWjBUd0lEdUFmRjRwcGc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-19T14:41:50+00:00",
-      "company": "Zhipu AI",
-      "title": "Inspiring AGI to Benefit Humanity - zhipuai.cn",
-      "summary": "Inspiring AGI to Benefit Humanity &nbsp;&nbsp; zhipuai.cn",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zR2RJd1RidnViNkp1bEUwVklwV3hralJYRUdNaG0waFhZRTBTd2ZYOEVReTd4YUJheWIwWTlSTHd2UEQwUmNN?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-01-21T05:29:26+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Indus by Sarvam - Indus by Sarvam AI",
-      "summary": "Indus by Sarvam &nbsp;&nbsp; Indus by Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9jZTJmQVVDRHNTVlJkZjRzQkdEQlZkUUowTzJWaTdkMGMwZjJxOEJHOVUwVk1ObE9EU3ZuUw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-30T07:17:33+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Open-Weight Models - Sarvam API Docs",
-      "summary": "Open-Weight Models &nbsp;&nbsp; Sarvam API Docs",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpZ2Z5RGd0dzJoTkpXVkRNSGNrWm94TFoyRjk0c2J0eWhmSlZ2NVY2aTdCbnU3bF9FdzViNmVETWN0alZrNWpkZUJkaEJyMnVPNEdRQmNXT0NGWm8?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-05-06T07:00:00+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Text to Speech & AI Voice Generator for Indian Languages - Sarvam AI",
-      "summary": "Text to Speech & AI Voice Generator for Indian Languages &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2bkNTcUZTaExTSXRxOGlVV2hqNGptU29GMlBKY0taVXFMMi02U2RMbnZaclRnRDZRTU40Q1ZuZXJZTnZkTm9Vb1pSaUY?oc=5",
       "kind": "News"
     }
   ]
