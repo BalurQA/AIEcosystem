@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:22:24.469468+00:00",
+  "generated_at": "2026-12-29T19:54:07.457673+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,134 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-12T08:00:00+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini 4 Hydrogen - Model Card - Google DeepMind",
+      "summary": "Gemini 4 Hydrogen - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSWIyVFNhRzBhY2kxdlVFTTgxeFBQZzJVWDBSSEJUSWwyWFRNZ3cyUU5rYWZ2bVVRSWs4cmZNN2NrVmxxRFZOOEpVYmV1dEV0NGM4SDN4QkRidWFYUkpLOG1lMF9EUktFbEIzaFVn?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-20T19:44:54+00:00",
+      "company": "Mistral AI",
+      "title": "Chat - Mistral Documentation",
+      "summary": "Chat &nbsp;&nbsp; Mistral Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54SUpsQjJoZG1sSy0zdERiNGY4ZENPZzNCc295MmcwLXdMbms5UTF1dC02V3gwUjdpSklnRkg5SjJLa09NNlNxbGd0VFJoYnhtLUd3?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-05-12T16:37:51+00:00",
+      "company": "Microsoft",
+      "title": "View protected PDFs using Microsoft Edge on Windows or Mac - Microsoft Support",
+      "summary": "View protected PDFs using Microsoft Edge on Windows or Mac &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZVlyRjMzcTViMkYxN3A1TlM4MkR5dnNtdnZOdGtXbFVfMGNCeUs3dFhJWEtmdlBETkFQaTVOT1B4bDlPZjRFaXJfcE5jZGdpWC1TWUd1bFVkY1BHN0FPSHlxdGxfMWI4N0FzM0wxVnAtUzdOeGllSkl1cUxtclNjWmo3d2g5NTRKMnRBc2JJLUo4T1p5MkptbEE4WXQwRXBt?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-25T04:52:59+00:00",
+      "company": "Microsoft",
+      "title": "XLOOKUP function - Microsoft Support",
+      "summary": "XLOOKUP function &nbsp;&nbsp; Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ia3VYLVh2UmRwWVRrejB4blBEWFFQX3ZabWh5a0tyZS1yUlh2OU1zMVRfZUR4T0ZzWDNXeGo0WlNoQXdjdno3dWNKTGdMbDdRMWdWbE01Y2xJTVN6QWM3bHRCMERGUWNPb29YSmdlOFFQVHdkNkRr?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-01-06T21:44:22+00:00",
+      "company": "NVIDIA",
+      "title": "Blueprints - NVIDIA",
+      "summary": "Blueprints &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VNUR2dko0c1IweGNaaXcxRzhSUXhieU1PaTlQYnBqODIyZXpJdEtRLW94WnBuSjhNQmxKWHkyX3JQbkhUSTZyd1hEVQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-11-23T08:00:00+00:00",
+      "company": "NVIDIA",
+      "title": "nemotron-transcribe Model by NVIDIA - NVIDIA",
+      "summary": "nemotron-transcribe Model by NVIDIA &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBURnhXZ1p6UDVfamhnc0xpOEFOSmVHMVFfTXM3VHQ3QXo5T0c3MzdqVDRfZmZ2YUZicURzSEZKMUpOQ3JiT0lMRVg4QUZwb0R2dE16aXMxQ3RScWhlb1hTUA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-05T07:00:00+00:00",
+      "company": "Amazon / AWS",
+      "title": "Announcing Amazon Nova 2.5 Sonic with improved reasoning for voice agents - Amazon Web Services",
+      "summary": "Announcing Amazon Nova 2.5 Sonic with improved reasoning for voice agents &nbsp;&nbsp; Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xUll3RlhGM0cyTzI5MDE3emNhVVRiajZSNnh1amU1OWI4cVk1elFsUWczSmNLSzRJVzNEbklsN3JGVHVRSC0tWFZCTEpaSmJjYXVGMDJoV0t3OHVEV091RjhGNHFLNEhfcEp3bGR5QldVc0doWFNFUkhFaWhuQQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-03-24T07:00:00+00:00",
+      "company": "IBM",
+      "title": "IBM Granite 3.3: Speech recognition, refined reasoning, and RAG LoRAs - IBM",
+      "summary": "IBM Granite 3.3: Speech recognition, refined reasoning, and RAG LoRAs &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRXQ0SzBoY0p3Rk1ORjJTWXFobm9BY3dob1lyZDQyeXVHbE04LW5FYlpHS0gzVnFQZEhQY2NaeVpXVWRfaXFpbGpCWk1rbFZ3WW94dzVydjNvNzBxbmlhTHR1MUFvT0VibG9EZnRndTY0aUxRYWpEd1ZBWmJIR2l0UXg0RTBKb2R1VldIdWMzQWVpaXNMWDVUSjVuX183OGFmV2c?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-02-07T21:19:21+00:00",
+      "company": "IBM",
+      "title": "Bringing reasoning to Granite - IBM",
+      "summary": "Bringing reasoning to Granite &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmYUhPR0RIRWw2cmYyT1RBd2NOQ3Zqd055Zi1GM1JWeE1ETHZYU0dGaDk3eUc2VFBhSkVsa1lQczNsUXN1bzRxeTlNNjJDY2FJQUJPb0FkVk5SMU1NbmhocUt1cGlXU25mTzJ6UzkzX3ZkbmdhbFE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-07-24T06:09:41+00:00",
+      "company": "IBM",
+      "title": "Generative AI that’s tailored for your business needs with watsonx.ai - IBM",
+      "summary": "Generative AI that’s tailored for your business needs with watsonx.ai &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GRi1hU1BPc3Q0X0FhYVRPck1meHRzZ1MzeE8tRWlnTnBLSDdmeXJLMkV1Uk9TbEhWMWt4UWtxaWRMYnc0QmdGM0RDUFJNblVMRUhEYU9lS00wWlVKWmN5YkJjQUpnQ1dxRkJlMldPNjFYZE8xSnc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-02-23T21:33:03+00:00",
+      "company": "IBM",
+      "title": "IBM Granite 3.0: Open, state-of-the-art enterprise models - IBM",
+      "summary": "IBM Granite 3.0: Open, state-of-the-art enterprise models &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTUZtWGxTVGRacGZWamZIWE1YYWttVHJKTnI1RGtDandxdVJScEpHd3JkdjVLcEZwMVRXeFZjOGJpMU8wcTg2d3lJTENpUWVNanpoMjhCenhiZ0VWSG9SSkRnbWZJcThBaDVjcTJraXhPS1Z4SWgtZmF4M3NIcWRnakhfUkxxcXhmMWcwcDNiazl5SVhTOVc2UA?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-11T13:25:24+00:00",
+      "company": "Baidu",
+      "title": "PaddleOCR - 文档解析与智能文字识别| 支持API调用与MCP服务 - 飞桨星河社区 - 百度",
+      "summary": "PaddleOCR - 文档解析与智能文字识别| 支持API调用与MCP服务 - 飞桨星河社区 &nbsp;&nbsp; 百度",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RcS1wMDZzbXRzT1QwZmNJcUVqN2U4bjRaZ2ZTbklkbktidXppS0lKaEpSc3NpcGN6THRvNFZuYTFIbHJqNm5tX1RvR2w?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-09-19T05:43:12+00:00",
+      "company": "Baidu",
+      "title": "AI搜索 - 文心 - 百度 - 百度",
+      "summary": "AI搜索 - 文心 - 百度 &nbsp;&nbsp; 百度",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJODBLbTh1QllDRW8xQUtGeWkzWGJYaDJoNUlZc2Q5ZXV2NDlHMlZWUV92SGl2QkdTSXhlbTdlYTJnNHc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-23T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "Best text model from China in LMArena is now ERNIE 5.0 Preview 1203 - Baidu ERNIE",
+      "summary": "Best text model from China in LMArena is now ERNIE 5.0 Preview 1203 &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFhwMlhIRGpYdlFHQld0a3lnWWU3eFhQTzNSaExMSmhHdHpPSVFWYzFhVGlYb1RfTm00VU9KaENleEZ6Mzh3cU51WFZDX3p5ZGtzMGEwOVBBZEVJZUltNDhOZTlVUDFQak8tU0JuRDFOVEJ1TVMweFVtd3lteWowelQxMEhNd1JO?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-12T09:20:38+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Voice Agents - Sarvam AI",
+      "summary": "Voice Agents &nbsp;&nbsp; Sarvam AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWQkJCaW9QUlQtczNuRHE4MXM3YWNlaU01aXRtYjd0aTYwTmczU3lra012T3JDZ1BlZHVDdzRoS1NUcjdKVGVpX1ZBY214OUphbXQ4WWtMcw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-10-13T12:20:17+00:00",
+      "company": "Indian AI ecosystem",
+      "title": "Why Sarvam Voice Agents: build vs buy for AI calling - Sarvam API Docs",
+      "summary": "Why Sarvam Voice Agents: build vs buy for AI calling &nbsp;&nbsp; Sarvam API Docs",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1QWp2QVZQTzN0Ynh0N1Jhc3VZajBMdnA4LUctZDhFSnJFYU9xWHVST0RtdWQxb3ZlbWFENTJudGNRODhoY1d5UWRSb01YRDBjaHZMRmpzRUxJV1ZxY3EzdWRR?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-12-27T14:53:54+00:00",
       "company": "Google DeepMind",
@@ -4433,134 +4561,6 @@
       "title": "MultiRay: Optimizing efficiency for large-scale AI models - AI at Meta",
       "summary": "MultiRay: Optimizing efficiency for large-scale AI models &nbsp;&nbsp; AI at Meta",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1obDB3Q0dDRmZvX0tRS05DaHNyUFlKQVFuaVZJaUFEd1hKS3J6X1REbW5BcVhLV0VnNzRjdUN6OGhVQWhldVdHMnBRbTBjWHJZeFJmLVRValdaa3ZaSGZiSTVPMlVFNVE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2020-12-23T08:00:00+00:00",
-      "company": "Meta",
-      "title": "Data-efficient image Transformers: A promising new technique for image classification - AI at Meta",
-      "summary": "Data-efficient image Transformers: A promising new technique for image classification &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3RTXzF6dUZ6Vjl6QVRJY2JHYlBiMXhmMzcxUVZqWGViRU9tYnVHUURGQkNUOVBqM0IyVklwcXVrV2xZR0RnZ1RqbFBWVEQ1MWEzT05uWnRjcGZyYXd2aVBVTVltaGFuMlJndDJ0b3F0b1c3MHNyLTBmNVR4WDZYY2N0ZWJjVW96TVJ5R1lxaDIwVUZLQUpjSmcyYkJzVTBiaUg0Uk1hY25WX1YzLXc0?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-08-13T15:38:03+00:00",
-      "company": "Mistral AI",
-      "title": "OCR 4.1 - Mistral documentation",
-      "summary": "OCR 4.1 &nbsp;&nbsp; Mistral documentation",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56V21TUjV6Mm9aYm91d1cyT2RqbHVUY3JOcGNtRnpfYnFWcWdJcEJ6UGhmZnNBT3R6OXIxQVJlYURTdzFiXzhHZkJ3R2prcUE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-10-16T07:00:00+00:00",
-      "company": "Mistral AI",
-      "title": "Un Ministral, des Ministraux - mistral.ai",
-      "summary": "Un Ministral, des Ministraux &nbsp;&nbsp; mistral.ai",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kN2x3UlBzZWxEeDFvc0Ewb0NHNkFhbVJuOUVIeUh5QW56czFiME9KeWktTS1QeGFNSjl6VFE1UTBUSDVCZUVyZDE0cw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-10T08:00:00+00:00",
-      "company": "Microsoft",
-      "title": "Microsoft Purview DLP for Microsoft 365 Copilot and Cowork - Microsoft Learn",
-      "summary": "Microsoft Purview DLP for Microsoft 365 Copilot and Cowork &nbsp;&nbsp; Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGFia0t4SUNNVjlvWmtjQ3lTbXc3VmVobS1IR3N1SU5kcnl1RlIwRzhCc1RZLThUdDVvVFJwajcxUTRzTVgwQi1CSHY5VDh6cFBtckR1ZnlhVE1xaEVpYUl0azJRRmtDQ1NWWXhsMHp0Z0FNSENpcHBrclVoT29CM0dtdjBBMG5aNmhybTJPY3M?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-09T16:52:10+00:00",
-      "company": "Microsoft",
-      "title": "Create a PivotTable to analyze worksheet data - Microsoft Support",
-      "summary": "Create a PivotTable to analyze worksheet data &nbsp;&nbsp; Microsoft Support",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWJoRnpvNEpmUGFhRzVPSVdaWlAzQkpyZkxkeTZIWTZibTE4TDNxQWI5dXE1M05tb1ZRNTBENXI3d2dYUkxhNTROMWdUMXQ2VUk0dTBybUo3TmxsM29CWjMzbW96dllORjE3dkF6Ri1rR1FrU0ZZWUpQUVJIc1JXbTNrWlloN3EzUXhMMVJxbHZ0dUNqLXhGUlBNc0c5bmtu?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-11-20T08:00:00+00:00",
-      "company": "Microsoft",
-      "title": "Serve open models in production with Foundry Managed Compute - Microsoft Dev Blogs",
-      "summary": "Serve open models in production with Foundry Managed Compute &nbsp;&nbsp; Microsoft Dev Blogs",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50Q3gtSWFKQTlPZW5xTl9pcHpSRUUtU2lfUDlyRmZTcjZCeWJDZXRrUnBWU0FuQXJQNE5DS3FkU3E2SUdreW9saWtXdnJ4TkVRXzE3cFNYTlNOeWcxVGVod1BjYlp3Sl9OUnc?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-04T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "nemotron-3-ultra-550b-a55b Model by NVIDIA - NVIDIA",
-      "summary": "nemotron-3-ultra-550b-a55b Model by NVIDIA &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Lcm5YVzJDbE4tdGNJRDNQY1Rrc1B1RmxQVXFPaV9vQjRXbzZaQUo5Y2VhZlFkdzN3MlNocWhIQjZpN3pzWkVhUlNROFFDM1ZQUXVtVGVOMFl1Q2RBWW4xWnp0cVdUS2J4WlE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-06-04T07:00:00+00:00",
-      "company": "NVIDIA",
-      "title": "NVIDIA Nemotron 3 Ultra - NVIDIA",
-      "summary": "NVIDIA Nemotron 3 Ultra &nbsp;&nbsp; NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lYzR6SFdibW8ycGx1ZWR2VzhBaVE0QWZtb2hOUG92Uzl0Ry1KS2MwZ0htWnhlUVNsTzdNUHJEV3R4T0puODRkN3RSVXJ2c0YyZ1JLMXBzdll5cFFuN2pxRDV3TEdKVEZQYjln?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-03-05T08:00:00+00:00",
-      "company": "Amazon / AWS",
-      "title": "Announcing latency-optimized inference for Amazon Nova Pro foundation model in Amazon Bedrock - Amazon Web Services",
-      "summary": "Announcing latency-optimized inference for Amazon Nova Pro foundation model in Amazon Bedrock &nbsp;&nbsp; Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREl0MnFsSlN0b1BVSjMtTXRRc1hzYlBpT0pOb0h5aTBWMEhobk02S1hIeF8yVVZ1dThuS2J6cGJ4cC04dHFraEh4X196VndUcTdsX2hXb3J4T0s0NkNha2R3djZDVS1WdzU0ckpYNUpsMnZTb3dvdHV5azgxN2ZBMHZmUkFvWGNiejU0TXJYVUFob2hRWE5NZ3BiNWVfY282WXRwd001bWFIM1oxWVJuWVdfNkszOXM5LUZQaQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-06-23T17:12:17+00:00",
-      "company": "IBM",
-      "title": "Access any model, anywhere on watsonx.ai - IBM",
-      "summary": "Access any model, anywhere on watsonx.ai &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG5Ub1dVRFpJOEd2NlJjandKaTJaOTY2cmlMLUR5RjlnVm9sMWdCVnFTR1k1dnJVZjNaOGUzRThoc1JSd2hkQ0NpemVqVHMyZlFyS251ang0dDF6NDFFZE5MQlk2d2o4bmRNT2pvcmlyVXVZUVU1YjI5YUsxYVd2NDl1YWlMSzQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-10-01T20:00:02+00:00",
-      "company": "IBM",
-      "title": "IBM becomes first major open-source AI model developer to earn ISO 42001 certification - IBM",
-      "summary": "IBM becomes first major open-source AI model developer to earn ISO 42001 certification &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5neTRERW5tWi04clJwNzFhd1ROSXM0eWs3VG0zSHBVak5obnQ0V2lLOHFpWVVJR2lSMXFzVzRNcm5BUGNwM3IzZ0xkblhBWEhxaDI0LTdOMk1QTmZEQWcxck1XM21zLTlKZVBv?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-12-18T16:21:36+00:00",
-      "company": "IBM",
-      "title": "IBM Granite 3.1: Powerful performance, longer context, new embedding models and more - IBM",
-      "summary": "IBM Granite 3.1: Powerful performance, longer context, new embedding models and more &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlo3eUhadDNlTmNZRDlIM3dCQVNsVEU3RXd5TGhPQXIwenJlcWMtb3lMcThObGRhbDZ2dHJPUjdvdVo4dVlRYW9YZmRSTk9PWVFwcFhKWnM2TE4wWG1BRnBJd0Zvcjh0R283TzFJZnQ2S0tFRUtuN2swVEFFejZFelJiNm4zY3FiZ2FPVGFUaVNSWHphT2Q0Z2RDdnU?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-09-01T07:00:00+00:00",
-      "company": "IBM",
-      "title": "IBM Granite Time Series models bring real-time forecasting and anomaly detection to Confluent Cloud - IBM",
-      "summary": "IBM Granite Time Series models bring real-time forecasting and anomaly detection to Confluent Cloud &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnBPUmF4M0dwRGJmYk82cWhuX3MxSHUxXzVxNDBwckttQkZDeU81d1p5ZDk3aGhrY0tfbzQyZEFqRUt2VFVwVzR3TC1lWlU2TGc1WE1xTEo2NFZMOEJNREF6c2tSa2xFV3p0ZjRvSE1tUnJaOTZqRzFERmVLTUVUVWRKLTBMc3V5bFFfcDJ2dm1vTW1va2tYT3FPNDBNX3BuVjN2NWl4a3dXNWZKUUlqZHBtYllYcG5UQ1ZaUy1kRzJfV3lQQVFoa0VmTzhVQm9kUWdF?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-12-11T08:00:00+00:00",
-      "company": "IBM",
-      "title": "IBM recognized as the leader in AI transparency - IBM",
-      "summary": "IBM recognized as the leader in AI transparency &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmYtLVcxNEtydk0xMTFtWjBhWHhPYnU5WDhoSDNTTWRFNkFoR2VZbWNKN2xOZnJFVVZXbnhjb0lzQng1cW51QVZqQW95TEppMmFYR05WTDRGTzJHNXhDMnhtQ2ZlX19UYVdIYnRHbVRFaTJPOGJLT3B1VDI0TFFKTi1OSlV5dw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-11-20T08:00:00+00:00",
-      "company": "IBM",
-      "title": "Flexible AI tools and seamless integration: How IBM Granite on AWS empowers businesses - IBM",
-      "summary": "Flexible AI tools and seamless integration: How IBM Granite on AWS empowers businesses &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XZ0h1N0lUY2dwY2ZNMm9KTnA2amo2Sl9IVEswSFpZcnE4QmNWU2pzeHFrVlFLMW02M1VRaUcxcmRNeHVwa09xYVZuLU5weDRTTFBkX1hlbW1rWGxVaEYwM1NSRkdkZw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-09-24T07:00:00+00:00",
-      "company": "IBM",
-      "title": "IBM Granite-Docling: End-to-end document understanding with one tiny model - IBM",
-      "summary": "IBM Granite-Docling: End-to-end document understanding with one tiny model &nbsp;&nbsp; IBM",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHNORHNvVDBNYkhYVXJLSFZvTVVmNWducXlIVV81QjdoVThrQ3hpdDN4MDhGZ0FFOGlKQnQ5X201SkhXVnJZZExsOUptUS05NEU5RktOS2EyWTJaYm9KQWZOcXZQS3A1aEdXWGxRaVhYYW04N0pmdElCTHNfTjd2OEdJcENpVzBjZ19XVg?oc=5",
       "kind": "News"
     }
   ]
