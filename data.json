@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:54:07.457673+00:00",
+  "generated_at": "2026-12-30T23:40:59.400570+00:00",
   "companies": [
     {
       "id": "openai",
@@ -563,6 +563,118 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-10T08:00:00+00:00",
+      "company": "Google DeepMind",
+      "title": "Gemini 4 Carbon - Model Card - Google DeepMind",
+      "summary": "Gemini 4 Carbon - Model Card &nbsp;&nbsp; Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RM29OZF9TR192S1BSQ2RoUlhvVWluQjJVVUhUcEtfTjl4bWZPOEI0S1NySTJTZVJ4WjRBaFBGSURSZ0N5OHRKeExxNlFXbjFPUFRjdDZSUjdmRHBvUVVQTkg4MGZWR0pNOTVB?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2020-01-14T08:00:00+00:00",
+      "company": "Meta",
+      "title": "Using neural networks to solve advanced mathematics equations - AI at Meta",
+      "summary": "Using neural networks to solve advanced mathematics equations &nbsp;&nbsp; AI at Meta",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2lVNFNoSDBKR1RGRjhxcHFxbDhzQkEzWUNzNXFoN2lYd1EzTm1OWXcyZHc0S01uWGtwOVllb212aVZteU0wRm45LXdpd3lZVVBoSVl6eWRKbHdYNUxUaDlXSEhjaVppUXRPeDF5WHNldmE4QkJJQTdja3h3b00td0g5ZVpRWDJ3amZqcDBNWnc?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-12-30T08:02:08+00:00",
+      "company": "Alibaba / Qwen",
+      "title": "Qwen-Image-3.5: From Generation to the 100th Edit - Qwen",
+      "summary": "Qwen-Image-3.5: From Generation to the 100th Edit &nbsp;&nbsp; Qwen",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80bTZuQlBvU01VRXZhN1AyQ042ekltb2JCckxZcTl4NmdhTlNuUDYyMHM2R0hTcWZqTHowZk15aGlhcDRnNlZnOHdZWWdXMzQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-04T07:00:00+00:00",
+      "company": "NVIDIA",
+      "title": "nemotron-3-ultra-550b-a55b Model by NVIDIA - NVIDIA",
+      "summary": "nemotron-3-ultra-550b-a55b Model by NVIDIA &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Lcm5YVzJDbE4tdGNJRDNQY1Rrc1B1RmxQVXFPaV9vQjRXbzZaQUo5Y2VhZlFkdzN3MlNocWhIQjZpN3pzWkVhUlNROFFDM1ZQUXVtVGVOMFl1Q2RBWW4xWnp0cVdUS2J4WlE?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-06-04T15:09:59+00:00",
+      "company": "NVIDIA",
+      "title": "Model Card | nemotron-3-ultra-550b-a55b Model by NVIDIA - NVIDIA",
+      "summary": "Model Card | nemotron-3-ultra-550b-a55b Model by NVIDIA &nbsp;&nbsp; NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSXlIeUFjZ1JTNGloSjd0Sm1xSzBwQkZ6bk1PZXRVLW0wYWc2dnVuRWxUR1VBNTBsYWsxRVM5QUhINTJUZk5nQXVweF9rZEhFOE9felZlODYtWDlSMVA1NEMyV19KXzJoSWtjUm9oQ0NmX2VrS0JJ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-06-23T17:12:17+00:00",
+      "company": "IBM",
+      "title": "Access any model, anywhere on watsonx.ai - IBM",
+      "summary": "Access any model, anywhere on watsonx.ai &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG5Ub1dVRFpJOEd2NlJjandKaTJaOTY2cmlMLUR5RjlnVm9sMWdCVnFTR1k1dnJVZjNaOGUzRThoc1JSd2hkQ0NpemVqVHMyZlFyS251ang0dDF6NDFFZE5MQlk2d2o4bmRNT2pvcmlyVXVZUVU1YjI5YUsxYVd2NDl1YWlMSzQ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-10-01T20:00:02+00:00",
+      "company": "IBM",
+      "title": "IBM becomes first major open-source AI model developer to earn ISO 42001 certification - IBM",
+      "summary": "IBM becomes first major open-source AI model developer to earn ISO 42001 certification &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5neTRERW5tWi04clJwNzFhd1ROSXM0eWs3VG0zSHBVak5obnQ0V2lLOHFpWVVJR2lSMXFzVzRNcm5BUGNwM3IzZ0xkblhBWEhxaDI0LTdOMk1QTmZEQWcxck1XM21zLTlKZVBv?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2024-12-18T16:21:36+00:00",
+      "company": "IBM",
+      "title": "IBM Granite 3.1: Powerful performance, longer context, new embedding models and more - IBM",
+      "summary": "IBM Granite 3.1: Powerful performance, longer context, new embedding models and more &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlo3eUhadDNlTmNZRDlIM3dCQVNsVEU3RXd5TGhPQXIwenJlcWMtb3lMcThObGRhbDZ2dHJPUjdvdVo4dVlRYW9YZmRSTk9PWVFwcFhKWnM2TE4wWG1BRnBJd0Zvcjh0R283TzFJZnQ2S0tFRUtuN2swVEFFejZFelJiNm4zY3FiZ2FPVGFUaVNSWHphT2Q0Z2RDdnU?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-09-01T07:00:00+00:00",
+      "company": "IBM",
+      "title": "IBM Granite Time Series models bring real-time forecasting and anomaly detection to Confluent Cloud - IBM",
+      "summary": "IBM Granite Time Series models bring real-time forecasting and anomaly detection to Confluent Cloud &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnBPUmF4M0dwRGJmYk82cWhuX3MxSHUxXzVxNDBwckttQkZDeU81d1p5ZDk3aGhrY0tfbzQyZEFqRUt2VFVwVzR3TC1lWlU2TGc1WE1xTEo2NFZMOEJNREF6c2tSa2xFV3p0ZjRvSE1tUnJaOTZqRzFERmVLTUVUVWRKLTBMc3V5bFFfcDJ2dm1vTW1va2tYT3FPNDBNX3BuVjN2NWl4a3dXNWZKUUlqZHBtYllYcG5UQ1ZaUy1kRzJfV3lQQVFoa0VmTzhVQm9kUWdF?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-12-11T08:00:00+00:00",
+      "company": "IBM",
+      "title": "IBM recognized as the leader in AI transparency - IBM",
+      "summary": "IBM recognized as the leader in AI transparency &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmYtLVcxNEtydk0xMTFtWjBhWHhPYnU5WDhoSDNTTWRFNkFoR2VZbWNKN2xOZnJFVVZXbnhjb0lzQng1cW51QVZqQW95TEppMmFYR05WTDRGTzJHNXhDMnhtQ2ZlX19UYVdIYnRHbVRFaTJPOGJLT3B1VDI0TFFKTi1OSlV5dw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-06-29T11:28:46+00:00",
+      "company": "IBM",
+      "title": "Flexible AI tools and seamless integration: How IBM Granite on AWS empowers businesses - IBM",
+      "summary": "Flexible AI tools and seamless integration: How IBM Granite on AWS empowers businesses &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XZ0h1N0lUY2dwY2ZNMm9KTnA2amo2Sl9IVEswSFpZcnE4QmNWU2pzeHFrVlFLMW02M1VRaUcxcmRNeHVwa09xYVZuLU5weDRTTFBkX1hlbW1rWGxVaEYwM1NSRkdkZw?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-09-24T07:00:00+00:00",
+      "company": "IBM",
+      "title": "IBM Granite-Docling: End-to-end document understanding with one tiny model - IBM",
+      "summary": "IBM Granite-Docling: End-to-end document understanding with one tiny model &nbsp;&nbsp; IBM",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHNORHNvVDBNYkhYVXJLSFZvTVVmNWducXlIVV81QjdoVThrQ3hpdDN4MDhGZ0FFOGlKQnQ5X201SkhXVnJZZExsOUptUS05NEU5RktOS2EyWTJaYm9KQWZOcXZQS3A1aEdXWGxRaVhYYW04N0pmdElCTHNfTjd2OEdJcENpVzBjZ19XVg?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2026-01-08T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE 5.0 Preview 1220 becomes the sole Chinese model in LMArena vision Top 10 - Baidu ERNIE",
+      "summary": "ERNIE 5.0 Preview 1220 becomes the sole Chinese model in LMArena vision Top 10 &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjAtTVE3NTRhcDFnTzZybFRMQU9PUEQxT0tQUVprT3J3MmFqdG5uMlJSY0dId2x1clFlbnN2UlRWQjNpdlBtWDFfOEQ3X25ObHJ4SHI3RTk0X0oyTExMSHlhNnh2cE5oWWtuOEZ3anlzM3JRTkFUYXJnRjVRUmxDMmxUMkMyemhZ?oc=5",
+      "kind": "News"
+    },
+    {
+      "date": "2025-11-11T08:00:00+00:00",
+      "company": "Baidu",
+      "title": "ERNIE-4.5-VL-28B-A3B-Thinking: A breakthrough in multimodal AI - Baidu ERNIE",
+      "summary": "ERNIE-4.5-VL-28B-A3B-Thinking: A breakthrough in multimodal AI &nbsp;&nbsp; Baidu ERNIE",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nejFvNlRRVEhMZGJBNnBtMGgwSUZLb0h4TUJ2d0VaTlRRTHZYa3hENmFJQXYtSmVhZGdvRUhTRU9GWDc0OXAxSGszU05rT2w4azd4UlpfdGdaLV9hRk9fT254UFNacjlFcktVMDJqV3BFS2RMM2JqLQ?oc=5",
+      "kind": "News"
+    },
     {
       "date": "2026-11-12T08:00:00+00:00",
       "company": "Google DeepMind",
@@ -4449,118 +4561,6 @@
       "title": "Databricks Announcements at Data + AI Summit 2025 - Databricks",
       "summary": "Databricks Announcements at Data + AI Summit 2025 &nbsp;&nbsp; Databricks",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1lET05KT0ZCWVVjaXVMdndybnEwc21YX2Y2OWpGbXhlS2FHdGJjMm51Vkh2dElrLU8xUU0wbFZ0WXczZ0dLT0lvRkNJWTZYWWJZWDVqa0lmb2wzbnl5Z3llR0YwcFY5TU9mOFV6VVVWY2dORFpLSkNRMUtic3N4TQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-10-01T07:00:00+00:00",
-      "company": "Databricks",
-      "title": "Build Compound AI Systems Faster with Databricks - Databricks",
-      "summary": "Build Compound AI Systems Faster with Databricks &nbsp;&nbsp; Databricks",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeTdHVlpFRGpkSUlNNzhjakcwRFE3dVVDbTg1cUxLNzVZSm9TdTlRVGlJOHBKT3dFazlUSVdaVzZEckJ4dEJLZnZxU0NXWEtuOGptdzBwdWdtcDB2Yy0zTm5MZ1lOS2s5YlAyaHhRc1RsX1UyR2FvR2RTeE83UWJ2dU04c04yQ2tHdlBxQlVR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-11-26T08:00:00+00:00",
-      "company": "Databricks",
-      "title": "Build an Autonomous AI Assistant with Agent Bricks Custom Agents - Databricks",
-      "summary": "Build an Autonomous AI Assistant with Agent Bricks Custom Agents &nbsp;&nbsp; Databricks",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlpUMV9YemlRYUoyb2tyMkt3VkZiYUZwdm1GV3BINmRpOXh1YzJXWUEtWGJXbnZCMS1ZZFEtZ1BDNnJoUlUzRFpvTFVGVmdfNEhPV3c1eTh3d2Rydlp1QXhROUNYUXc4TWdVdnlKYmRPYTdSZkhaM0o0UnNOQ0k5NElkZEV1aFQtUkhxS0V1SjA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-04-30T07:00:00+00:00",
-      "company": "Databricks",
-      "title": "Calibrating the Mosaic Evaluation Gauntlet - Databricks",
-      "summary": "Calibrating the Mosaic Evaluation Gauntlet &nbsp;&nbsp; Databricks",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WdmhSOWdsWEtUMlFudGF4WjJXQWgyTDlRM00tZDdZU3IwZjlaMmVwLWxxYXc4SFIxcGVzZnJfamV3d1hOWjNYX2VIamFGaUVvRmc1VXl2cXV1ekpBaHpnTjdMNUNNVFNsQW1oTlZ2N2ZTaWIxenk0dFVR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-07-19T07:00:00+00:00",
-      "company": "Databricks",
-      "title": "Databricks + MosaicML - Databricks",
-      "summary": "Databricks + MosaicML &nbsp;&nbsp; Databricks",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fSjFRUG1BN1dvS1k1cV96N19Rd0dfT3VRQ1JVNjhIR2RjZndQLVBjUDBINzd5Nm55MUttQmZtZmNkYUVJY2xSY3ExcjFqRUZOMGVnU2hzOTFrNXFUcThVUg?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2024-05-14T07:00:00+00:00",
-      "company": "Databricks",
-      "title": "Building DBRX-class Custom LLMs with Databricks Training - Databricks",
-      "summary": "Building DBRX-class Custom LLMs with Databricks Training &nbsp;&nbsp; Databricks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YSWV5RWQ1cXJCa3d1dFNtV2IzcS1TZkVBeC1ZdUtuaVJqVDdqUElxMGNHRWtWWnhTTkxXUnhMQlRXbFZTMDh0S21zYkduMVlZYVhNMVA1ZXQ1LVNrUE9nTEE1LXBhem1oLVRsbmg3bzY?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-03-30T07:00:00+00:00",
-      "company": "Zhipu AI",
-      "title": "Z.ai (02513.HK) Announces 2025 Annual Results Conference Call Arrangement - zhipuai.cn",
-      "summary": "Z.ai (02513.HK) Announces 2025 Annual Results Conference Call Arrangement &nbsp;&nbsp; zhipuai.cn",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ob01Qekw5VDMwaDFOak40ZW5xRXlEUGd4Wkl3b3R0bG10Vkl2T0xPS2JsNlRhZ3dKV1FBcTMzZVc1aDVJWU9xYkJn?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-05-15T00:54:31+00:00",
-      "company": "Moonshot AI",
-      "title": "Moonshot AI Status - Moonshot AI Status",
-      "summary": "Moonshot AI Status &nbsp;&nbsp; Moonshot AI Status",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE85cnlPd2s5NEY1MGdUQmRyTnQwLXZfb2pUb2lfUl9TRUxIQkY4Z1RXUU9BWGNnT3dGNTBucWZzaVM?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2023-08-28T19:02:58+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Sarvam | India's Full-Stack Sovereign AI Platform - Sarvam AI",
-      "summary": "Sarvam | India's Full-Stack Sovereign AI Platform &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5XbjZ3YWdDeTIzbks4Z01pOXRaVHp1ajZOdkNXcmx5M194MWpObzUyU2FoNVdsR3IyUEE?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-06T07:55:13+00:00",
-      "company": "Indian AI ecosystem",
-      "title": "Staff Engineer - Systems Engineering - Sarvam AI",
-      "summary": "Staff Engineer - Systems Engineering &nbsp;&nbsp; Sarvam AI",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02eU40cnF1NXlKcGJNWjhvYmxhdTJrbnNMX0tDbGhVVkhlbElHdGp6dU1MZXRtc1VzUXZoclI4ekZ2elFuVnpxQTJ6X3RTSG5saFNzSGlnRTJpRFpXanBLbmpiUDZTc0VZSmdwR1ZKOW1vcGpGY2k1X1ExNA?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-20T17:03:24+00:00",
-      "company": "Anthropic",
-      "title": "Announcements - Anthropic",
-      "summary": "Announcements &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Kck1SMnp3Z1lwZ1VjWk1hMm9lYW1GRnhuODNtTWJuVS1TNUtPdzU2YVdrRXRmbEdYVWlJM2Y1cVo0QzRpR1dBM2hpRnl3ZEs2WmlGSmUwcw?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2025-11-24T08:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Introducing Claude Opus 4.5 - Anthropic",
-      "summary": "Introducing Claude Opus 4.5 &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84OWN3YndfcE4tUnBWQ01XX0RYWWIzVTJienN4Q2NTY0xOMF9Ra1BEOWR4WW8xdGRfck5KdHVjZXZObDVObTd6RE4xMklVMTlJZGJ6ZndTT3JnUQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-10-12T07:00:00+00:00",
-      "company": "Anthropic",
-      "title": "Strengthening our defenses against distillation attacks - Anthropic",
-      "summary": "Strengthening our defenses against distillation attacks &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2026-02-25T08:00:00+00:00",
-      "company": "Anthropic",
-      "title": "An update on our model deprecation commitments for Claude Opus 3 - Anthropic",
-      "summary": "An update on our model deprecation commitments for Claude Opus 3 &nbsp;&nbsp; Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRDFzMWpPLWdnOEROR1ZxS2U3NXNERnNUMmNPRG5TbkNnUlp1ZlVNTkZEcXlleU9Wc2J3NEpJU2Nhcm95LS03b3pTckNOUmVCTmxTT0pFWWRSVDBCY0tfdHpIOEYxMUVQ?oc=5",
-      "kind": "News"
-    },
-    {
-      "date": "2022-11-18T08:00:00+00:00",
-      "company": "Meta",
-      "title": "MultiRay: Optimizing efficiency for large-scale AI models - AI at Meta",
-      "summary": "MultiRay: Optimizing efficiency for large-scale AI models &nbsp;&nbsp; AI at Meta",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1obDB3Q0dDRmZvX0tRS05DaHNyUFlKQVFuaVZJaUFEd1hKS3J6X1REbW5BcVhLV0VnNzRjdUN6OGhVQWhldVdHMnBRbTBjWHJZeFJmLVRValdaa3ZaSGZiSTVPMlVFNVE?oc=5",
       "kind": "News"
     }
   ]
